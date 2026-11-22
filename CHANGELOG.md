@@ -15,6 +15,10 @@ each mod's Nexus Changelog tab.
 
 # Join Trauma Team
 
+## 1.4.2 (2026-11-22)
+
+- **Fixed: missing AV and crew on the roof.** Added a check that puts them back. Reported by AZZG2022.
+
 ## 1.4.1 (2026-11-20)
 
 - **Fixed: V could die right after landing before even being able to return fire.** Added safeguard to make V take damage only after the animation has completed. Reported by HarryX10.

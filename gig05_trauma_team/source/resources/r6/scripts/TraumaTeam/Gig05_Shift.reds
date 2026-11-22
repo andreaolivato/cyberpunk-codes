@@ -91,6 +91,12 @@ public abstract class CCG05Shift {
     public static func LostNear() -> Float { return 25.0; }
     public static func LostOff() -> Float { return 10.0; }
     public static func LostTicks() -> Int32 { return 5; }
+    public static func Pad() -> Vector4 { return new Vector4(-1362.0, 1785.0, 128.0, 1.0); }
+    public static func PadNear() -> Float { return 40.0; }
+    public static func PadOff() -> Float { return 15.0; }
+    public static func PadTicks() -> Int32 { return 5; }
+    public static func PadRest() -> Int32 { return 20; }
+    public static func PadMax() -> Int32 { return 2; }
     public static func ClearTicks() -> Int32 { return 3; }
     // 10s
     public static func MinFightTicks() -> Int32 { return 10; }
@@ -240,6 +246,9 @@ public class TraumaTeamShift extends ScriptableSystem {
     private let m_changedKnown: Bool;
     private let m_changedWas: Int32;
     private let m_lostTicks: Int32;
+    private let m_padTicks: Int32;
+    private let m_padRest: Int32;
+    private let m_padCount: Int32;
 
     private func OnAttach() -> Void {
         this.m_fresh = true;
@@ -383,6 +392,7 @@ public class TraumaTeamShift extends ScriptableSystem {
         this.AtLift(game, qs, player);
         this.NextShift(game, qs, player);
         this.RecruiterWatch(game, qs, player);
+        this.PadWatch(game, qs, player);
         this.Helmet(game, qs, player);
         this.RoofTraffic(game, qs, player);
         this.Colleagues(game, qs);
@@ -417,6 +427,7 @@ public class TraumaTeamShift extends ScriptableSystem {
     private func AfterLoad(qs: ref<QuestsSystem>, player: ref<PlayerPuppet>) -> Void {
         GameInstance.GetCallbackSystem().RegisterCallback(n"Input/Key", this, n"OnKey");
         qs.SetFactStr("cc_g05_warp", 0);
+        this.m_padCount = 0;
         this.m_shieldReady = 0;
         this.ShieldOn(this.GetGameInstance(), player, false);
         if qs.GetFactStr("cc_g05_on_shift") > 0 {
@@ -871,6 +882,57 @@ public class TraumaTeamShift extends ScriptableSystem {
         if this.m_lostTicks >= CCG05Shift.LostTicks() {
             this.m_lostTicks = 0;
             qs.SetFactStr("cc_g05_recruiter_lost", 1);
+        }
+    }
+
+    private func PadWatch(game: GameInstance, qs: ref<QuestsSystem>, player: ref<PlayerPuppet>) -> Void {
+        if this.m_padRest > 0 {
+            this.m_padRest -= 1;
+            return;
+        }
+        if this.m_padCount >= CCG05Shift.PadMax() {
+            return;
+        }
+        let waiting: Bool = qs.GetFactStr("cc_g05_hired") > 0 && qs.GetFactStr("cc_g05_on_roof") > 0
+            && qs.GetFactStr("cc_g05_suit_up") > 0 && qs.GetFactStr("cc_g05_board_taken") <= 0
+            && qs.GetFactStr("cc_g05_on_shift") <= 0 && qs.GetFactStr("cc_g05_aboard") <= 0
+            && qs.GetFactStr("cc_g05_s2_go") <= 0 && qs.GetFactStr("cc_g05_pad_lost") == 0;
+        if !waiting || Vector4.Distance(player.GetWorldPosition(), CCG05Shift.Pad()) > CCG05Shift.PadNear()
+                || !this.ResolveCommunity() {
+            this.m_padTicks = 0;
+            return;
+        }
+        let whole: Bool = true;
+        let avs: array<ref<GameObject>>;
+        GetGameObjectsFromSpawnerEntityID(this.m_comId, [n"av"], game, avs);
+        let av: ref<VehicleObject>;
+        if ArraySize(avs) > 0 {
+            av = avs[0] as VehicleObject;
+        }
+        if !IsDefined(av) || av.IsDestroyed()
+                || Vector4.Distance(av.GetWorldPosition(), CCG05Shift.Pad()) > CCG05Shift.PadOff() {
+            whole = false;
+        }
+        let crew: array<CName> = CCG05Shift.CrewEntries();
+        let i: Int32 = 0;
+        while whole && i < ArraySize(crew) {
+            let man: ref<ScriptedPuppet> = this.FindInCommunity(game, crew[i]);
+            if !IsDefined(man) || !ScriptedPuppet.IsAlive(man)
+                    || Vector4.Distance(man.GetWorldPosition(), CCG05Shift.Pad()) > CCG05Shift.PadOff() {
+                whole = false;
+            }
+            i += 1;
+        }
+        if whole {
+            this.m_padTicks = 0;
+            return;
+        }
+        this.m_padTicks += 1;
+        if this.m_padTicks >= CCG05Shift.PadTicks() {
+            this.m_padTicks = 0;
+            this.m_padRest = CCG05Shift.PadRest();
+            this.m_padCount += 1;
+            qs.SetFactStr("cc_g05_pad_lost", 1);
         }
     }
 
