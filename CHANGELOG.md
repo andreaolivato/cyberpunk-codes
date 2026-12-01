@@ -15,6 +15,14 @@ each mod's Nexus Changelog tab.
 
 # Join Trauma Team
 
+## 1.5.0 (2026-12-01)
+
+- **Changed: a brand new AV flight experience.** In the AV, V is seated with the crew instead of standing at the door. The door closes during the flight and becomes a screen showing the outside, exactly like Hanako's AV.
+- **Changed: a brand new landing animation.** The TT crew and V get up and jump out of the AV at every landing. No fade or black screen: a direct landing-to-fight experience.
+- **Changed: Raman runs to the client as soon as the AV lands.**
+- **Changed: immediate fighting on the first shift.** The first shift gets the same fighting experience as the second one, meaning that the enemies start shooting while the AV lands.
+- **Added: a Mod Settings option to make Trauma Team neutral to V between shifts.** Needs Mod Settings. Suggested by Maxpower2277 for better compatibility with Trauma Team Elite and Trauma Team Corpo.
+
 ## 1.4.2 (2026-11-22)
 
 - **Fixed: missing AV and crew on the roof.** Added a check that puts them back. Reported by AZZG2022.

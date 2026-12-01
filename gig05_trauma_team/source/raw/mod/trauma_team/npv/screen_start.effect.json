@@ -1,0 +1,226 @@
+{
+  "Header": {
+    "WolvenKitVersion": "10.0.0-beta.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2500,
+    "ExportedDateTime": "2026-11-30T23:09:44.9300792Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "C:\\Users\\andre\\OneDrive\\Desktop\\cyberpunk-gigs\\gig05_trauma_team\\source\\archive\\mod\\trauma_team\\npv\\screen_start.effect"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "worldEffect",
+      "cookingPlatform": "PLATFORM_PC",
+      "effectLoops": [],
+      "events": [
+        {
+          "HandleId": "0",
+          "Data": {
+            "$type": "effectTrackItemLightParameter",
+            "intensity": {
+              "$type": "effectEffectParameterEvaluatorFloat",
+              "evaluator": {
+                "HandleId": "1",
+                "Data": {
+                  "$type": "CEvaluatorFloatCurve",
+                  "curves": {
+                    "InterpolationType": "BezierQuadratic",
+                    "LinkType": "ESLT_Normal",
+                    "Elements": [
+                      {
+                        "Point": 0,
+                        "Value": 0
+                      },
+                      {
+                        "Point": 0.438126,
+                        "Value": 23.7697582
+                      },
+                      {
+                        "Point": 1,
+                        "Value": 250
+                      }
+                    ]
+                  },
+                  "numberOfCurveSamples": 16
+                }
+              },
+              "inputParameterIsPostMultiplier": 0,
+              "inputParameterOverride": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "None"
+              }
+            },
+            "intensityMultiplier": {
+              "$type": "effectEffectParameterEvaluatorFloat",
+              "evaluator": {
+                "HandleId": "2",
+                "Data": {
+                  "$type": "CEvaluatorFloatConst",
+                  "value": 1
+                }
+              },
+              "inputParameterIsPostMultiplier": 0,
+              "inputParameterOverride": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "None"
+              }
+            },
+            "radius": {
+              "$type": "effectEffectParameterEvaluatorFloat",
+              "evaluator": null,
+              "inputParameterIsPostMultiplier": 0,
+              "inputParameterOverride": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "None"
+              }
+            },
+            "ruid": "2466557682580692992",
+            "scale": 1,
+            "timeBegin": 0.984733105,
+            "timeDuration": 0.495266914
+          }
+        },
+        {
+          "HandleId": "3",
+          "Data": {
+            "$type": "effectTrackItemMaterialParameter",
+            "customParameter0": {
+              "$type": "effectEffectParameterEvaluator",
+              "evaluator": {
+                "HandleId": "4",
+                "Data": {
+                  "$type": "CEvaluatorFloatCurve",
+                  "curves": {
+                    "InterpolationType": "BezierQuadratic",
+                    "LinkType": "ESLT_Normal",
+                    "Elements": [
+                      {
+                        "Point": 0,
+                        "Value": 0.0194324236
+                      },
+                      {
+                        "Point": 0.44223782,
+                        "Value": 0.212190002
+                      },
+                      {
+                        "Point": 0.84335566,
+                        "Value": 0.423534006
+                      },
+                      {
+                        "Point": 0.9045178,
+                        "Value": 0.583832026
+                      },
+                      {
+                        "Point": 0.9403373,
+                        "Value": 0.725703001
+                      },
+                      {
+                        "Point": 1,
+                        "Value": 0.99764502
+                      }
+                    ]
+                  },
+                  "numberOfCurveSamples": 32
+                }
+              },
+              "inputParameterOverride": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "None"
+              }
+            },
+            "customParameter1": {
+              "$type": "effectEffectParameterEvaluator",
+              "evaluator": null,
+              "inputParameterOverride": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "None"
+              }
+            },
+            "customParameter2": {
+              "$type": "effectEffectParameterEvaluator",
+              "evaluator": null,
+              "inputParameterOverride": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "None"
+              }
+            },
+            "customParameter3": {
+              "$type": "effectEffectParameterEvaluator",
+              "evaluator": null,
+              "inputParameterOverride": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "None"
+              }
+            },
+            "ruid": "1986875210859671552",
+            "scale0": 1,
+            "scale1": 1,
+            "scale2": 1,
+            "scale3": 1,
+            "timeBegin": 0,
+            "timeDuration": 1.48000002
+          }
+        }
+      ],
+      "inputParameterNames": [],
+      "length": 1.48000002,
+      "name": {
+        "$type": "CName",
+        "$storage": "string",
+        "$value": "None"
+      },
+      "trackRoot": {
+        "HandleId": "5",
+        "Data": {
+          "$type": "effectTrackGroup",
+          "componentName": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "None"
+          },
+          "tracks": [
+            {
+              "HandleId": "6",
+              "Data": {
+                "$type": "effectTrack",
+                "items": []
+              }
+            },
+            {
+              "HandleId": "7",
+              "Data": {
+                "$type": "effectTrack",
+                "items": [
+                  {
+                    "HandleRefId": "3"
+                  }
+                ]
+              }
+            },
+            {
+              "HandleId": "8",
+              "Data": {
+                "$type": "effectTrack",
+                "items": [
+                  {
+                    "HandleRefId": "0"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

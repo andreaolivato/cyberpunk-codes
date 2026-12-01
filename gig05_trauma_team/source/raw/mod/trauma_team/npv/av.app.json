@@ -3,7 +3,7 @@
     "WolvenKitVersion": "10.0.0-beta.1",
     "WKitJsonVersion": "0.0.9",
     "GameVersion": 2500,
-    "ExportedDateTime": "2026-11-04T23:25:23.9097352Z",
+    "ExportedDateTime": "2026-12-01T07:10:51.1294534Z",
     "DataType": "CR2W",
     "ArchiveFileName": "C:\\Users\\andre\\OneDrive\\Desktop\\cyberpunk-gigs\\gig05_trauma_team\\source\\archive\\mod\\trauma_team\\npv\\av.app"
   },
@@ -57,7 +57,8 @@
                   "20": "2321576390444896256",
                   "21": "1273696162024812544",
                   "22": "14627333968358193840",
-                  "23": "9100000000000000"
+                  "23": "9100000000000050",
+                  "24": "9100000000000051"
                 },
                 "Chunks": [
                   {
@@ -4460,38 +4461,38 @@
                   {
                     "$type": "entMeshComponent",
                     "autoHideDistance": 0,
-                    "castLocalShadows": "Always",
-                    "castRayTracedGlobalShadows": "Always",
+                    "castLocalShadows": "Never",
+                    "castRayTracedGlobalShadows": "Never",
                     "castRayTracedLocalShadows": "Default",
-                    "castShadows": "Always",
-                    "chunkMask": "18446744073709551615",
+                    "castShadows": "Never",
+                    "chunkMask": "1",
                     "forcedLodDistance": "Default",
                     "forceLODLevel": -1,
-                    "id": "9100000000000000",
-                    "isEnabled": 1,
+                    "id": "9100000000000050",
+                    "isEnabled": 0,
                     "isReplicable": 0,
                     "localTransform": {
                       "$type": "WorldTransform",
                       "Orientation": {
                         "$type": "Quaternion",
-                        "i": -0.579227984,
-                        "j": -0.405579776,
-                        "k": -0.405579776,
-                        "r": 0.579227984
+                        "i": 1,
+                        "j": 0,
+                        "k": 0,
+                        "r": 0
                       },
                       "Position": {
                         "$type": "WorldPosition",
                         "x": {
                           "$type": "FixedPoint",
-                          "Bits": -165151
+                          "Bits": -203162
                         },
                         "y": {
                           "$type": "FixedPoint",
-                          "Bits": -103547
+                          "Bits": -181797
                         },
                         "z": {
                           "$type": "FixedPoint",
-                          "Bits": 263193
+                          "Bits": 67371
                         }
                       }
                     },
@@ -4500,7 +4501,7 @@
                       "DepotPath": {
                         "$type": "ResourcePath",
                         "$storage": "string",
-                        "$value": "base\\environment\\architecture\\common\\int\\int_shuttle_a\\int_shuttle_a_addon_handle_l100_a.mesh"
+                        "$value": "base\\vehicles\\special\\av_rayfield_excalibur\\entities\\meshes\\av_rayfield_excalibur__ext01_door_a_crystaldome_01.mesh"
                       },
                       "Flags": "Default"
                     },
@@ -4513,7 +4514,7 @@
                     "name": {
                       "$type": "CName",
                       "$storage": "string",
-                      "$value": "cc_g05_rail_a"
+                      "$value": "crystaldome_a"
                     },
                     "navigationImpact": {
                       "$type": "NavGenNavigationSetting",
@@ -4530,8 +4531,85 @@
                     "visualScale": {
                       "$type": "Vector3",
                       "X": 1,
-                      "Y": 1,
-                      "Z": 1
+                      "Y": 1.36000001,
+                      "Z": 4.13999987
+                    }
+                  },
+                  {
+                    "$type": "entMeshComponent",
+                    "autoHideDistance": 0,
+                    "castLocalShadows": "Never",
+                    "castRayTracedGlobalShadows": "Never",
+                    "castRayTracedLocalShadows": "Default",
+                    "castShadows": "Never",
+                    "chunkMask": "1",
+                    "forcedLodDistance": "Default",
+                    "forceLODLevel": -1,
+                    "id": "9100000000000051",
+                    "isEnabled": 0,
+                    "isReplicable": 0,
+                    "localTransform": {
+                      "$type": "WorldTransform",
+                      "Orientation": {
+                        "$type": "Quaternion",
+                        "i": 1,
+                        "j": 0,
+                        "k": 0,
+                        "r": 0
+                      },
+                      "Position": {
+                        "$type": "WorldPosition",
+                        "x": {
+                          "$type": "FixedPoint",
+                          "Bits": -203162
+                        },
+                        "y": {
+                          "$type": "FixedPoint",
+                          "Bits": -181797
+                        },
+                        "z": {
+                          "$type": "FixedPoint",
+                          "Bits": 67371
+                        }
+                      }
+                    },
+                    "LODMode": "AlwaysVisible",
+                    "mesh": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "string",
+                        "$value": "base\\vehicles\\special\\av_rayfield_excalibur\\entities\\meshes\\av_rayfield_excalibur__ext01_door_a_crystaldome_transition_01.mesh"
+                      },
+                      "Flags": "Default"
+                    },
+                    "meshAppearance": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "default"
+                    },
+                    "motionBlurScale": 1,
+                    "name": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "crystaldome_a_transparent"
+                    },
+                    "navigationImpact": {
+                      "$type": "NavGenNavigationSetting",
+                      "navmeshImpact": "Ignored"
+                    },
+                    "numInstances": 0,
+                    "objectTypeID": "ROT_Static",
+                    "order": 0,
+                    "overrideMeshNavigationImpact": 1,
+                    "parentTransform": null,
+                    "renderingPlane": "RPl_Scene",
+                    "renderSceneLayerMask": "Default",
+                    "version": 0,
+                    "visualScale": {
+                      "$type": "Vector3",
+                      "X": 1,
+                      "Y": 1.36000001,
+                      "Z": 4.13999987
                     }
                   }
                 ]
@@ -7876,38 +7954,38 @@
               {
                 "$type": "entMeshComponent",
                 "autoHideDistance": 0,
-                "castLocalShadows": "Always",
-                "castRayTracedGlobalShadows": "Always",
+                "castLocalShadows": "Never",
+                "castRayTracedGlobalShadows": "Never",
                 "castRayTracedLocalShadows": "Default",
-                "castShadows": "Always",
-                "chunkMask": "18446744073709551615",
+                "castShadows": "Never",
+                "chunkMask": "1",
                 "forcedLodDistance": "Default",
                 "forceLODLevel": -1,
-                "id": "9100000000000000",
-                "isEnabled": 1,
+                "id": "9100000000000050",
+                "isEnabled": 0,
                 "isReplicable": 0,
                 "localTransform": {
                   "$type": "WorldTransform",
                   "Orientation": {
                     "$type": "Quaternion",
-                    "i": -0.579227984,
-                    "j": -0.405579776,
-                    "k": -0.405579776,
-                    "r": 0.579227984
+                    "i": 1,
+                    "j": 0,
+                    "k": 0,
+                    "r": 0
                   },
                   "Position": {
                     "$type": "WorldPosition",
                     "x": {
                       "$type": "FixedPoint",
-                      "Bits": -165151
+                      "Bits": -203162
                     },
                     "y": {
                       "$type": "FixedPoint",
-                      "Bits": -103547
+                      "Bits": -181797
                     },
                     "z": {
                       "$type": "FixedPoint",
-                      "Bits": 263193
+                      "Bits": 67371
                     }
                   }
                 },
@@ -7916,7 +7994,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\environment\\architecture\\common\\int\\int_shuttle_a\\int_shuttle_a_addon_handle_l100_a.mesh"
+                    "$value": "base\\vehicles\\special\\av_rayfield_excalibur\\entities\\meshes\\av_rayfield_excalibur__ext01_door_a_crystaldome_01.mesh"
                   },
                   "Flags": "Default"
                 },
@@ -7929,7 +8007,7 @@
                 "name": {
                   "$type": "CName",
                   "$storage": "string",
-                  "$value": "cc_g05_rail_a"
+                  "$value": "crystaldome_a"
                 },
                 "navigationImpact": {
                   "$type": "NavGenNavigationSetting",
@@ -7946,8 +8024,85 @@
                 "visualScale": {
                   "$type": "Vector3",
                   "X": 1,
-                  "Y": 1,
-                  "Z": 1
+                  "Y": 1.36000001,
+                  "Z": 4.13999987
+                }
+              },
+              {
+                "$type": "entMeshComponent",
+                "autoHideDistance": 0,
+                "castLocalShadows": "Never",
+                "castRayTracedGlobalShadows": "Never",
+                "castRayTracedLocalShadows": "Default",
+                "castShadows": "Never",
+                "chunkMask": "1",
+                "forcedLodDistance": "Default",
+                "forceLODLevel": -1,
+                "id": "9100000000000051",
+                "isEnabled": 0,
+                "isReplicable": 0,
+                "localTransform": {
+                  "$type": "WorldTransform",
+                  "Orientation": {
+                    "$type": "Quaternion",
+                    "i": 1,
+                    "j": 0,
+                    "k": 0,
+                    "r": 0
+                  },
+                  "Position": {
+                    "$type": "WorldPosition",
+                    "x": {
+                      "$type": "FixedPoint",
+                      "Bits": -203162
+                    },
+                    "y": {
+                      "$type": "FixedPoint",
+                      "Bits": -181797
+                    },
+                    "z": {
+                      "$type": "FixedPoint",
+                      "Bits": 67371
+                    }
+                  }
+                },
+                "LODMode": "AlwaysVisible",
+                "mesh": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\vehicles\\special\\av_rayfield_excalibur\\entities\\meshes\\av_rayfield_excalibur__ext01_door_a_crystaldome_transition_01.mesh"
+                  },
+                  "Flags": "Default"
+                },
+                "meshAppearance": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "default"
+                },
+                "motionBlurScale": 1,
+                "name": {
+                  "$type": "CName",
+                  "$storage": "string",
+                  "$value": "crystaldome_a_transparent"
+                },
+                "navigationImpact": {
+                  "$type": "NavGenNavigationSetting",
+                  "navmeshImpact": "Ignored"
+                },
+                "numInstances": 0,
+                "objectTypeID": "ROT_Static",
+                "order": 0,
+                "overrideMeshNavigationImpact": 1,
+                "parentTransform": null,
+                "renderingPlane": "RPl_Scene",
+                "renderSceneLayerMask": "Default",
+                "version": 0,
+                "visualScale": {
+                  "$type": "Vector3",
+                  "X": 1,
+                  "Y": 1.36000001,
+                  "Z": 4.13999987
                 }
               }
             ],
@@ -8009,7 +8164,15 @@
                 "DepotPath": {
                   "$type": "ResourcePath",
                   "$storage": "string",
-                  "$value": "base\\environment\\architecture\\common\\int\\int_shuttle_a\\int_shuttle_a_addon_handle_l100_a.mesh"
+                  "$value": "base\\vehicles\\special\\av_rayfield_excalibur\\entities\\meshes\\av_rayfield_excalibur__ext01_door_a_crystaldome_01.mesh"
+                },
+                "Flags": "Soft"
+              },
+              {
+                "DepotPath": {
+                  "$type": "ResourcePath",
+                  "$storage": "string",
+                  "$value": "base\\vehicles\\special\\av_rayfield_excalibur\\entities\\meshes\\av_rayfield_excalibur__ext01_door_a_crystaldome_transition_01.mesh"
                 },
                 "Flags": "Soft"
               }

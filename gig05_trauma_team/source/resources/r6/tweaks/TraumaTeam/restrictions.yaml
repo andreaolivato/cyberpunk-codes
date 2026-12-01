@@ -1,6 +1,8 @@
 GameplayRestriction.cc_g05_ride:
-  $base: GameplayRestriction.VehicleScene
+  $base: GameplayRestriction.VehicleBlockExit
   savable: false
+  gameplayTags:
+    - !append-once NoCombat
 # boarding to street
 GameplayRestriction.cc_g05_no_travel:
   $base: GameplayRestriction.BlockFastTravel

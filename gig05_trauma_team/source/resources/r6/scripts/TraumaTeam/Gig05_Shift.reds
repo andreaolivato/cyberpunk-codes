@@ -65,6 +65,9 @@ public abstract class CCG05Shift {
         }
     }
     public static func NearClient() -> Float { return 9.0; }
+    public static func MedicNear() -> Float { return 1.5; }
+    public static func MedicOut() -> Float { return 2.0; }
+    public static func MedicResend() -> Float { return 4.5; }
     public static func Text(key: CName, english: String) -> String {
         let t: String = GetLocalizedTextByKey(key);
         if StrLen(t) == 0 || Equals(t, NameToString(key)) {
@@ -92,8 +95,39 @@ public abstract class CCG05Shift {
     public static func LostOff() -> Float { return 10.0; }
     public static func LostTicks() -> Int32 { return 5; }
     public static func Pad() -> Vector4 { return new Vector4(-1362.0, 1785.0, 128.0, 1.0); }
+    public static func PadSpots() -> array<Vector4> {
+        return [new Vector4(-1361.0, 1779.4, 129.2, 1.0), new Vector4(-1357.0, 1781.6, 129.2, 1.0),
+                new Vector4(-1365.0, 1781.6, 129.2, 1.0)];
+    }
+    public static func RoundV(a: Vector4, b: Vector4, v: Vector4) -> Vector4 {
+        let ex: Float = b.X - a.X;
+        let ey: Float = b.Y - a.Y;
+        let len2: Float = ex * ex + ey * ey;
+        if len2 < 0.01 {
+            return b;
+        }
+        let t: Float = ((v.X - a.X) * ex + (v.Y - a.Y) * ey) / len2;
+        t = MaxF(0.0, MinF(1.0, t));
+        let cx: Float = a.X + ex * t - v.X;
+        let cy: Float = a.Y + ey * t - v.Y;
+        let d: Float = SqrtF(cx * cx + cy * cy);
+        if d >= CCG05Shift.VClear() {
+            return b;
+        }
+        if d < 0.05 {
+            let l: Float = SqrtF(len2);
+            cx = -ey / l;
+            cy = ex / l;
+            d = 1.0;
+        }
+        return new Vector4(v.X + cx / d * CCG05Shift.VRound(), v.Y + cy / d * CCG05Shift.VRound(), b.Z, 1.0);
+    }
+    public static func VClear() -> Float { return 1.0; }
+    public static func VRound() -> Float { return 1.3; }
     public static func PadNear() -> Float { return 40.0; }
     public static func PadOff() -> Float { return 15.0; }
+    public static func PadAway() -> Float { return 30.0; }
+    public static func AvHover() -> Float { return 0.5; }
     public static func PadTicks() -> Int32 { return 5; }
     public static func PadRest() -> Int32 { return 20; }
     public static func PadMax() -> Int32 { return 2; }
@@ -121,6 +155,7 @@ public abstract class CCG05Shift {
         return CCG05Shift.WarpStop(i) + 150.0;
     }
     public static func SkipSeconds() -> Float { return 3.0; }
+    public static func LandSoonReach() -> Float { return 55.0; }
     // x8
     public static func WarpSpeed() -> Float { return 64.0; }
     // 30s
@@ -214,6 +249,11 @@ public class TraumaTeamShift extends ScriptableSystem {
 
     private let m_fresh: Bool;
     private let m_tick: Int32;
+    private let m_medicSent: Bool;
+    private let m_homeVia: array<Vector4>;
+    private let m_homeLeft: array<Bool>;
+    private let m_medicOutAt: Float;
+    private let m_medicLastSend: Float;
     private let m_fightTicks: Int32;
     private let m_emptyTicks: Int32;
     private let m_comTick: Int32;
@@ -249,10 +289,17 @@ public class TraumaTeamShift extends ScriptableSystem {
     private let m_padTicks: Int32;
     private let m_padRest: Int32;
     private let m_padCount: Int32;
+    private let m_settings: ref<CCG05Settings>;
+    private let m_screen: Int32;
+    private let m_screenKnown: Bool;
+    private let m_screenListener: Uint32;
 
     private func OnAttach() -> Void {
+        this.m_settings = new CCG05Settings();
+        CCG05RegisterSettings(this.m_settings);
         this.m_fresh = true;
         this.m_comTick = -1;
+        this.m_medicOutAt = -1.0;
         this.Schedule(6.0);
     }
 
@@ -384,11 +431,15 @@ public class TraumaTeamShift extends ScriptableSystem {
         }
         this.Shift(game, qs, player);
         this.Park(game, qs);
+        this.Screen(game, qs);
         this.Regroup(game, qs);
+        this.MedicRush(game, qs, player);
+        this.CrewHome(game, qs, player);
         this.Ready(game, qs, player);
         this.DevDownScavs(game, qs);
         this.Warp(game, qs, player);
         this.NearLanding(qs, player);
+        this.LandSoon(game, qs, player);
         this.AtLift(game, qs, player);
         this.NextShift(game, qs, player);
         this.RecruiterWatch(game, qs, player);
@@ -419,13 +470,24 @@ public class TraumaTeamShift extends ScriptableSystem {
         if !IsDefined(att) {
             return;
         }
-        if NotEquals(att.GetAttitudeRelation(n"traumateam", n"player"), EAIAttitude.AIA_Friendly) {
-            att.SetAttitudeGroupRelationPersistent(n"traumateam", n"player", EAIAttitude.AIA_Friendly);
+        let friendly: Bool = !IsDefined(this.m_settings) || this.m_settings.worldFriendly
+            || qs.GetFactStr("cc_g05_on_shift") > 0 || qs.GetFactStr("cc_g05_on_roof") > 0;
+        let now: EAIAttitude = att.GetAttitudeRelation(n"traumateam", n"player");
+        if friendly {
+            if NotEquals(now, EAIAttitude.AIA_Friendly) {
+                att.SetAttitudeGroupRelationPersistent(n"traumateam", n"player", EAIAttitude.AIA_Friendly);
+            }
+        } else {
+            if Equals(now, EAIAttitude.AIA_Friendly) {
+                att.SetAttitudeGroupRelationPersistent(n"traumateam", n"player", EAIAttitude.AIA_Neutral);
+            }
         }
     }
 
     private func AfterLoad(qs: ref<QuestsSystem>, player: ref<PlayerPuppet>) -> Void {
         GameInstance.GetCallbackSystem().RegisterCallback(n"Input/Key", this, n"OnKey");
+        this.m_screenListener = qs.RegisterListener(n"cc_g05_screen", this, n"OnScreenFact");
+        this.m_screenKnown = false;
         qs.SetFactStr("cc_g05_warp", 0);
         this.m_padCount = 0;
         this.m_shieldReady = 0;
@@ -936,6 +998,16 @@ public class TraumaTeamShift extends ScriptableSystem {
         }
     }
 
+    private func LandSoon(game: GameInstance, qs: ref<QuestsSystem>, player: ref<PlayerPuppet>) -> Void {
+        let n: Int32 = qs.GetFactStr("cc_g05_land_n");
+        if n <= 0 || qs.GetFactStr("cc_g05_land_soon") > 0 || this.m_warping {
+            return;
+        }
+        if Vector4.Distance(player.GetWorldPosition(), CCG05Shift.Landing(n)) < CCG05Shift.LandSoonReach() {
+            qs.SetFactStr("cc_g05_land_soon", 1);
+        }
+    }
+
     private func NearLanding(qs: ref<QuestsSystem>, player: ref<PlayerPuppet>) -> Void {
         let n: Int32 = qs.GetFactStr("cc_g05_fly_n");
         if n <= 0 || qs.GetFactStr("cc_g05_near_land") > 0 {
@@ -977,6 +1049,47 @@ public class TraumaTeamShift extends ScriptableSystem {
             qs.SetFactStr("cc_g05_warp", 0);
             qs.SetFactStr("cc_g05_warp_done", 1);
         }
+    }
+
+    public final func OnScreenFact(value: Int32) -> Void {
+        let game: GameInstance = this.GetGameInstance();
+        let qs: ref<QuestsSystem> = GameInstance.GetQuestsSystem(game);
+        if IsDefined(qs) {
+            this.Screen(game, qs);
+        }
+    }
+
+    private func Screen(game: GameInstance, qs: ref<QuestsSystem>) -> Void {
+        let want: Int32 = qs.GetFactStr("cc_g05_screen");
+        if this.m_screenKnown && want == this.m_screen {
+            return;
+        }
+        if !this.ResolveCommunity() {
+            return;
+        }
+        let avs: array<ref<GameObject>>;
+        GetGameObjectsFromSpawnerEntityID(this.m_comId, [n"av"], game, avs);
+        if ArraySize(avs) == 0 || !IsDefined(avs[0]) {
+            return;
+        }
+        let av: ref<GameObject> = avs[0];
+        let panel: ref<IComponent> = av.FindComponentByName(n"crystaldome_a");
+        let lines: ref<IComponent> = av.FindComponentByName(n"crystaldome_a_transparent");
+        if IsDefined(panel) {
+            panel.Toggle(want > 0);
+        }
+        if IsDefined(lines) {
+            lines.Toggle(want > 0);
+        }
+        if want == 2 {
+            GameObjectEffectHelper.StartEffectEvent(av, n"crystal_dome_start", false);
+        } else {
+            if want == 3 && this.m_screenKnown {
+                GameObjectEffectHelper.StartEffectEvent(av, n"crystal_dome_stop", false);
+            }
+        }
+        this.m_screen = want;
+        this.m_screenKnown = true;
     }
 
     private func Park(game: GameInstance, qs: ref<QuestsSystem>) -> Void {
@@ -1177,7 +1290,52 @@ public class TraumaTeamShift extends ScriptableSystem {
         return true;
     }
 
+    private func MedicRush(game: GameInstance, qs: ref<QuestsSystem>, player: ref<PlayerPuppet>) -> Void {
+        if qs.GetFactStr("cc_g05_crew_out") != 1
+                || Vector4.Distance(player.GetWorldPosition(), CCG05Shift.Pad()) < CCG05Shift.PadNear() {
+            this.m_medicSent = false;
+            this.m_medicOutAt = -1.0;
+            return;
+        }
+        let now: Float = EngineTime.ToFloat(GameInstance.GetSimTime(game));
+        if this.m_medicOutAt < 0.0 {
+            this.m_medicOutAt = now;
+        }
+        let since: Float = now - this.m_medicOutAt;
+        if this.m_medicSent || since < CCG05Shift.MedicOut() || now - this.m_medicLastSend < 0.5
+                || !this.ResolveCommunity() {
+            return;
+        }
+        this.m_medicLastSend = now;
+        if since > CCG05Shift.MedicOut() + CCG05Shift.MedicResend() {
+            this.m_medicSent = true;
+        }
+        let roof: array<CName> = CCG05Shift.RoofCrewEntries();
+        let medic: ref<ScriptedPuppet> = this.FindInCommunity(game, roof[2]);
+        let call: Int32 = qs.GetFactStr("cc_g05_s2_call");
+        let client: ref<ScriptedPuppet> = call > 0 ? this.FindIn2(game, CCG05Shift.Client2(call))
+                                                   : this.FindInCommunity(game, CCG05Shift.ClientEntry());
+        if !IsDefined(medic) || !ScriptedPuppet.IsAlive(medic) || !IsDefined(client) {
+            return;
+        }
+        if Vector4.Distance(medic.GetWorldPosition(), client.GetWorldPosition()) < CCG05Shift.MedicNear() + 0.5 {
+            this.m_medicSent = true;
+            return;
+        }
+        let target: AIPositionSpec;
+        AIPositionSpec.SetEntity(target, client);
+        let cmd: ref<AIMoveToCommand> = new AIMoveToCommand();
+        cmd.movementTarget = target;
+        cmd.movementType = moveMovementType.Sprint;
+        cmd.desiredDistanceFromTarget = CCG05Shift.MedicNear();
+        cmd.finishWhenDestinationReached = true;
+        AIComponent.SendCommand(medic, cmd);
+    }
+
     private func Regroup(game: GameInstance, qs: ref<QuestsSystem>) -> Void {
+        if qs.GetFactStr("cc_g05_regroup") == 2 && qs.GetFactStr("cc_g05_board_taken") <= 0 {
+            qs.SetFactStr("cc_g05_board_taken", 1);
+        }
         if qs.GetFactStr("cc_g05_regroup") != 1 || !this.ResolveCommunity() {
             return;
         }
@@ -1196,6 +1354,87 @@ public class TraumaTeamShift extends ScriptableSystem {
         cmd.desiredDistanceFromTarget = 3.5;
         cmd.finishWhenDestinationReached = true;
         AIComponent.SendCommand(lead, cmd);
+    }
+
+    private func CrewHome(game: GameInstance, qs: ref<QuestsSystem>, player: ref<PlayerPuppet>) -> Void {
+        let state: Int32 = qs.GetFactStr("cc_g05_crew_home");
+        if state < 1 || state > 2 || !this.ResolveCommunity() {
+            return;
+        }
+        if state == 2 {
+            this.HomeLegs(game);
+            if Vector4.Distance(player.GetWorldPosition(), CCG05Shift.Pad()) < CCG05Shift.PadAway() {
+                return;
+            }
+            qs.SetFactStr("cc_g05_crew_home", 3);
+            let avs: array<ref<GameObject>>;
+            GetGameObjectsFromSpawnerEntityID(this.m_comId, [n"av"], game, avs);
+            if ArraySize(avs) > 0 && IsDefined(avs[0]) {
+                let at: EulerAngles;
+                at.Yaw = avs[0].GetWorldYaw();
+                let down: Vector4 = avs[0].GetWorldPosition();
+                down.Z -= CCG05Shift.AvHover();
+                GameInstance.GetTeleportationFacility(game).Teleport(avs[0], down, at);
+            }
+            return;
+        }
+        qs.SetFactStr("cc_g05_crew_home", 2);
+        let crew: array<CName> = CCG05Shift.CrewEntries();
+        let spots: array<Vector4> = CCG05Shift.PadSpots();
+        let v: Vector4 = player.GetWorldPosition();
+        ArrayClear(this.m_homeVia);
+        ArrayClear(this.m_homeLeft);
+        let i: Int32 = 0;
+        while i < ArraySize(crew) {
+            let man: ref<ScriptedPuppet> = this.FindInCommunity(game, crew[i]);
+            let via: Vector4 = spots[i];
+            let left: Bool = false;
+            if IsDefined(man) && ScriptedPuppet.IsAlive(man) {
+                via = CCG05Shift.RoundV(man.GetWorldPosition(), spots[i], v);
+                left = Vector4.Distance(via, spots[i]) > 0.01;
+                this.HomeWalk(man, via);
+            }
+            ArrayPush(this.m_homeVia, via);
+            ArrayPush(this.m_homeLeft, left);
+            i += 1;
+        }
+    }
+
+    private func HomeLegs(game: GameInstance) -> Void {
+        let crew: array<CName> = CCG05Shift.CrewEntries();
+        let spots: array<Vector4> = CCG05Shift.PadSpots();
+        let i: Int32 = 0;
+        while i < ArraySize(this.m_homeLeft) {
+            if this.m_homeLeft[i] {
+                let man: ref<ScriptedPuppet> = this.FindInCommunity(game, crew[i]);
+                if !IsDefined(man) || !ScriptedPuppet.IsAlive(man) {
+                    this.m_homeLeft[i] = false;
+                } else {
+                    let p: Vector4 = man.GetWorldPosition();
+                    let dx: Float = p.X - this.m_homeVia[i].X;
+                    let dy: Float = p.Y - this.m_homeVia[i].Y;
+                    if SqrtF(dx * dx + dy * dy) < 0.5 {
+                        this.m_homeLeft[i] = false;
+                        this.HomeWalk(man, spots[i]);
+                    }
+                }
+            }
+            i += 1;
+        }
+    }
+
+    private func HomeWalk(man: ref<ScriptedPuppet>, to: Vector4) -> Void {
+        let wp: WorldPosition;
+        WorldPosition.SetVector4(wp, to);
+        let target: AIPositionSpec;
+        AIPositionSpec.SetWorldPosition(target, wp);
+        let cmd: ref<AIMoveToCommand> = new AIMoveToCommand();
+        cmd.movementTarget = target;
+        cmd.movementType = moveMovementType.Walk;
+        cmd.desiredDistanceFromTarget = 0.3;
+        cmd.finishWhenDestinationReached = true;
+        cmd.ignoreNavigation = true;
+        AIComponent.SendCommand(man, cmd);
     }
 
     private func DevDownScavs(game: GameInstance, qs: ref<QuestsSystem>) -> Void {

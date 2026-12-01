@@ -3,7 +3,7 @@
     "WolvenKitVersion": "10.0.0-beta.1",
     "WKitJsonVersion": "0.0.9",
     "GameVersion": 2500,
-    "ExportedDateTime": "2026-11-04T17:20:33.2226402Z",
+    "ExportedDateTime": "2026-11-30T23:16:10.6784548Z",
     "DataType": "CR2W",
     "ArchiveFileName": "C:\\Users\\andre\\OneDrive\\Desktop\\cyberpunk-gigs\\gig05_trauma_team\\source\\archive\\mod\\trauma_team\\npv\\av.ent"
   },
@@ -2046,7 +2046,7 @@
                     "DepotPath": {
                       "$type": "ResourcePath",
                       "$storage": "string",
-                      "$value": "base\\workspots\\player\\av\\player__stand_av__holding_on__01.workspot"
+                      "$value": "mod\\trauma_team\\npv\\v_door.workspot"
                     },
                     "Flags": "Obligatory"
                   }
@@ -2105,6 +2105,35 @@
                       "$type": "ResourcePath",
                       "$storage": "string",
                       "$value": "base\\open_world\\workspots\\work\\stand_aim_rifle.workspot"
+                    },
+                    "Flags": "Obligatory"
+                  }
+                },
+                {
+                  "$type": "gameOccupantSlotData",
+                  "exitOffsetFromSlot": {
+                    "$type": "Vector4",
+                    "W": 1,
+                    "X": 0,
+                    "Y": 0,
+                    "Z": 0
+                  },
+                  "role": "Passenger",
+                  "slotName": {
+                    "$type": "CName",
+                    "$storage": "string",
+                    "$value": "cc_g05_v_seat"
+                  },
+                  "syncAnimationTag": {
+                    "$type": "CName",
+                    "$storage": "string",
+                    "$value": "None"
+                  },
+                  "workSpotResource": {
+                    "DepotPath": {
+                      "$type": "ResourcePath",
+                      "$storage": "string",
+                      "$value": "mod\\trauma_team\\npv\\v_seat.workspot"
                     },
                     "Flags": "Obligatory"
                   }
@@ -2291,6 +2320,32 @@
                     "$type": "CName",
                     "$storage": "string",
                     "$value": "tt_2"
+                  }
+                },
+                {
+                  "$type": "entSlot",
+                  "boneName": {
+                    "$type": "CName",
+                    "$storage": "string",
+                    "$value": "None"
+                  },
+                  "relativePosition": {
+                    "$type": "Vector3",
+                    "X": 1.13,
+                    "Y": -0.379999995,
+                    "Z": 0.5
+                  },
+                  "relativeRotation": {
+                    "$type": "Quaternion",
+                    "i": 0,
+                    "j": 0,
+                    "k": 0.707106769,
+                    "r": 0.707106769
+                  },
+                  "slotName": {
+                    "$type": "CName",
+                    "$storage": "string",
+                    "$value": "cc_g05_v_seat"
                   }
                 }
               ]
@@ -5392,9 +5447,9 @@
                     "filterData": null,
                     "halfExtents": {
                       "$type": "Vector3",
-                      "X": 2.20000005,
-                      "Y": 4.5,
-                      "Z": 5
+                      "X": 0.00999999978,
+                      "Y": 0.00999999978,
+                      "Z": 0.00999999978
                     },
                     "isImported": 0,
                     "isObstacle": 0,
@@ -5413,7 +5468,7 @@
                         "W": 0,
                         "X": 0,
                         "Y": 0,
-                        "Z": 0
+                        "Z": -50
                       }
                     },
                     "material": {
@@ -6688,6 +6743,170 @@
                     "isAutoSpawn": 0,
                     "randomWeight": 1
                   }
+                },
+                {
+                  "HandleId": "33",
+                  "Data": {
+                    "$type": "entEffectDesc",
+                    "autoSpawnTag": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "_autospawn"
+                    },
+                    "compiledEffectInfo": {
+                      "$type": "worldCompiledEffectInfo",
+                      "componentNames": [
+                        {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "crystaldome_a"
+                        }
+                      ],
+                      "eventsSortedByRUID": [
+                        {
+                          "$type": "worldCompiledEffectEventInfo",
+                          "componentIndexMask": "1",
+                          "eventRUID": "1986875210859671552",
+                          "flags": 1,
+                          "placementIndexMask": "0"
+                        },
+                        {
+                          "$type": "worldCompiledEffectEventInfo",
+                          "componentIndexMask": "0",
+                          "eventRUID": "2466558209016176640",
+                          "flags": 1,
+                          "placementIndexMask": "0"
+                        }
+                      ],
+                      "placementInfos": [],
+                      "placementTags": [],
+                      "relativePositions": [],
+                      "relativeRotations": []
+                    },
+                    "effect": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "string",
+                        "$value": "base\\fx\\vehicles\\_crystal_dome\\v_crystal_dome_stop.effect"
+                      },
+                      "Flags": "Default"
+                    },
+                    "effectName": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "crystal_dome_stop"
+                    },
+                    "id": "2157579320185888768",
+                    "isAutoSpawn": 0,
+                    "randomWeight": 1
+                  }
+                },
+                {
+                  "HandleId": "34",
+                  "Data": {
+                    "$type": "entEffectDesc",
+                    "autoSpawnTag": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "_autospawn"
+                    },
+                    "compiledEffectInfo": {
+                      "$type": "worldCompiledEffectInfo",
+                      "componentNames": [
+                        {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "crystaldome_a"
+                        }
+                      ],
+                      "eventsSortedByRUID": [
+                        {
+                          "$type": "worldCompiledEffectEventInfo",
+                          "componentIndexMask": "1",
+                          "eventRUID": "1986875210859671552",
+                          "flags": 1,
+                          "placementIndexMask": "0"
+                        },
+                        {
+                          "$type": "worldCompiledEffectEventInfo",
+                          "componentIndexMask": "0",
+                          "eventRUID": "2466557682580692992",
+                          "flags": 1,
+                          "placementIndexMask": "0"
+                        }
+                      ],
+                      "placementInfos": [],
+                      "placementTags": [],
+                      "relativePositions": [],
+                      "relativeRotations": []
+                    },
+                    "effect": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "string",
+                        "$value": "mod\\trauma_team\\npv\\screen_start.effect"
+                      },
+                      "Flags": "Default"
+                    },
+                    "effectName": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "crystal_dome_start"
+                    },
+                    "id": "2157576802714296320",
+                    "isAutoSpawn": 0,
+                    "randomWeight": 1
+                  }
+                },
+                {
+                  "HandleId": "35",
+                  "Data": {
+                    "$type": "entEffectDesc",
+                    "autoSpawnTag": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "_autospawn"
+                    },
+                    "compiledEffectInfo": {
+                      "$type": "worldCompiledEffectInfo",
+                      "componentNames": [
+                        {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "crystaldome_a"
+                        }
+                      ],
+                      "eventsSortedByRUID": [
+                        {
+                          "$type": "worldCompiledEffectEventInfo",
+                          "componentIndexMask": "1",
+                          "eventRUID": "2074014886342553600",
+                          "flags": 1,
+                          "placementIndexMask": "0"
+                        }
+                      ],
+                      "placementInfos": [],
+                      "placementTags": [],
+                      "relativePositions": [],
+                      "relativeRotations": []
+                    },
+                    "effect": {
+                      "DepotPath": {
+                        "$type": "ResourcePath",
+                        "$storage": "string",
+                        "$value": "base\\fx\\vehicles\\_crystal_dome\\v_crystal_dome_noise.effect"
+                      },
+                      "Flags": "Default"
+                    },
+                    "effectName": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "crystal_dome_b"
+                    },
+                    "id": "2157581001934020608",
+                    "isAutoSpawn": 0,
+                    "randomWeight": 1
+                  }
                 }
               ],
               "forceLODLevel": -1,
@@ -6772,7 +6991,7 @@
                 "$value": "front_left_tire"
               },
               "parentTransform": {
-                "HandleId": "33",
+                "HandleId": "36",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -6922,7 +7141,7 @@
                 "$value": "back_right_tire"
               },
               "parentTransform": {
-                "HandleId": "34",
+                "HandleId": "37",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -7009,7 +7228,7 @@
                 "$value": "Slot9917"
               },
               "parentTransform": {
-                "HandleId": "35",
+                "HandleId": "38",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -7199,7 +7418,7 @@
                 "$value": "gas_tank"
               },
               "parentTransform": {
-                "HandleId": "36",
+                "HandleId": "39",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -7315,7 +7534,7 @@
               },
               "noInitialization": 0,
               "persistentState": {
-                "HandleId": "37",
+                "HandleId": "40",
                 "Data": {
                   "$type": "gameInventoryPS",
                   "accessible": 1,
@@ -7381,7 +7600,7 @@
                 "$value": "back_left_tire"
               },
               "parentTransform": {
-                "HandleId": "38",
+                "HandleId": "41",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -7502,7 +7721,7 @@
               "noSpecular": 0,
               "outerAngle": 45,
               "parentTransform": {
-                "HandleId": "39",
+                "HandleId": "42",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -7619,7 +7838,7 @@
               },
               "obstructionChangeTime": 0.200000003,
               "parentTransform": {
-                "HandleId": "40",
+                "HandleId": "43",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -7716,7 +7935,7 @@
                 "$value": "FX_slots"
               },
               "parentTransform": {
-                "HandleId": "41",
+                "HandleId": "44",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -8229,7 +8448,7 @@
                 "switchEvents": []
               },
               "parentTransform": {
-                "HandleId": "42",
+                "HandleId": "45",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -8399,7 +8618,7 @@
                 "$value": "0"
               },
               "sensorObject": {
-                "HandleId": "43",
+                "HandleId": "46",
                 "Data": {
                   "$type": "senseSensorObject",
                   "detectionCoolDownTime": 2,
@@ -8418,7 +8637,7 @@
               "shouldStartDetectingPlayerCached": 0,
               "uiWantedBarBB": null,
               "visibleObject": {
-                "HandleId": "44",
+                "HandleId": "47",
                 "Data": {
                   "$type": "senseVisibleObject",
                   "description": {
@@ -8516,7 +8735,7 @@
               "noSpecular": 0,
               "outerAngle": 45,
               "parentTransform": {
-                "HandleId": "45",
+                "HandleId": "48",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -8593,7 +8812,7 @@
               "autoHideDistance": 0,
               "effectDescs": [
                 {
-                  "HandleId": "46",
+                  "HandleId": "49",
                   "Data": {
                     "$type": "entEffectDesc",
                     "autoSpawnTag": {
@@ -8701,7 +8920,7 @@
                   }
                 },
                 {
-                  "HandleId": "47",
+                  "HandleId": "50",
                   "Data": {
                     "$type": "entEffectDesc",
                     "autoSpawnTag": {
@@ -8876,7 +9095,7 @@
                 "$value": "fx_explosion"
               },
               "parentTransform": {
-                "HandleId": "48",
+                "HandleId": "51",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -8930,7 +9149,7 @@
                 "$value": "AttitudeAgent"
               },
               "persistentState": {
-                "HandleId": "49",
+                "HandleId": "52",
                 "Data": {
                   "$type": "gameAttitudeAgentPS",
                   "cameraSkillChecks": null,
@@ -8992,7 +9211,7 @@
               "OnBraindanceFppChangeCallback": null,
               "OnBraindanceVisionModeChangeCallback": null,
               "persistentState": {
-                "HandleId": "50",
+                "HandleId": "53",
                 "Data": {
                   "$type": "gameScanningComponentPS",
                   "isBlocked": 0,
@@ -9017,7 +9236,7 @@
               "autoHideDistance": 0,
               "effectDescs": [
                 {
-                  "HandleId": "51",
+                  "HandleId": "54",
                   "Data": {
                     "$type": "entEffectDesc",
                     "autoSpawnTag": {
@@ -9090,7 +9309,7 @@
                   }
                 },
                 {
-                  "HandleId": "52",
+                  "HandleId": "55",
                   "Data": {
                     "$type": "entEffectDesc",
                     "autoSpawnTag": {
@@ -9171,7 +9390,7 @@
                   }
                 },
                 {
-                  "HandleId": "53",
+                  "HandleId": "56",
                   "Data": {
                     "$type": "entEffectDesc",
                     "autoSpawnTag": {
@@ -9311,7 +9530,7 @@
                 "$value": "SquadMember"
               },
               "persistentState": {
-                "HandleId": "54",
+                "HandleId": "57",
                 "Data": {
                   "$type": "gameSquadMemberComponentPS",
                   "entries": []
@@ -9420,7 +9639,7 @@
                 "$value": "Slot1188"
               },
               "parentTransform": {
-                "HandleId": "55",
+                "HandleId": "58",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -9501,7 +9720,7 @@
               "autoHideDistance": 0,
               "effectDescs": [
                 {
-                  "HandleId": "56",
+                  "HandleId": "59",
                   "Data": {
                     "$type": "entEffectDesc",
                     "autoSpawnTag": {
@@ -9587,7 +9806,7 @@
                   }
                 },
                 {
-                  "HandleId": "57",
+                  "HandleId": "60",
                   "Data": {
                     "$type": "entEffectDesc",
                     "autoSpawnTag": {
@@ -9751,7 +9970,7 @@
                   }
                 },
                 {
-                  "HandleId": "58",
+                  "HandleId": "61",
                   "Data": {
                     "$type": "entEffectDesc",
                     "autoSpawnTag": {
@@ -9830,7 +10049,7 @@
                   }
                 },
                 {
-                  "HandleId": "59",
+                  "HandleId": "62",
                   "Data": {
                     "$type": "entEffectDesc",
                     "autoSpawnTag": {
@@ -9987,7 +10206,7 @@
                   }
                 },
                 {
-                  "HandleId": "60",
+                  "HandleId": "63",
                   "Data": {
                     "$type": "entEffectDesc",
                     "autoSpawnTag": {
@@ -10277,7 +10496,7 @@
               "noSpecular": 0,
               "outerAngle": 45,
               "parentTransform": {
-                "HandleId": "61",
+                "HandleId": "64",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -10390,7 +10609,7 @@
               "overheatActive": 0,
               "overheatEffectBlackboard": null,
               "persistentState": {
-                "HandleId": "62",
+                "HandleId": "65",
                 "Data": {
                   "$type": "VehicleComponentPS",
                   "actionsWithDisabledRPGChecks": [],
@@ -10694,7 +10913,7 @@
               "autoHideDistance": 0,
               "effectDescs": [
                 {
-                  "HandleId": "63",
+                  "HandleId": "66",
                   "Data": {
                     "$type": "entEffectDesc",
                     "autoSpawnTag": {
@@ -10911,7 +11130,7 @@
                 "$value": "VFX"
               },
               "parentTransform": {
-                "HandleId": "64",
+                "HandleId": "67",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -10970,7 +11189,7 @@
                 "$value": "StatsComponent"
               },
               "persistentState": {
-                "HandleId": "65",
+                "HandleId": "68",
                 "Data": {
                   "$type": "gameStatsComponentPS"
                 }
@@ -11023,7 +11242,7 @@
               },
               "patrolBlackboard": null,
               "persistentState": {
-                "HandleId": "66",
+                "HandleId": "69",
                 "Data": {
                   "$type": "AIHumanComponentPS",
                   "aiRole": null,
@@ -11100,7 +11319,7 @@
                 "$value": "interaction"
               },
               "parentTransform": {
-                "HandleId": "67",
+                "HandleId": "70",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -11239,7 +11458,7 @@
               "noSpecular": 0,
               "outerAngle": 45,
               "parentTransform": {
-                "HandleId": "68",
+                "HandleId": "71",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -11419,7 +11638,7 @@
                 "areaParameters": []
               },
               "parentTransform": {
-                "HandleId": "69",
+                "HandleId": "72",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -11495,7 +11714,7 @@
                 "$value": "vision"
               },
               "persistentState": {
-                "HandleId": "70",
+                "HandleId": "73",
                 "Data": {
                   "$type": "gameVisionModeComponentPS",
                   "hideInDefaultMode": 0,
@@ -11560,7 +11779,7 @@
                 "$value": "TriggerActivator2203"
               },
               "parentTransform": {
-                "HandleId": "71",
+                "HandleId": "74",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -11639,7 +11858,7 @@
                 "$value": "Targeting4455"
               },
               "parentTransform": {
-                "HandleId": "72",
+                "HandleId": "75",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -11701,7 +11920,7 @@
                 "$value": "entityStub"
               },
               "persistentState": {
-                "HandleId": "73",
+                "HandleId": "76",
                 "Data": {
                   "$type": "gameEntityStubComponentPS",
                   "entityLocalPosition": {
@@ -11798,7 +12017,7 @@
                 "$value": "Debug_Shape0630"
               },
               "parentTransform": {
-                "HandleId": "74",
+                "HandleId": "77",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -11853,7 +12072,7 @@
               "$type": "FollowSlotsComponent",
               "followSlots": [
                 {
-                  "HandleId": "75",
+                  "HandleId": "78",
                   "Data": {
                     "$type": "FollowSlot",
                     "id": 0,
@@ -11879,7 +12098,7 @@
                   }
                 },
                 {
-                  "HandleId": "76",
+                  "HandleId": "79",
                   "Data": {
                     "$type": "FollowSlot",
                     "id": 0,
@@ -11905,7 +12124,7 @@
                   }
                 },
                 {
-                  "HandleId": "77",
+                  "HandleId": "80",
                   "Data": {
                     "$type": "FollowSlot",
                     "id": 0,
@@ -11931,7 +12150,7 @@
                   }
                 },
                 {
-                  "HandleId": "78",
+                  "HandleId": "81",
                   "Data": {
                     "$type": "FollowSlot",
                     "id": 0,
@@ -12003,7 +12222,7 @@
                 "$value": "Slot8284"
               },
               "parentTransform": {
-                "HandleId": "79",
+                "HandleId": "82",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -12086,7 +12305,7 @@
               },
               "overrideHeadlightsSettingsForPlayer": 0,
               "persistentState": {
-                "HandleId": "80",
+                "HandleId": "83",
                 "Data": {
                   "$type": "vehicleControllerPS",
                   "allowPassengerCameraSwitch": 0,
@@ -12186,7 +12405,7 @@
               "clientForcedLod": -1,
               "clientForcedVisibility": 0,
               "controlBinding": {
-                "HandleId": "81",
+                "HandleId": "84",
                 "Data": {
                   "$type": "entAnimationControlBinding",
                   "bindName": {
@@ -12267,7 +12486,7 @@
                 "$value": "root"
               },
               "parentTransform": {
-                "HandleId": "82",
+                "HandleId": "85",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -12352,7 +12571,7 @@
               "clientForcedLod": -1,
               "clientForcedVisibility": 0,
               "controlBinding": {
-                "HandleId": "83",
+                "HandleId": "86",
                 "Data": {
                   "$type": "entAnimationControlBinding",
                   "bindName": {
@@ -12433,7 +12652,7 @@
                 "$value": "deformation_rig"
               },
               "parentTransform": {
-                "HandleId": "84",
+                "HandleId": "87",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -12518,7 +12737,7 @@
                 "$value": "InteractionSlots"
               },
               "parentTransform": {
-                "HandleId": "85",
+                "HandleId": "88",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -12768,7 +12987,7 @@
               },
               "neighborMode": "eONLY_SELF",
               "parentTransform": {
-                "HandleId": "86",
+                "HandleId": "89",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -12885,7 +13104,7 @@
                 "switchEvents": []
               },
               "parentTransform": {
-                "HandleId": "87",
+                "HandleId": "90",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -12968,7 +13187,7 @@
                 "$value": "LightChannel5261"
               },
               "parentTransform": {
-                "HandleId": "88",
+                "HandleId": "91",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -13007,7 +13226,7 @@
               },
               "renderSceneLayerMask": "Default",
               "shape": {
-                "HandleId": "89",
+                "HandleId": "92",
                 "Data": {
                   "$type": "GeometryShape",
                   "faces": [],
@@ -14422,7 +14641,7 @@
                 "switchEvents": []
               },
               "parentTransform": {
-                "HandleId": "90",
+                "HandleId": "93",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -14517,7 +14736,7 @@
                 "$value": "TriggerActivator"
               },
               "parentTransform": {
-                "HandleId": "91",
+                "HandleId": "94",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -14617,7 +14836,7 @@
                 "$value": "Targeting"
               },
               "parentTransform": {
-                "HandleId": "92",
+                "HandleId": "95",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -14715,7 +14934,7 @@
                 "switchEvents": []
               },
               "parentTransform": {
-                "HandleId": "93",
+                "HandleId": "96",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -14819,7 +15038,7 @@
                 "switchEvents": []
               },
               "parentTransform": {
-                "HandleId": "94",
+                "HandleId": "97",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -14923,7 +15142,7 @@
                 "switchEvents": []
               },
               "parentTransform": {
-                "HandleId": "95",
+                "HandleId": "98",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -15027,7 +15246,7 @@
                 "switchEvents": []
               },
               "parentTransform": {
-                "HandleId": "96",
+                "HandleId": "99",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -15107,7 +15326,7 @@
                 "$value": "UI_slots"
               },
               "parentTransform": {
-                "HandleId": "97",
+                "HandleId": "100",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -15431,7 +15650,7 @@
                 "$value": "Repeller"
               },
               "parentTransform": {
-                "HandleId": "98",
+                "HandleId": "101",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -15508,7 +15727,7 @@
                 "$value": "gameplay_slots"
               },
               "parentTransform": {
-                "HandleId": "99",
+                "HandleId": "102",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -15660,7 +15879,7 @@
                 "switchEvents": []
               },
               "parentTransform": {
-                "HandleId": "100",
+                "HandleId": "103",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -15764,7 +15983,7 @@
                 "switchEvents": []
               },
               "parentTransform": {
-                "HandleId": "101",
+                "HandleId": "104",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -15814,7 +16033,7 @@
                 "DepotPath": {
                   "$type": "ResourcePath",
                   "$storage": "string",
-                  "$value": "base\\vehicles\\special\\av_zetatech_atlus\\entities\\meshes\\av_zetatech_atlus__ext01_interaction_collider.phys"
+                  "$value": "mod\\trauma_team\\npv\\av_cabin.phys"
                 },
                 "Flags": "Obligatory"
               },
@@ -15859,7 +16078,7 @@
                 "Flags": "Default"
               },
               "parentTransform": {
-                "HandleId": "102",
+                "HandleId": "105",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -15912,7 +16131,7 @@
               "autoHideDistance": 0,
               "effectDescs": [
                 {
-                  "HandleId": "103",
+                  "HandleId": "106",
                   "Data": {
                     "$type": "entEffectDesc",
                     "autoSpawnTag": {
@@ -16007,7 +16226,7 @@
                   }
                 },
                 {
-                  "HandleId": "104",
+                  "HandleId": "107",
                   "Data": {
                     "$type": "entEffectDesc",
                     "autoSpawnTag": {
@@ -16129,7 +16348,7 @@
                 "$value": "fx_cameraTransition"
               },
               "parentTransform": {
-                "HandleId": "105",
+                "HandleId": "108",
                 "Data": {
                   "$type": "entHardTransformBinding",
                   "bindName": {
@@ -16474,7 +16693,7 @@
                 "DepotPath": {
                   "$type": "ResourcePath",
                   "$storage": "string",
-                  "$value": "base\\workspots\\player\\av\\player__stand_av__holding_on__01.workspot"
+                  "$value": "mod\\trauma_team\\npv\\v_door.workspot"
                 },
                 "Flags": "Obligatory"
               }
@@ -16533,6 +16752,35 @@
                   "$type": "ResourcePath",
                   "$storage": "string",
                   "$value": "base\\open_world\\workspots\\work\\stand_aim_rifle.workspot"
+                },
+                "Flags": "Obligatory"
+              }
+            },
+            {
+              "$type": "gameOccupantSlotData",
+              "exitOffsetFromSlot": {
+                "$type": "Vector4",
+                "W": 1,
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              },
+              "role": "Passenger",
+              "slotName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "cc_g05_v_seat"
+              },
+              "syncAnimationTag": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "None"
+              },
+              "workSpotResource": {
+                "DepotPath": {
+                  "$type": "ResourcePath",
+                  "$storage": "string",
+                  "$value": "mod\\trauma_team\\npv\\v_seat.workspot"
                 },
                 "Flags": "Obligatory"
               }
@@ -16719,6 +16967,32 @@
                 "$type": "CName",
                 "$storage": "string",
                 "$value": "tt_2"
+              }
+            },
+            {
+              "$type": "entSlot",
+              "boneName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "None"
+              },
+              "relativePosition": {
+                "$type": "Vector3",
+                "X": 1.13,
+                "Y": -0.379999995,
+                "Z": 0.5
+              },
+              "relativeRotation": {
+                "$type": "Quaternion",
+                "i": 0,
+                "j": 0,
+                "k": 0.707106769,
+                "r": 0.707106769
+              },
+              "slotName": {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "cc_g05_v_seat"
               }
             }
           ]
@@ -20227,6 +20501,15 @@
             },
             {
               "HandleRefId": "32"
+            },
+            {
+              "HandleRefId": "33"
+            },
+            {
+              "HandleRefId": "34"
+            },
+            {
+              "HandleRefId": "35"
             }
           ],
           "forceLODLevel": -1,
@@ -20311,7 +20594,7 @@
             "$value": "front_left_tire"
           },
           "parentTransform": {
-            "HandleRefId": "33"
+            "HandleRefId": "36"
           }
         },
         {
@@ -20426,7 +20709,7 @@
             "$value": "back_right_tire"
           },
           "parentTransform": {
-            "HandleRefId": "34"
+            "HandleRefId": "37"
           }
         },
         {
@@ -20478,7 +20761,7 @@
             "$value": "Slot9917"
           },
           "parentTransform": {
-            "HandleRefId": "35"
+            "HandleRefId": "38"
           },
           "slots": [
             {
@@ -20633,7 +20916,7 @@
             "$value": "gas_tank"
           },
           "parentTransform": {
-            "HandleRefId": "36"
+            "HandleRefId": "39"
           }
         },
         {
@@ -20714,7 +20997,7 @@
           },
           "noInitialization": 0,
           "persistentState": {
-            "HandleRefId": "37"
+            "HandleRefId": "40"
           },
           "saveInventory": 0
         },
@@ -20775,7 +21058,7 @@
             "$value": "back_left_tire"
           },
           "parentTransform": {
-            "HandleRefId": "38"
+            "HandleRefId": "41"
           }
         },
         {
@@ -20861,7 +21144,7 @@
           "noSpecular": 0,
           "outerAngle": 45,
           "parentTransform": {
-            "HandleRefId": "39"
+            "HandleRefId": "42"
           },
           "pathTracingLightUsage": "PTLU_Everywhere",
           "pathTracingOverrideScaleGI": 1,
@@ -20943,7 +21226,7 @@
           },
           "obstructionChangeTime": 0.200000003,
           "parentTransform": {
-            "HandleRefId": "40"
+            "HandleRefId": "43"
           }
         },
         {
@@ -21005,7 +21288,7 @@
             "$value": "FX_slots"
           },
           "parentTransform": {
-            "HandleRefId": "41"
+            "HandleRefId": "44"
           },
           "slots": [
             {
@@ -21483,7 +21766,7 @@
             "switchEvents": []
           },
           "parentTransform": {
-            "HandleRefId": "42"
+            "HandleRefId": "45"
           },
           "TagList": {
             "$type": "redTagList",
@@ -21618,12 +21901,12 @@
             "$value": "0"
           },
           "sensorObject": {
-            "HandleRefId": "43"
+            "HandleRefId": "46"
           },
           "shouldStartDetectingPlayerCached": 0,
           "uiWantedBarBB": null,
           "visibleObject": {
-            "HandleRefId": "44"
+            "HandleRefId": "47"
           },
           "wantedLevelChangedCb": null,
           "wasPlayerLastReactionTarget": 0
@@ -21711,7 +21994,7 @@
           "noSpecular": 0,
           "outerAngle": 45,
           "parentTransform": {
-            "HandleRefId": "45"
+            "HandleRefId": "48"
           },
           "pathTracingLightUsage": "PTLU_Everywhere",
           "pathTracingOverrideScaleGI": 1,
@@ -21753,10 +22036,10 @@
           "autoHideDistance": 0,
           "effectDescs": [
             {
-              "HandleRefId": "46"
+              "HandleRefId": "49"
             },
             {
-              "HandleRefId": "47"
+              "HandleRefId": "50"
             }
           ],
           "forceLODLevel": -1,
@@ -21793,7 +22076,7 @@
             "$value": "fx_explosion"
           },
           "parentTransform": {
-            "HandleRefId": "48"
+            "HandleRefId": "51"
           },
           "renderSceneLayerMask": "Default"
         },
@@ -21812,7 +22095,7 @@
             "$value": "AttitudeAgent"
           },
           "persistentState": {
-            "HandleRefId": "49"
+            "HandleRefId": "52"
           }
         },
         {
@@ -21855,7 +22138,7 @@
           "OnBraindanceFppChangeCallback": null,
           "OnBraindanceVisionModeChangeCallback": null,
           "persistentState": {
-            "HandleRefId": "50"
+            "HandleRefId": "53"
           },
           "scannableData": [],
           "scanningBarText": {
@@ -21870,13 +22153,13 @@
           "autoHideDistance": 0,
           "effectDescs": [
             {
-              "HandleRefId": "51"
+              "HandleRefId": "54"
             },
             {
-              "HandleRefId": "52"
+              "HandleRefId": "55"
             },
             {
-              "HandleRefId": "53"
+              "HandleRefId": "56"
             }
           ],
           "forceLODLevel": -1,
@@ -21925,7 +22208,7 @@
             "$value": "SquadMember"
           },
           "persistentState": {
-            "HandleRefId": "54"
+            "HandleRefId": "57"
           }
         },
         {
@@ -22030,7 +22313,7 @@
             "$value": "Slot1188"
           },
           "parentTransform": {
-            "HandleRefId": "55"
+            "HandleRefId": "58"
           },
           "slots": [
             {
@@ -22076,19 +22359,19 @@
           "autoHideDistance": 0,
           "effectDescs": [
             {
-              "HandleRefId": "56"
-            },
-            {
-              "HandleRefId": "57"
-            },
-            {
-              "HandleRefId": "58"
-            },
-            {
               "HandleRefId": "59"
             },
             {
               "HandleRefId": "60"
+            },
+            {
+              "HandleRefId": "61"
+            },
+            {
+              "HandleRefId": "62"
+            },
+            {
+              "HandleRefId": "63"
             }
           ],
           "forceLODLevel": -1,
@@ -22210,7 +22493,7 @@
           "noSpecular": 0,
           "outerAngle": 45,
           "parentTransform": {
-            "HandleRefId": "61"
+            "HandleRefId": "64"
           },
           "pathTracingLightUsage": "PTLU_Everywhere",
           "pathTracingOverrideScaleGI": 1,
@@ -22288,7 +22571,7 @@
           "overheatActive": 0,
           "overheatEffectBlackboard": null,
           "persistentState": {
-            "HandleRefId": "62"
+            "HandleRefId": "65"
           },
           "preventionPassengers": 0,
           "quickhackMappinID": {
@@ -22328,7 +22611,7 @@
           "autoHideDistance": 0,
           "effectDescs": [
             {
-              "HandleRefId": "63"
+              "HandleRefId": "66"
             }
           ],
           "forceLODLevel": -1,
@@ -22365,7 +22648,7 @@
             "$value": "VFX"
           },
           "parentTransform": {
-            "HandleRefId": "64"
+            "HandleRefId": "67"
           },
           "renderSceneLayerMask": "Default"
         },
@@ -22389,7 +22672,7 @@
             "$value": "StatsComponent"
           },
           "persistentState": {
-            "HandleRefId": "65"
+            "HandleRefId": "68"
           }
         },
         {
@@ -22439,7 +22722,7 @@
           },
           "patrolBlackboard": null,
           "persistentState": {
-            "HandleRefId": "66"
+            "HandleRefId": "69"
           },
           "prereqsBlackboard": null,
           "scriptContext": {
@@ -22500,7 +22783,7 @@
             "$value": "interaction"
           },
           "parentTransform": {
-            "HandleRefId": "67"
+            "HandleRefId": "70"
           }
         },
         {
@@ -22604,7 +22887,7 @@
           "noSpecular": 0,
           "outerAngle": 45,
           "parentTransform": {
-            "HandleRefId": "68"
+            "HandleRefId": "71"
           },
           "pathTracingLightUsage": "PTLU_Everywhere",
           "pathTracingOverrideScaleGI": 1,
@@ -22749,7 +23032,7 @@
             "areaParameters": []
           },
           "parentTransform": {
-            "HandleRefId": "69"
+            "HandleRefId": "72"
           },
           "particlesDynamicTextureRes": {
             "DepotPath": {
@@ -22790,7 +23073,7 @@
             "$value": "vision"
           },
           "persistentState": {
-            "HandleRefId": "70"
+            "HandleRefId": "73"
           },
           "slaveObjectsToHighlight": [],
           "wasCleanedUp": 0
@@ -22845,7 +23128,7 @@
             "$value": "TriggerActivator2203"
           },
           "parentTransform": {
-            "HandleRefId": "71"
+            "HandleRefId": "74"
           },
           "radius": 3
         },
@@ -22889,7 +23172,7 @@
             "$value": "Targeting4455"
           },
           "parentTransform": {
-            "HandleRefId": "72"
+            "HandleRefId": "75"
           }
         },
         {
@@ -22916,7 +23199,7 @@
             "$value": "entityStub"
           },
           "persistentState": {
-            "HandleRefId": "73"
+            "HandleRefId": "76"
           }
         },
         {
@@ -22975,7 +23258,7 @@
             "$value": "Debug_Shape0630"
           },
           "parentTransform": {
-            "HandleRefId": "74"
+            "HandleRefId": "77"
           },
           "radius": 0.5,
           "renderSceneLayerMask": "Default",
@@ -22995,16 +23278,16 @@
           "$type": "FollowSlotsComponent",
           "followSlots": [
             {
-              "HandleRefId": "75"
-            },
-            {
-              "HandleRefId": "76"
-            },
-            {
-              "HandleRefId": "77"
-            },
-            {
               "HandleRefId": "78"
+            },
+            {
+              "HandleRefId": "79"
+            },
+            {
+              "HandleRefId": "80"
+            },
+            {
+              "HandleRefId": "81"
             }
           ],
           "id": "1622953728503226368",
@@ -23053,7 +23336,7 @@
             "$value": "Slot8284"
           },
           "parentTransform": {
-            "HandleRefId": "79"
+            "HandleRefId": "82"
           },
           "slots": [
             {
@@ -23101,7 +23384,7 @@
           },
           "overrideHeadlightsSettingsForPlayer": 0,
           "persistentState": {
-            "HandleRefId": "80"
+            "HandleRefId": "83"
           }
         },
         {
@@ -23153,7 +23436,7 @@
           "clientForcedLod": -1,
           "clientForcedVisibility": 0,
           "controlBinding": {
-            "HandleRefId": "81"
+            "HandleRefId": "84"
           },
           "facialSetup": {
             "DepotPath": {
@@ -23204,7 +23487,7 @@
             "$value": "root"
           },
           "parentTransform": {
-            "HandleRefId": "82"
+            "HandleRefId": "85"
           },
           "rig": {
             "DepotPath": {
@@ -23254,7 +23537,7 @@
           "clientForcedLod": -1,
           "clientForcedVisibility": 0,
           "controlBinding": {
-            "HandleRefId": "83"
+            "HandleRefId": "86"
           },
           "facialSetup": {
             "DepotPath": {
@@ -23305,7 +23588,7 @@
             "$value": "deformation_rig"
           },
           "parentTransform": {
-            "HandleRefId": "84"
+            "HandleRefId": "87"
           },
           "rig": {
             "DepotPath": {
@@ -23355,7 +23638,7 @@
             "$value": "InteractionSlots"
           },
           "parentTransform": {
-            "HandleRefId": "85"
+            "HandleRefId": "88"
           },
           "slots": [
             {
@@ -23570,7 +23853,7 @@
           },
           "neighborMode": "eONLY_SELF",
           "parentTransform": {
-            "HandleRefId": "86"
+            "HandleRefId": "89"
           },
           "priority": 20,
           "probeDataRef": {
@@ -23652,7 +23935,7 @@
             "switchEvents": []
           },
           "parentTransform": {
-            "HandleRefId": "87"
+            "HandleRefId": "90"
           },
           "TagList": {
             "$type": "redTagList",
@@ -23700,11 +23983,11 @@
             "$value": "LightChannel5261"
           },
           "parentTransform": {
-            "HandleRefId": "88"
+            "HandleRefId": "91"
           },
           "renderSceneLayerMask": "Default",
           "shape": {
-            "HandleRefId": "89"
+            "HandleRefId": "92"
           }
         },
         {
@@ -23767,7 +24050,7 @@
             "switchEvents": []
           },
           "parentTransform": {
-            "HandleRefId": "90"
+            "HandleRefId": "93"
           },
           "TagList": {
             "$type": "redTagList",
@@ -23827,7 +24110,7 @@
             "$value": "TriggerActivator"
           },
           "parentTransform": {
-            "HandleRefId": "91"
+            "HandleRefId": "94"
           },
           "radius": 0.699999988
         },
@@ -23892,7 +24175,7 @@
             "$value": "Targeting"
           },
           "parentTransform": {
-            "HandleRefId": "92"
+            "HandleRefId": "95"
           }
         },
         {
@@ -23955,7 +24238,7 @@
             "switchEvents": []
           },
           "parentTransform": {
-            "HandleRefId": "93"
+            "HandleRefId": "96"
           },
           "TagList": {
             "$type": "redTagList",
@@ -24024,7 +24307,7 @@
             "switchEvents": []
           },
           "parentTransform": {
-            "HandleRefId": "94"
+            "HandleRefId": "97"
           },
           "TagList": {
             "$type": "redTagList",
@@ -24093,7 +24376,7 @@
             "switchEvents": []
           },
           "parentTransform": {
-            "HandleRefId": "95"
+            "HandleRefId": "98"
           },
           "TagList": {
             "$type": "redTagList",
@@ -24162,7 +24445,7 @@
             "switchEvents": []
           },
           "parentTransform": {
-            "HandleRefId": "96"
+            "HandleRefId": "99"
           },
           "TagList": {
             "$type": "redTagList",
@@ -24207,7 +24490,7 @@
             "$value": "UI_slots"
           },
           "parentTransform": {
-            "HandleRefId": "97"
+            "HandleRefId": "100"
           },
           "slots": [
             {
@@ -24496,7 +24779,7 @@
             "$value": "Repeller"
           },
           "parentTransform": {
-            "HandleRefId": "98"
+            "HandleRefId": "101"
           },
           "radius": 1,
           "shape": "Capsule",
@@ -24538,7 +24821,7 @@
             "$value": "gameplay_slots"
           },
           "parentTransform": {
-            "HandleRefId": "99"
+            "HandleRefId": "102"
           },
           "slots": [
             {
@@ -24655,7 +24938,7 @@
             "switchEvents": []
           },
           "parentTransform": {
-            "HandleRefId": "100"
+            "HandleRefId": "103"
           },
           "TagList": {
             "$type": "redTagList",
@@ -24724,7 +25007,7 @@
             "switchEvents": []
           },
           "parentTransform": {
-            "HandleRefId": "101"
+            "HandleRefId": "104"
           },
           "TagList": {
             "$type": "redTagList",
@@ -24739,7 +25022,7 @@
             "DepotPath": {
               "$type": "ResourcePath",
               "$storage": "string",
-              "$value": "base\\vehicles\\special\\av_zetatech_atlus\\entities\\meshes\\av_zetatech_atlus__ext01_interaction_collider.phys"
+              "$value": "mod\\trauma_team\\npv\\av_cabin.phys"
             },
             "Flags": "Obligatory"
           },
@@ -24784,7 +25067,7 @@
             "Flags": "Default"
           },
           "parentTransform": {
-            "HandleRefId": "102"
+            "HandleRefId": "105"
           }
         },
         {
@@ -24802,10 +25085,10 @@
           "autoHideDistance": 0,
           "effectDescs": [
             {
-              "HandleRefId": "103"
+              "HandleRefId": "106"
             },
             {
-              "HandleRefId": "104"
+              "HandleRefId": "107"
             }
           ],
           "forceLODLevel": -1,
@@ -24842,7 +25125,7 @@
             "$value": "fx_cameraTransition"
           },
           "parentTransform": {
-            "HandleRefId": "105"
+            "HandleRefId": "108"
           },
           "renderSceneLayerMask": "Default"
         },
@@ -24865,7 +25148,7 @@
         "$value": "av_zetatech_atlus_basic_01_trama_team"
       },
       "entity": {
-        "HandleId": "106",
+        "HandleId": "109",
         "Data": {
           "$type": "vehicleAVBaseObject",
           "abandoned": 0,
@@ -25011,6 +25294,46 @@
             "$type": "ResourcePath",
             "$storage": "string",
             "$value": "mod\\trauma_team\\npv\\av.app"
+          },
+          "Flags": "Soft"
+        },
+        {
+          "DepotPath": {
+            "$type": "ResourcePath",
+            "$storage": "string",
+            "$value": "base\\fx\\vehicles\\_crystal_dome\\v_crystal_dome_stop.effect"
+          },
+          "Flags": "Soft"
+        },
+        {
+          "DepotPath": {
+            "$type": "ResourcePath",
+            "$storage": "string",
+            "$value": "mod\\trauma_team\\npv\\screen_start.effect"
+          },
+          "Flags": "Soft"
+        },
+        {
+          "DepotPath": {
+            "$type": "ResourcePath",
+            "$storage": "string",
+            "$value": "base\\fx\\vehicles\\_crystal_dome\\v_crystal_dome_noise.effect"
+          },
+          "Flags": "Soft"
+        },
+        {
+          "DepotPath": {
+            "$type": "ResourcePath",
+            "$storage": "string",
+            "$value": "mod\\trauma_team\\npv\\v_seat.workspot"
+          },
+          "Flags": "Soft"
+        },
+        {
+          "DepotPath": {
+            "$type": "ResourcePath",
+            "$storage": "string",
+            "$value": "mod\\trauma_team\\npv\\av_cabin.phys"
           },
           "Flags": "Soft"
         }
