@@ -40,10 +40,10 @@ public class DeadRingerEncounter extends ScriptableSystem {
     private let m_fleeTicks: Int32;
     private let m_charSent: Bool;
     private let m_mercNoDismember: Bool;
-    private let m_mercKillHp: Float;
     private let m_mercKilled: Bool;
     private let m_mercKillStage: Int32;
     private let m_mercKillTicks: Int32;
+    private let m_mercWoken: Bool;
     private let m_mercFleeing: Bool;
     private let m_floorTicks: Int32;
     private let m_mercBlind: Bool = true;
@@ -384,9 +384,9 @@ public class DeadRingerEncounter extends ScriptableSystem {
 
         if qs.GetFactStr("cc_g02_wakako_met") > 0
             && qs.GetFactStr("cc_g02_hit_reached") == 0
-            && (this.Near(pos, CCGig02Places.HitSite(), 30.0)
+            && (CCSharedWorld.Near(pos, CCGig02Places.HitSite(), 60.0, 6.0, 90.0)
                 // from below
-                || this.Near(pos, CCGig02Places.TojiPost(), 30.0)) {
+                || CCSharedWorld.Near(pos, CCGig02Places.TojiPost(), 60.0, 6.0, 90.0)) {
             qs.SetFactStr("cc_g02_hit_reached", 1);
         }
 
@@ -701,7 +701,8 @@ public class DeadRingerEncounter extends ScriptableSystem {
         }
 
         if !this.m_mercSpawned {
-            this.m_mercId = this.FindInCommunity(CCGig02Combat.MercEntry(), true);
+            let killOrdered: Bool = qs.GetFactStr("cc_g02_merc_kill_armed") > 0;
+            this.m_mercId = this.FindInCommunity(CCGig02Combat.MercEntry(), !killOrdered);
             if EntityID.IsDefined(this.m_mercId) {
                 this.m_mercSpawned = true;
                 qs.SetFactStr("cc_g02_merc_placed", 1);
@@ -748,6 +749,18 @@ public class DeadRingerEncounter extends ScriptableSystem {
                 qs.SetFactStr("cc_g02_merc_armed", 1);
                 armed = true;
             }
+        }
+
+        if !down && armed && this.m_mercWoken {
+            this.m_mercWoken = false;
+            qs.SetFactStr("cc_g02_merc_down", 1);
+            down = true;
+            NPCPuppet.ChangeHighLevelState(merc, gamedataNPCHighLevelState.Relaxed);
+        }
+        if !down && armed && ScriptedPuppet.IsUnconscious(merc) {
+            StatusEffectHelper.RemoveStatusEffect(merc, t"BaseStatusEffect.Unconscious");
+            StatusEffectHelper.RemoveAllStatusEffectsByType(merc, gamedataStatusEffectType.Unconscious);
+            this.m_mercWoken = true;
         }
 
         if !down && armed && hp > 0.0 && hp <= CCGig02Combat.MercDownAt() {
@@ -798,12 +811,11 @@ public class DeadRingerEncounter extends ScriptableSystem {
 
         let killArmed: Bool = qs.GetFactStr("cc_g02_merc_kill_armed") > 0;
         if killArmed && qs.GetFactStr("cc_g02_merc_dead") == 0
-            && !ScriptedPuppet.IsAlive(merc) {
+            && (!ScriptedPuppet.IsAlive(merc) || ScriptedPuppet.IsUnconscious(merc)) {
             qs.SetFactStr("cc_g02_merc_dead", 1);
         }
         if killArmed && ScriptedPuppet.IsAlive(merc) {
-            let hit: Bool = qs.GetFactStr("cc_g02_merc_hit") > 0
-                || (this.m_mercKillHp > 0.0 && hp < this.m_mercKillHp - 0.5);
+            let hit: Bool = qs.GetFactStr("cc_g02_merc_hit") > 0;
             if Equals(this.m_mercKillStage, 0) && hit {
                 let godsNow: ref<GodModeSystem> = GameInstance.GetGodModeSystem(game);
                 if Equals(this.m_mercMode, 2) {
@@ -838,7 +850,6 @@ public class DeadRingerEncounter extends ScriptableSystem {
                     }
                 }
             }
-            this.m_mercKillHp = hp;
         }
 
         let agent: ref<AttitudeAgent> = merc.GetAttitudeAgent();
@@ -1103,6 +1114,16 @@ public class DeadRingerEncounter extends ScriptableSystem {
             && qs.GetFactStr("cc_g02_merc_hit") == 0 {
             qs.SetFactStr("cc_g02_merc_hit", 1);
         }
+    }
+
+    public static func MercDied(game: GameInstance) -> Void {
+        let qs: ref<QuestsSystem> = GameInstance.GetQuestsSystem(game);
+        if !IsDefined(qs)
+            || qs.GetFactStr("cc_g02_merc_kill_armed") == 0
+            || qs.GetFactStr("cc_g02_merc_dead") > 0 {
+            return;
+        }
+        qs.SetFactStr("cc_g02_merc_dead", 1);
     }
 
     public static func TojiDied(game: GameInstance) -> Void {
@@ -1417,7 +1438,10 @@ public func CCGig02MarkQuest(on: Bool) -> Void {
 protected cb func OnHit(evt: ref<gameHitEvent>) -> Bool {
     let r: Bool = wrappedMethod(evt);
     if Equals(this.GetRecordID(), CCGig02Combat.MercRecord()) {
-        DeadRingerEncounter.MercWasHit(this.GetGame());
+        let by: ref<GameObject> = evt.attackData.GetInstigator();
+        if IsDefined(by) && by.IsPlayer() {
+            DeadRingerEncounter.MercWasHit(this.GetGame());
+        }
     }
     return r;
 }
@@ -1437,6 +1461,9 @@ protected cb func OnDeath(evt: ref<gameDeathEvent>) -> Bool {
     let r: Bool = wrappedMethod(evt);
     if Equals(this.GetRecordID(), CCGig02Combat.TojiRecord()) {
         DeadRingerEncounter.TojiDied(this.GetGame());
+    }
+    if Equals(this.GetRecordID(), CCGig02Combat.MercRecord()) {
+        DeadRingerEncounter.MercDied(this.GetGame());
     }
     return r;
 }

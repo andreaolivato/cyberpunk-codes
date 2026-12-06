@@ -264,6 +264,12 @@ Needs the Hodan Warsame mod, game 2.5 with Phantom Liberty, and ArchiveXL
 
 # Dead Ringer
 
+## 1.3.3 (2026-12-07)
+
+- **Fixed: Toji and the Claws did not appear if you came over the roofs.** Reported by xxSlazy and laptop.
+- **Fixed: killing the merc with a quickhack could leave the objective stuck.** Reported by kreatur00.
+- **Fixed: the merc could die by himself right after you chose to kill him.**
+
 ## 1.3.2 (2026-11-13)
 
 - **Fixed: Improved position for leaning near the rail while waiting for Char.** Reported by sattyre.
