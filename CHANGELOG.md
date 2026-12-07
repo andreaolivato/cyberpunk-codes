@@ -15,6 +15,14 @@ each mod's Nexus Changelog tab.
 
 # Join Trauma Team
 
+## 1.5.2 (2026-12-07)
+
+- **Added: ammo at the locker.** When you get changed before every shift (repeated ones too) you get 300 rounds of ammo for the SMG. Suggested by KingRooke.
+
+## 1.5.1 (2026-12-07)
+
+- **Fixed: AV and crew missing in the roof.** Increased the radius used by the script that checks and puts them back if missing. Reported by VyrByhere.
+
 ## 1.5.0 (2026-12-01)
 
 - **Changed: a brand new AV flight experience.** In the AV, V is seated with the crew instead of standing at the door. The door closes during the flight and becomes a screen showing the outside, exactly like Hanako's AV.

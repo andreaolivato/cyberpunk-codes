@@ -180,6 +180,10 @@ public abstract class CCG05Shift {
     public static func OnWayUp(pos: Vector4) -> Bool {
         return pos.X > -1325.0 && pos.X < -1255.0 && pos.Y > 1755.0 && pos.Y < 1775.0;
     }
+    public static func OnRoof(p: Vector4) -> Bool {
+        return p.Z > CCG05Shift.RoofLine() - 2.0 && p.X > -1396.0 && p.X < -1257.0
+            && p.Y > 1739.0 && p.Y < 1826.0;
+    }
     public static func StreetLine() -> Float { return 19.5; }
     public static func Outfit() -> TweakDBID { return t"Items.cc_g05_outfit"; }
     public static func Gun() -> TweakDBID { return t"Items.Preset_Dian_Trauma"; }
@@ -795,8 +799,7 @@ public class TraumaTeamShift extends ScriptableSystem {
             this.m_wasFlying = [false, false];
         }
         let p: Vector4 = player.GetWorldPosition();
-        let onRoof: Bool = p.Z > CCG05Shift.RoofLine() - 2.0 && p.X > -1396.0 && p.X < -1257.0
-            && p.Y > 1739.0 && p.Y < 1826.0;
+        let onRoof: Bool = CCG05Shift.OnRoof(p);
         let k: Int32 = 0;
         while k < 2 {
             let fact: String = "cc_g05_fly_x" + IntToString(k);
@@ -959,8 +962,7 @@ public class TraumaTeamShift extends ScriptableSystem {
             && qs.GetFactStr("cc_g05_suit_up") > 0 && qs.GetFactStr("cc_g05_board_taken") <= 0
             && qs.GetFactStr("cc_g05_on_shift") <= 0 && qs.GetFactStr("cc_g05_aboard") <= 0
             && qs.GetFactStr("cc_g05_s2_go") <= 0 && qs.GetFactStr("cc_g05_pad_lost") == 0;
-        if !waiting || Vector4.Distance(player.GetWorldPosition(), CCG05Shift.Pad()) > CCG05Shift.PadNear()
-                || !this.ResolveCommunity() {
+        if !waiting || !CCG05Shift.OnRoof(player.GetWorldPosition()) || !this.ResolveCommunity() {
             this.m_padTicks = 0;
             return;
         }
