@@ -1,0 +1,92 @@
+Character.cc_g07_staff_m:
+  $base: Character.CorpoManNoReaction
+  baseAttitudeGroup: friendly
+  tags:
+    - !append-once DoNotTriggerPrevention
+Character.cc_g07_staff_w:
+  $base: Character.CorpoWoman
+  reactionPreset: ReactionPresets.NoReaction
+  baseAttitudeGroup: friendly
+  tags:
+    - !append-once DoNotTriggerPrevention
+
+Character.cc_g07_nurse_w:
+  $base: Character.CorpoWoman
+  entityTemplatePath: base\characters\entities\service\service__medical_wa.ent
+  reactionPreset: ReactionPresets.NoReaction
+  baseAttitudeGroup: friendly
+  tags:
+    - !append-once DoNotTriggerPrevention
+Character.cc_g07_nurse_m:
+  $base: Character.CorpoManNoReaction
+  entityTemplatePath: base\characters\entities\service\service__medical_ma.ent
+  baseAttitudeGroup: friendly
+  tags:
+    - !append-once DoNotTriggerPrevention
+Character.cc_g07_lab:
+  $base: Character.CorpoManNoReaction
+  entityTemplatePath: base\characters\entities\service\service__worker_ma.ent
+  baseAttitudeGroup: friendly
+  tags:
+    - !append-once DoNotTriggerPrevention
+Character.cc_g07_cleaner:
+  $base: Character.CorpoManNoReaction
+  entityTemplatePath: base\characters\entities\service\service__municipial_ma.ent
+  baseAttitudeGroup: friendly
+  tags:
+    - !append-once DoNotTriggerPrevention
+Character.cc_g07_guard:
+  $base: Character.CorpoManNoReaction
+  entityTemplatePath: base\characters\entities\corpo\corpo__generic_ma.ent
+  baseAttitudeGroup: friendly
+  tags:
+    - !append-once DoNotTriggerPrevention
+Character.cc_g07_crew:
+  $base: Character.CorpoManNoReaction
+  entityTemplatePath: base\characters\entities\corpo\corpo__traumateam_ma.ent
+  baseAttitudeGroup: friendly
+  tags:
+    - !append-once DoNotTriggerPrevention
+    - !append-once Invulnerable
+Character.cc_g07_low_w:
+  $base: Character.CorpoWoman
+  entityTemplatePath: base\characters\entities\citizen\citizen__lowlife_wa.ent
+  reactionPreset: ReactionPresets.NoReaction
+  baseAttitudeGroup: friendly
+  tags:
+    - !append-once DoNotTriggerPrevention
+Character.cc_g07_low_m:
+  $base: Character.CorpoManNoReaction
+  entityTemplatePath: base\characters\entities\citizen\citizen__lowlife_ma.ent
+  baseAttitudeGroup: friendly
+  tags:
+    - !append-once DoNotTriggerPrevention
+Character.cc_g07_young_m:
+  $base: Character.CorpoManNoReaction
+  entityTemplatePath: base\characters\entities\citizen\citizen__youngster_ma.ent
+  baseAttitudeGroup: friendly
+  tags:
+    - !append-once DoNotTriggerPrevention
+Character.cc_g07_young_w:
+  $base: Character.CorpoWoman
+  entityTemplatePath: base\characters\entities\citizen\citizen__youngster_wa.ent
+  reactionPreset: ReactionPresets.NoReaction
+  baseAttitudeGroup: friendly
+  tags:
+    - !append-once DoNotTriggerPrevention
+Character.cc_g07_corpo_m:
+  $base: Character.CorpoManNoReaction
+  entityTemplatePath: base\characters\entities\citizen\citizen__corporat_ma.ent
+  baseAttitudeGroup: friendly
+  tags:
+    - !append-once DoNotTriggerPrevention
+Character.cc_g07_corpo_w:
+  $base: Character.CorpoWoman
+  entityTemplatePath: base\characters\entities\citizen\citizen__corporat_wa.ent
+  reactionPreset: ReactionPresets.NoReaction
+  baseAttitudeGroup: friendly
+  tags:
+    - !append-once DoNotTriggerPrevention
+
+Vehicle.cc_g07_av:
+  $base: Vehicle.q001_trauma_av

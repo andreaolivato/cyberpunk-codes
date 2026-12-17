@@ -3,7 +3,7 @@
     "WolvenKitVersion": "10.0.0-beta.1",
     "WKitJsonVersion": "0.0.9",
     "GameVersion": 2500,
-    "ExportedDateTime": "2026-11-14T23:29:35.2931015Z",
+    "ExportedDateTime": "2026-12-17T08:22:51.8090939Z",
     "DataType": "CR2W",
     "ArchiveFileName": "C:\\Users\\andre\\OneDrive\\Desktop\\cyberpunk-gigs\\gig05_trauma_team\\source\\archive\\mod\\trauma_team\\journal\\gig05.journal"
   },
@@ -359,7 +359,7 @@
                                                 "reference": {
                                                   "$type": "NodeRef",
                                                   "$storage": "string",
-                                                  "$value": "$/mod/cc_g05_cast/#cc_g05_lift_stop_0"
+                                                  "$value": "$/mod/cc_g05_cast/#cc_g05_locker"
                                                 },
                                                 "sceneActorContextName": {
                                                   "$type": "CName",
@@ -503,12 +503,107 @@
                                         "counter": 0,
                                         "description": {
                                           "unk1": "0",
-                                          "value": "cc-g05-obj-talk"
+                                          "value": "cc-g05-obj-elevator"
                                         },
                                         "districtID": "",
                                         "entries": [
                                           {
                                             "HandleId": "21",
+                                            "Data": {
+                                              "$type": "gameJournalQuestMapPin",
+                                              "enableGPS": 0,
+                                              "entries": [],
+                                              "id": "pin_elevator",
+                                              "journalEntryOverrideDataList": [],
+                                              "mappinData": {
+                                                "$type": "gamemappinsMappinData",
+                                                "active": 1,
+                                                "debugCaption": "",
+                                                "localizedCaption": {
+                                                  "unk1": "0",
+                                                  "value": "cc-g05-pin-pin-elevator"
+                                                },
+                                                "mappinType": {
+                                                  "$type": "TweakDBID",
+                                                  "$storage": "string",
+                                                  "$value": "Mappins.QuestStaticMappinDefinition"
+                                                },
+                                                "scriptData": null,
+                                                "variant": "QuestGiverVariant",
+                                                "visibleThroughWalls": 1
+                                              },
+                                              "offset": {
+                                                "$type": "Vector3",
+                                                "X": 0,
+                                                "Y": 0,
+                                                "Z": 0
+                                              },
+                                              "reference": {
+                                                "$type": "gameEntityReference",
+                                                "dynamicEntityUniqueName": {
+                                                  "$type": "CName",
+                                                  "$storage": "string",
+                                                  "$value": "None"
+                                                },
+                                                "names": [],
+                                                "reference": {
+                                                  "$type": "NodeRef",
+                                                  "$storage": "string",
+                                                  "$value": "$/mod/cc_g05_cast/#cc_g05_elevator_pin"
+                                                },
+                                                "sceneActorContextName": {
+                                                  "$type": "CName",
+                                                  "$storage": "string",
+                                                  "$value": "None"
+                                                },
+                                                "slotName": {
+                                                  "$type": "CName",
+                                                  "$storage": "string",
+                                                  "$value": "None"
+                                                },
+                                                "type": "EntityRef"
+                                              },
+                                              "slotName": {
+                                                "$type": "CName",
+                                                "$storage": "string",
+                                                "$value": "UI_Interaction"
+                                              },
+                                              "uiAnimation": {
+                                                "$type": "TweakDBID",
+                                                "$storage": "uint64",
+                                                "$value": "0"
+                                              }
+                                            }
+                                          }
+                                        ],
+                                        "id": "obj_elevator",
+                                        "itemID": {
+                                          "$type": "TweakDBID",
+                                          "$storage": "uint64",
+                                          "$value": "0"
+                                        },
+                                        "journalEntryOverrideDataList": [],
+                                        "locationPrefabRef": {
+                                          "$type": "NodeRef",
+                                          "$storage": "uint64",
+                                          "$value": "0"
+                                        },
+                                        "optional": 0
+                                      }
+                                    },
+                                    {
+                                      "HandleId": "22",
+                                      "Data": {
+                                        "$type": "gameJournalQuestObjective",
+                                        "counter": 0,
+                                        "description": {
+                                          "unk1": "0",
+                                          "value": "cc-g05-obj-talk"
+                                        },
+                                        "districtID": "",
+                                        "entries": [
+                                          {
+                                            "HandleId": "23",
                                             "Data": {
                                               "$type": "gameJournalQuestMapPin",
                                               "enableGPS": 0,
@@ -592,7 +687,7 @@
                                       }
                                     },
                                     {
-                                      "HandleId": "22",
+                                      "HandleId": "24",
                                       "Data": {
                                         "$type": "gameJournalQuestObjective",
                                         "counter": 0,
@@ -603,7 +698,7 @@
                                         "districtID": "",
                                         "entries": [
                                           {
-                                            "HandleId": "23",
+                                            "HandleId": "25",
                                             "Data": {
                                               "$type": "gameJournalQuestMapPin",
                                               "enableGPS": 0,
@@ -687,7 +782,7 @@
                                       }
                                     },
                                     {
-                                      "HandleId": "24",
+                                      "HandleId": "26",
                                       "Data": {
                                         "$type": "gameJournalQuestObjective",
                                         "counter": 0,
@@ -713,7 +808,7 @@
                                       }
                                     },
                                     {
-                                      "HandleId": "25",
+                                      "HandleId": "27",
                                       "Data": {
                                         "$type": "gameJournalQuestObjective",
                                         "counter": 0,
@@ -739,7 +834,7 @@
                                       }
                                     },
                                     {
-                                      "HandleId": "26",
+                                      "HandleId": "28",
                                       "Data": {
                                         "$type": "gameJournalQuestObjective",
                                         "counter": 0,
@@ -765,7 +860,7 @@
                                       }
                                     },
                                     {
-                                      "HandleId": "27",
+                                      "HandleId": "29",
                                       "Data": {
                                         "$type": "gameJournalQuestObjective",
                                         "counter": 0,
@@ -791,7 +886,7 @@
                                       }
                                     },
                                     {
-                                      "HandleId": "28",
+                                      "HandleId": "30",
                                       "Data": {
                                         "$type": "gameJournalQuestObjective",
                                         "counter": 0,
@@ -802,7 +897,7 @@
                                         "districtID": "",
                                         "entries": [
                                           {
-                                            "HandleId": "29",
+                                            "HandleId": "31",
                                             "Data": {
                                               "$type": "gameJournalQuestMapPin",
                                               "enableGPS": 0,
@@ -843,7 +938,7 @@
                                                 "reference": {
                                                   "$type": "NodeRef",
                                                   "$storage": "string",
-                                                  "$value": "$/mod/cc_g05_cast/#cc_g05_lift_stop_1"
+                                                  "$value": "$/mod/cc_g05_cast/#cc_g05_recruiter_pin"
                                                 },
                                                 "sceneActorContextName": {
                                                   "$type": "CName",
@@ -886,7 +981,7 @@
                                       }
                                     },
                                     {
-                                      "HandleId": "30",
+                                      "HandleId": "32",
                                       "Data": {
                                         "$type": "gameJournalQuestObjective",
                                         "counter": 0,
@@ -897,7 +992,7 @@
                                         "districtID": "",
                                         "entries": [
                                           {
-                                            "HandleId": "31",
+                                            "HandleId": "33",
                                             "Data": {
                                               "$type": "gameJournalQuestMapPin",
                                               "enableGPS": 0,
@@ -981,7 +1076,7 @@
                                       }
                                     },
                                     {
-                                      "HandleId": "32",
+                                      "HandleId": "34",
                                       "Data": {
                                         "$type": "gameJournalQuestObjective",
                                         "counter": 0,
@@ -1007,7 +1102,7 @@
                                       }
                                     },
                                     {
-                                      "HandleId": "33",
+                                      "HandleId": "35",
                                       "Data": {
                                         "$type": "gameJournalQuestObjective",
                                         "counter": 0,
@@ -1033,7 +1128,7 @@
                                       }
                                     },
                                     {
-                                      "HandleId": "34",
+                                      "HandleId": "36",
                                       "Data": {
                                         "$type": "gameJournalQuestObjective",
                                         "counter": 0,
@@ -1059,7 +1154,7 @@
                                       }
                                     },
                                     {
-                                      "HandleId": "35",
+                                      "HandleId": "37",
                                       "Data": {
                                         "$type": "gameJournalQuestObjective",
                                         "counter": 0,
@@ -1085,7 +1180,7 @@
                                       }
                                     },
                                     {
-                                      "HandleId": "36",
+                                      "HandleId": "38",
                                       "Data": {
                                         "$type": "gameJournalQuestObjective",
                                         "counter": 0,
@@ -1121,7 +1216,7 @@
                                 }
                               },
                               {
-                                "HandleId": "37",
+                                "HandleId": "39",
                                 "Data": {
                                   "$type": "gameJournalQuestDescription",
                                   "description": {

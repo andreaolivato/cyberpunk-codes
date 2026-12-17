@@ -16,6 +16,7 @@ My mods on Nexus Mods:
 - [Hodan Warsame](https://www.nexusmods.com/cyberpunk2077/mods/36816)
 - [Return Ticket](https://www.nexusmods.com/cyberpunk2077/mods/36829)
 - [Join Trauma Team](https://www.nexusmods.com/cyberpunk2077/mods/37338)
+- [Medical Center](https://www.nexusmods.com/cyberpunk2077/mods/41565)
 - [Negative Balance and Dead Ringer - Cosmopolitan Night City Patch](https://www.nexusmods.com/cyberpunk2077/mods/38282)
 
 This repo also has the translation kits for my gigs, if you want to translate them into your language:
@@ -30,7 +31,7 @@ This repo also has the translation kits for my gigs, if you want to translate th
 These are the World Builder source files exported from the game for the gigs where I create a new room or corridor. The source file must be opened in World Builder and exported to be imported into WolvenKit.
 
 - [Return Ticket building](mods/gig-04-return-ticket/world-builder/Return_Ticket_building.json)
-- [Join Trauma Team roof](mods/gig-05-trauma-team/world-builder/Join_Trauma_Team_roof.json)
+- [Medical Center](mods/gig-07-medical-center/world-builder/Medical_Center.json)
 
 If you want to check them or edit them, copy the file into `bin\x64\plugins\cyber_engine_tweaks\mods\entSpawner\data\objects`, then load it from the Projects tab in World Builder.
 

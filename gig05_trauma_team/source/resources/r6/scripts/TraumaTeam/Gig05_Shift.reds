@@ -1,4 +1,5 @@
 module CyberpunkCodes.Gig05
+import CyberpunkCodes.Shared.Gig05.*
 
 public abstract class CCG05Shift {
     public static func CommunityRef() -> String { return "$/mod/cc_g05_cast/#cc_g05_cast_com"; }
@@ -89,15 +90,16 @@ public abstract class CCG05Shift {
     // game hours
     public static func RestHours() -> Int32 { return 12; }
     // nisha
-    public static func Recruiter() -> Vector4 { return new Vector4(-1335.3, 1743.9, 18.2, 1.0); }
+    public static func Recruiter() -> Vector4 { return new Vector4(-1344.6, 1745.3, 18.2, 1.0); }
     public static func RecruiterGap() -> Float { return 60.0; }
     public static func LostNear() -> Float { return 25.0; }
     public static func LostOff() -> Float { return 10.0; }
     public static func LostTicks() -> Int32 { return 5; }
-    public static func Pad() -> Vector4 { return new Vector4(-1362.0, 1785.0, 128.0, 1.0); }
+    public static func CrewCard() -> TweakDBID { return t"Keycards.cc_g07_crew_card"; }
+    public static func Pad() -> Vector4 { return new Vector4(-1362.0, 1793.0, 128.0, 1.0); }
     public static func PadSpots() -> array<Vector4> {
-        return [new Vector4(-1361.0, 1779.4, 129.2, 1.0), new Vector4(-1357.0, 1781.6, 129.2, 1.0),
-                new Vector4(-1365.0, 1781.6, 129.2, 1.0)];
+        return [new Vector4(-1361.0, 1787.4, 129.2, 1.0), new Vector4(-1357.0, 1789.6, 129.2, 1.0),
+                new Vector4(-1365.0, 1789.6, 129.2, 1.0)];
     }
     public static func RoundV(a: Vector4, b: Vector4, v: Vector4) -> Vector4 {
         let ex: Float = b.X - a.X;
@@ -171,15 +173,24 @@ public abstract class CCG05Shift {
         if i == 5 { return new Vector4(-1121.36, -332.56, 55.36, 1.0); }
         if i == 6 { return new Vector4(-1248.78, 68.53, 8.01, 1.0); }
         if i == 7 { return new Vector4(-2431.02, -631.33, 7.32, 1.0); }
-        if i == 8 { return new Vector4(-1362.0, 1785.0, 129.2, 1.0); }
+        if i == 8 { return new Vector4(-1362.0, 1793.0, 129.2, 1.0); }
         return new Vector4(-1082.6, 1751.1, 129.2, 1.0);
     }
-    public static func LiftX() -> Float { return -1261.5; }
-    public static func LiftY() -> Float { return 1769.0; }
     public static func RoofLine() -> Float { return 128.5; }
-    public static func OnWayUp(pos: Vector4) -> Bool {
-        return pos.X > -1325.0 && pos.X < -1255.0 && pos.Y > 1755.0 && pos.Y < 1775.0;
+    public static func InCenterFrame(p: Vector4) -> Vector4 {
+        let dx: Float = p.X + 1334.405;
+        let dy: Float = p.Y - 1745.36;
+        return new Vector4(dx * 0.9961947 - dy * 0.0871557, dx * 0.0871557 + dy * 0.9961947, p.Z, 1.0);
     }
+    public static func InCenter(p: Vector4) -> Bool {
+        let c: Vector4 = CCG05Shift.InCenterFrame(p);
+        return c.Z > 17.0 && c.Z < 24.0 && c.X > -47.0 && c.X < 8.8 && c.Y > 0.3 && c.Y < 36.0;
+    }
+    public static func InArmory(p: Vector4) -> Bool {
+        let c: Vector4 = CCG05Shift.InCenterFrame(p);
+        return CCG05Shift.InCenter(p) && c.X > -38.5 && c.X < -27.0 && c.Y > 25.5 && c.Y < 34.5;
+    }
+    public static func RoofLanding() -> Vector4 { return new Vector4(-1374.4, 1775.96, 129.3, 1.0); }
     public static func OnRoof(p: Vector4) -> Bool {
         return p.Z > CCG05Shift.RoofLine() - 2.0 && p.X > -1396.0 && p.X < -1257.0
             && p.Y > 1739.0 && p.Y < 1826.0;
@@ -188,66 +199,12 @@ public abstract class CCG05Shift {
     public static func Outfit() -> TweakDBID { return t"Items.cc_g05_outfit"; }
     public static func Gun() -> TweakDBID { return t"Items.Preset_Dian_Trauma"; }
     public static func SaveLock() -> CName { return n"cc_g05_aboard"; }
-
-    public static func Hurry(ps: ref<LiftControllerPS>, game: GameInstance) -> Void {
-        let quick: ref<QuestSetLiftSpeed> = ps.ActionQuestSetLiftSpeed();
-        // 32s ride
-        quick.SetProperties(3.5);
-        GameInstance.GetPersistencySystem(game).QueuePSEvent(ps.GetID(), ps.GetClassName(), quick);
-    }
-
-    public static func CallPanelPress(owner: wref<GameObject>) -> Bool {
-        let panel: ref<ElevatorFloorTerminal> = owner as ElevatorFloorTerminal;
-        if !IsDefined(panel) {
-            return false;
-        }
-        let at: Vector4 = panel.GetWorldPosition();
-        if AbsF(at.X - CCG05Shift.LiftX()) > 10.0 || AbsF(at.Y - CCG05Shift.LiftY()) > 10.0 {
-            return false;
-        }
-        let parents: array<ref<DeviceComponentPS>>;
-        let panelPS: ref<ElevatorFloorTerminalControllerPS> = panel.GetDevicePS();
-        if !IsDefined(panelPS) {
-            return false;
-        }
-        panelPS.GetParents(parents);
-        let i: Int32 = 0;
-        while i < ArraySize(parents) {
-            let ps: ref<LiftControllerPS> = parents[i] as LiftControllerPS;
-            if IsDefined(ps) {
-                if !ps.IsMoving() {
-                    CCG05Shift.Hurry(ps, panel.GetGame());
-                    let move: ref<QuestGoToFloor> = ps.ActionQuestGoToFloor();
-                    // 1 = top
-                    move.SetProperties(at.Z > 100.0 ? 1 : 0);
-                    GameInstance.GetPersistencySystem(panel.GetGame()).QueuePSEvent(ps.GetID(), ps.GetClassName(), move);
-                }
-                return true;
-            }
-            i += 1;
-        }
-        return false;
-    }
-
-    public static func KeypadPress(owner: wref<GameObject>) -> Bool {
-        let lift: ref<LiftDevice> = owner as LiftDevice;
-        if !IsDefined(lift) {
-            return CCG05Shift.CallPanelPress(owner);
-        }
-        let at: Vector4 = lift.GetWorldPosition();
-        if AbsF(at.X - CCG05Shift.LiftX()) > 1.0 || AbsF(at.Y - CCG05Shift.LiftY()) > 1.0 {
-            return false;
-        }
-        let ps: ref<LiftControllerPS> = lift.GetDevicePS();
-        if IsDefined(ps) && !ps.IsMoving() {
-            CCG05Shift.Hurry(ps, lift.GetGame());
-            let move: ref<QuestGoToFloor> = ps.ActionQuestGoToFloor();
-            move.SetProperties(ps.GetActiveFloor() == 0 ? 1 : 0);
-            GameInstance.GetPersistencySystem(lift.GetGame()).QueuePSEvent(ps.GetID(), ps.GetClassName(), move);
-        }
-        return true;
-    }
 }
+
+@if(ModuleExists("CyberpunkCodes.Gig07"))
+public func CCG05HasCenter() -> Bool { return true; }
+@if(!ModuleExists("CyberpunkCodes.Gig07"))
+public func CCG05HasCenter() -> Bool { return false; }
 
 public class TraumaTeamShift extends ScriptableSystem {
 
@@ -297,6 +254,7 @@ public class TraumaTeamShift extends ScriptableSystem {
     private let m_screen: Int32;
     private let m_screenKnown: Bool;
     private let m_screenListener: Uint32;
+    private let m_hiredListener: Uint32;
 
     private func OnAttach() -> Void {
         this.m_settings = new CCG05Settings();
@@ -416,7 +374,11 @@ public class TraumaTeamShift extends ScriptableSystem {
         if this.m_fresh {
             this.m_fresh = false;
             this.AfterLoad(qs, player);
+            if !CCG05HasCenter() {
+                CCSharedHud.NotifyTyped(game, GetLocalizedTextByKey(n"cc-g05-need-center"), SimpleMessageType.Negative, 12.0);
+            }
         }
+        this.Card(game, qs, player);
         this.Ad(qs);
         let fighting: Bool = qs.GetFactStr("cc_g05_fight_on") > 0;
         if fighting {
@@ -447,6 +409,7 @@ public class TraumaTeamShift extends ScriptableSystem {
         this.AtLift(game, qs, player);
         this.NextShift(game, qs, player);
         this.RecruiterWatch(game, qs, player);
+        this.PadMoved(game, qs);
         this.PadWatch(game, qs, player);
         this.Helmet(game, qs, player);
         this.RoofTraffic(game, qs, player);
@@ -492,8 +455,15 @@ public class TraumaTeamShift extends ScriptableSystem {
         GameInstance.GetCallbackSystem().RegisterCallback(n"Input/Key", this, n"OnKey");
         this.m_screenListener = qs.RegisterListener(n"cc_g05_screen", this, n"OnScreenFact");
         this.m_screenKnown = false;
+        this.m_hiredListener = qs.RegisterListener(n"cc_g05_hired", this, n"OnHiredFact");
         qs.SetFactStr("cc_g05_warp", 0);
         this.m_padCount = 0;
+        let at: Vector4 = player.GetWorldPosition();
+        if at.Z > 25.0 && at.X > -1309.0 && at.X < -1255.0 && at.Y > 1755.0 && at.Y < 1775.0 {
+            let face: EulerAngles;
+            face.Yaw = 180.0;
+            GameInstance.GetTeleportationFacility(this.GetGameInstance()).Teleport(player, CCG05Shift.RoofLanding(), face);
+        }
         this.m_shieldReady = 0;
         this.ShieldOn(this.GetGameInstance(), player, false);
         if qs.GetFactStr("cc_g05_on_shift") > 0 {
@@ -819,11 +789,21 @@ public class TraumaTeamShift extends ScriptableSystem {
         }
     }
 
+    private func ShiftTaken(qs: ref<QuestsSystem>) -> Bool {
+        let done: Int32 = qs.GetFactStr("cc_g05_shift_done");
+        if qs.GetFactStr("cc_g05_posted") < done && qs.GetFactStr("cc_g05_pick") > 0 {
+            qs.SetFactStr("cc_g05_pick", 0);
+        }
+        return qs.GetFactStr("cc_g05_hired") > 0 && qs.GetFactStr("cc_g05_on_shift") <= 0
+            && (done <= 0 || qs.GetFactStr("cc_g05_s2_go") > 0
+                || qs.GetFactStr("cc_g05_pick") == 1 && qs.GetFactStr("cc_g05_posted") >= done);
+    }
+
     private func AtLift(game: GameInstance, qs: ref<QuestsSystem>, player: ref<PlayerPuppet>) -> Void {
         let pos: Vector4 = player.GetWorldPosition();
-        let z: Float = pos.Z;
-        if qs.GetFactStr("cc_g05_hired") > 0 && qs.GetFactStr("cc_g05_on_roof") <= 0
-                && z > CCG05Shift.RoofLine() && CCG05Shift.OnWayUp(pos) {
+        let inside: Bool = CCG05Shift.InCenter(pos);
+        if qs.GetFactStr("cc_g05_on_roof") <= 0 && this.ShiftTaken(qs)
+                && (CCG05Shift.InArmory(pos) || CCG05Shift.OnRoof(pos)) {
             qs.SetFactStr("cc_g05_on_roof", 1);
             let ts: ref<TransactionSystem> = GameInstance.GetTransactionSystem(game);
             if IsDefined(ts) && ItemID.IsValid(this.FindItem(ts, player, CCG05Shift.Outfit())) {
@@ -831,54 +811,8 @@ public class TraumaTeamShift extends ScriptableSystem {
             }
         }
         if qs.GetFactStr("cc_g05_on_shift") > 0 && qs.GetFactStr("cc_g05_at_street") <= 0
-                && z < CCG05Shift.StreetLine() {
+                && pos.Z < CCG05Shift.StreetLine() && !inside {
             qs.SetFactStr("cc_g05_at_street", 1);
-        }
-        this.ClearShaft(game, player);
-    }
-
-    private let m_shaftCleared: array<EntityID>;
-
-    private func ClearShaft(game: GameInstance, player: ref<PlayerPuppet>) -> Void {
-        let axis: Vector4 = new Vector4(CCG05Shift.LiftX(), CCG05Shift.LiftY(), 0.0, 1.0);
-        let at: Vector4 = player.GetWorldPosition();
-        at.Z = 0.0;
-        if Vector4.Distance(at, axis) > 60.0 {
-            return;
-        }
-        let query: TargetSearchQuery = TSQ_NPC();
-        query.testedSet = TargetingSet.Complete;
-        query.includeSecondaryTargets = false;
-        query.ignoreInstigator = true;
-        query.maxDistance = 80.0;
-        query.filterObjectByDistance = true;
-        let parts: array<TS_TargetPartInfo>;
-        GameInstance.GetTargetingSystem(game).GetTargetParts(player, query, parts);
-        let i: Int32 = 0;
-        while i < ArraySize(parts) {
-            let car: ref<VehicleObject> = TS_TargetPartInfo.GetComponent(parts[i]).GetEntity() as VehicleObject;
-            if IsDefined(car) && !ArrayContains(this.m_shaftCleared, car.GetEntityID()) {
-                let p: Vector4 = car.GetWorldPosition();
-                let flat: Vector4 = new Vector4(p.X, p.Y, 0.0, 1.0);
-                if Vector4.Distance(flat, axis) < 4.5 && p.Z < CCG05Shift.RoofLine() - 20.0
-                        && !car.IsPlayerVehicle()
-                        && VehicleComponent.GetNumberOfOccupiedSlots(game, car) == 0 {
-                    ArrayPush(this.m_shaftCleared, car.GetEntityID());
-                    this.DisposeByName(car);
-                }
-            }
-            i += 1;
-        }
-    }
-
-    private func DisposeByName(body: ref<IScriptable>) -> Void {
-        let cls: ref<ReflectionClass> = Reflection.GetClassOf(body);
-        if !IsDefined(cls) {
-            return;
-        }
-        let fn: ref<ReflectionMemberFunc> = cls.GetFunction(n"Dispose");
-        if IsDefined(fn) {
-            fn.Call(body);
         }
     }
 
@@ -948,6 +882,32 @@ public class TraumaTeamShift extends ScriptableSystem {
             this.m_lostTicks = 0;
             qs.SetFactStr("cc_g05_recruiter_lost", 1);
         }
+    }
+
+    private func PadMoved(game: GameInstance, qs: ref<QuestsSystem>) -> Void {
+        if qs.GetFactStr("cc_g05_hired") <= 0 || qs.GetFactStr("cc_g05_aboard") > 0 || !this.ResolveCommunity() {
+            return;
+        }
+        let avs: array<ref<GameObject>>;
+        GetGameObjectsFromSpawnerEntityID(this.m_comId, [n"av"], game, avs);
+        if ArraySize(avs) == 0 || !IsDefined(avs[0]) {
+            return;
+        }
+        let at: Vector4 = avs[0].GetWorldPosition();
+        let pad: Vector4 = CCG05Shift.Pad();
+        if AbsF(at.X - pad.X) > 1.5 || AbsF(at.Y - (pad.Y - 8.0)) > 1.5 || AbsF(at.Z - pad.Z) > 4.0 {
+            return;
+        }
+        if qs.GetFactStr("cc_g05_on_shift") <= 0 {
+            if qs.GetFactStr("cc_g05_pad_lost") == 0 && this.m_padRest <= 0 {
+                this.m_padRest = CCG05Shift.PadRest();
+                qs.SetFactStr("cc_g05_pad_lost", 1);
+            }
+            return;
+        }
+        let face: EulerAngles;
+        face.Yaw = avs[0].GetWorldYaw();
+        GameInstance.GetTeleportationFacility(game).Teleport(avs[0], new Vector4(pad.X, pad.Y, at.Z, 1.0), face);
     }
 
     private func PadWatch(game: GameInstance, qs: ref<QuestsSystem>, player: ref<PlayerPuppet>) -> Void {
@@ -1050,6 +1010,22 @@ public class TraumaTeamShift extends ScriptableSystem {
             this.m_warping = false;
             qs.SetFactStr("cc_g05_warp", 0);
             qs.SetFactStr("cc_g05_warp_done", 1);
+        }
+    }
+
+    public final func OnHiredFact(value: Int32) -> Void {
+        let game: GameInstance = this.GetGameInstance();
+        this.Card(game, GameInstance.GetQuestsSystem(game), GetPlayer(game));
+    }
+
+    private func Card(game: GameInstance, qs: ref<QuestsSystem>, player: ref<PlayerPuppet>) -> Void {
+        if !IsDefined(qs) || !IsDefined(player) || !CCG05HasCenter() || qs.GetFactStr("cc_g05_hired") <= 0 {
+            return;
+        }
+        let ts: ref<TransactionSystem> = GameInstance.GetTransactionSystem(game);
+        let card: ItemID = ItemID.FromTDBID(CCG05Shift.CrewCard());
+        if IsDefined(ts) && !ts.HasItem(player, card) {
+            ts.GiveItem(player, card, 1);
         }
     }
 
@@ -1457,7 +1433,7 @@ public class TraumaTeamShift extends ScriptableSystem {
     }
 
     private func Ad(qs: ref<QuestsSystem>) -> Void {
-        if qs.GetFactStr("cc_g05_ad_go") > 0 {
+        if qs.GetFactStr("cc_g05_ad_go") > 0 || !CCG05HasCenter() {
             return;
         }
         if qs.GetFactStr("q101_enable_side_content") <= 0 {
@@ -1848,22 +1824,6 @@ public class CCG05ShiftTick extends DelayCallback {
             this.system.Tick();
         }
     }
-}
-
-@wrapMethod(DeviceInkGameControllerBase)
-protected cb func OnDeviceActionCallback(e: ref<inkPointerEvent>) -> Bool {
-    if e.IsAction(n"click") && CCG05Shift.KeypadPress(this.GetOwnerEntity() as GameObject) {
-        return true;
-    }
-    return wrappedMethod(e);
-}
-
-@wrapMethod(DeviceInkGameControllerBase)
-protected cb func OnExecuteButtonAction(widget: wref<inkWidget>) -> Bool {
-    if CCG05Shift.KeypadPress(this.GetOwnerEntity() as GameObject) {
-        return true;
-    }
-    return wrappedMethod(widget);
 }
 
 @wrapMethod(NPCPuppet)

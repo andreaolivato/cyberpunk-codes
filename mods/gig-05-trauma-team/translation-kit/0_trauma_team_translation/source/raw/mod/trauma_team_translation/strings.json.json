@@ -40,7 +40,7 @@
             },
             {
               "$type": "localizationPersistenceOnScreenEntry",
-              "femaleVariant": "Take the staff elevator to the roof",
+              "femaleVariant": "Go to the armory inside the Medical Center",
               "maleVariant": "",
               "primaryKey": "0",
               "secondaryKey": "cc-g05-obj-up"
@@ -61,6 +61,13 @@
             },
             {
               "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Take the elevator to the roof",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "cc-g05-obj-elevator"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
               "femaleVariant": "Talk to the crew leader",
               "maleVariant": "",
               "primaryKey": "0",
@@ -68,7 +75,7 @@
             },
             {
               "$type": "localizationPersistenceOnScreenEntry",
-              "femaleVariant": "Take the elevator down",
+              "femaleVariant": "Take the elevator down and leave the Medical Center",
               "maleVariant": "",
               "primaryKey": "0",
               "secondaryKey": "cc-g05-obj-down"
@@ -264,6 +271,13 @@
             },
             {
               "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Join Trauma Team needs the mod Medical Center. Install it, then load this save again.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "cc-g05-need-center"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
               "femaleVariant": "Trauma Team recruiter",
               "maleVariant": "",
               "primaryKey": "0",
@@ -271,14 +285,14 @@
             },
             {
               "$type": "localizationPersistenceOnScreenEntry",
-              "femaleVariant": "Staff elevator",
+              "femaleVariant": "Armory",
               "maleVariant": "",
               "primaryKey": "0",
               "secondaryKey": "cc-g05-pin-pin-up"
             },
             {
               "$type": "localizationPersistenceOnScreenEntry",
-              "femaleVariant": "Staff elevator",
+              "femaleVariant": "Medical Center exit",
               "maleVariant": "",
               "primaryKey": "0",
               "secondaryKey": "cc-g05-pin-pin-down"
@@ -383,21 +397,21 @@
             },
             {
               "$type": "localizationPersistenceOnScreenEntry",
-              "femaleVariant": "Shifts available. Same crew, your pick of shift. Ask at intake outside the Medical Center, 12 hours after your last shift.\n\nNew shifts will be posted here.",
+              "femaleVariant": "You can work any shift again. Just meet the recruiter outside the Medical Center, at least 12 hours after your last shift.\n\nNew shifts will be announced here.",
               "maleVariant": "",
               "primaryKey": "0",
               "secondaryKey": "cc-g05-msg-repeat"
             },
             {
               "$type": "localizationPersistenceOnScreenEntry",
-              "femaleVariant": "New shift posted. Your crew is waiting on the roof. Staff elevator, then the armory.",
+              "femaleVariant": "New shift posted. Your crew is waiting on the roof. Get changed in the armory, then take the elevator up. Your crew card opens both.",
               "maleVariant": "",
               "primaryKey": "0",
               "secondaryKey": "cc-g05-msg-s2"
             },
             {
               "$type": "localizationPersistenceOnScreenEntry",
-              "femaleVariant": "Second shift logged. Fees paid, less a refund for every client lost.\n\nFrom now on intake can put you on either shift.",
+              "femaleVariant": "Second shift logged. Fees paid, minus penalties for every client lost.",
               "maleVariant": "",
               "primaryKey": "0",
               "secondaryKey": "cc-g05-msg-s2-done"

@@ -3,7 +3,7 @@
     "WolvenKitVersion": "10.0.0-beta.1",
     "WKitJsonVersion": "0.0.9",
     "GameVersion": 2500,
-    "ExportedDateTime": "2026-11-12T14:34:35.8777456Z",
+    "ExportedDateTime": "2026-12-17T08:25:13.5869364Z",
     "DataType": "CR2W",
     "ArchiveFileName": "C:\\Users\\andre\\OneDrive\\Desktop\\cyberpunk-gigs\\gig05_trauma_team\\source\\archive\\mod\\trauma_team\\scenes\\gig05_interview.scene"
   },
@@ -640,40 +640,6 @@
             "localeId": "en_us",
             "locstringId": {
               "$type": "scnlocLocstringId",
-              "ruid": "3368026395402089296"
-            },
-            "signature": {
-              "$type": "scnlocSignature",
-              "val": "3"
-            },
-            "variantId": {
-              "$type": "scnlocVariantId",
-              "ruid": "2874729812318272884"
-            },
-            "vpeIndex": 18
-          },
-          {
-            "$type": "scnlocLocStoreEmbeddedVariantDescriptorEntry",
-            "localeId": "db_db",
-            "locstringId": {
-              "$type": "scnlocLocstringId",
-              "ruid": "3368026395402089296"
-            },
-            "signature": {
-              "$type": "scnlocSignature",
-              "val": "3"
-            },
-            "variantId": {
-              "$type": "scnlocVariantId",
-              "ruid": "3178800044830973669"
-            },
-            "vpeIndex": 19
-          },
-          {
-            "$type": "scnlocLocStoreEmbeddedVariantDescriptorEntry",
-            "localeId": "en_us",
-            "locstringId": {
-              "$type": "scnlocLocstringId",
               "ruid": "3368042888076512461"
             },
             "signature": {
@@ -684,7 +650,7 @@
               "$type": "scnlocVariantId",
               "ruid": "3352978645216097721"
             },
-            "vpeIndex": 20
+            "vpeIndex": 18
           },
           {
             "$type": "scnlocLocStoreEmbeddedVariantDescriptorEntry",
@@ -701,7 +667,7 @@
               "$type": "scnlocVariantId",
               "ruid": "3091695193746735528"
             },
-            "vpeIndex": 21
+            "vpeIndex": 19
           }
         ],
         "vpEntries": [
@@ -847,22 +813,6 @@
             "variantId": {
               "$type": "scnlocVariantId",
               "ruid": "2807439200223974438"
-            }
-          },
-          {
-            "$type": "scnlocLocStoreEmbeddedVariantPayloadEntry",
-            "content": "Staff elevator\u0027s out in the tank yard, up to the roof.",
-            "variantId": {
-              "$type": "scnlocVariantId",
-              "ruid": "2874729812318272884"
-            }
-          },
-          {
-            "$type": "scnlocLocStoreEmbeddedVariantPayloadEntry",
-            "content": "Staff elevator\u0027s out in the tank yard, up to the roof.",
-            "variantId": {
-              "$type": "scnlocVariantId",
-              "ruid": "3178800044830973669"
             }
           },
           {
@@ -4477,227 +4427,6 @@
                       "startTime": 0,
                       "type": "0"
                     }
-                  },
-                  {
-                    "HandleId": "53",
-                    "Data": {
-                      "$type": "scnDialogLineEvent",
-                      "additionalSpeakers": {
-                        "$type": "scnAdditionalSpeakers",
-                        "executionTag": 0,
-                        "role": "Full",
-                        "speakers": []
-                      },
-                      "duration": 3710,
-                      "executionTagFlags": 0,
-                      "id": {
-                        "$type": "scnSceneEventId",
-                        "id": "3115142167240305128"
-                      },
-                      "scalingData": null,
-                      "screenplayLineId": {
-                        "$type": "scnscreenplayItemId",
-                        "id": 2305
-                      },
-                      "startTime": 600,
-                      "type": "0",
-                      "visualStyle": "regular",
-                      "voParams": {
-                        "$type": "scnDialogLineVoParams",
-                        "alwaysUseBrainGender": 0,
-                        "customVoEvent": {
-                          "$type": "CName",
-                          "$storage": "string",
-                          "$value": "None"
-                        },
-                        "disableHeadMovement": 0,
-                        "ignoreSpeakerIncapacitation": 1,
-                        "isHolocallSpeaker": 0,
-                        "voContext": "Vo_Context_Quest",
-                        "voExpression": "Vo_Expression_Spoken"
-                      }
-                    }
-                  },
-                  {
-                    "HandleId": "54",
-                    "Data": {
-                      "$type": "scnPlaySkAnimEvent",
-                      "actorComponent": {
-                        "$type": "CName",
-                        "$storage": "string",
-                        "$value": "body"
-                      },
-                      "animData": {
-                        "$type": "scneventsPlayAnimEventExData",
-                        "basic": {
-                          "$type": "scneventsPlayAnimEventData",
-                          "blendIn": 0.5,
-                          "blendInCurve": "SinusoidalEaseInOut",
-                          "blendOut": 0.5,
-                          "blendOutCurve": "SinusoidalEaseInOut",
-                          "clipEnd": 0,
-                          "clipFront": 0,
-                          "stretch": 1
-                        },
-                        "bodyPartMask": {
-                          "$type": "CName",
-                          "$storage": "string",
-                          "$value": "chest_upper_bdy"
-                        },
-                        "weight": 1
-                      },
-                      "animName": {
-                        "HandleId": "55",
-                        "Data": {
-                          "$type": "scnAnimName",
-                          "type": "direct",
-                          "unk1": [
-                            {
-                              "$type": "CName",
-                              "$storage": "string",
-                              "$value": "stand__arms_crossed_front__01__describe_right__02"
-                            }
-                          ],
-                          "unk2": []
-                        }
-                      },
-                      "blendOverride": "CopyPitch_CopyYaw",
-                      "cameraBlendInDuration": 1,
-                      "cameraBlendOutDuration": 1,
-                      "cameraParallaxSpace": "Trajectory",
-                      "cameraParallaxWeight": 0,
-                      "cameraUseTrajectorySpace": 1,
-                      "convertToAdditive": 1,
-                      "duration": 3267,
-                      "enableWorldSpaceSmoothing": 1,
-                      "executionTagFlags": 0,
-                      "eyesBlendAdditive": 1,
-                      "FPPControlActive": 0,
-                      "gameplayAnimName": {
-                        "HandleId": "56",
-                        "Data": {
-                          "$type": "scnAnimName",
-                          "type": "direct",
-                          "unk1": [
-                            {
-                              "$type": "CName",
-                              "$storage": "string",
-                              "$value": "None"
-                            }
-                          ],
-                          "unk2": []
-                        }
-                      },
-                      "genderSpecificParams": [],
-                      "id": {
-                        "$type": "scnSceneEventId",
-                        "id": "2922730737512953240"
-                      },
-                      "idleIsMountedWorkspot": 0,
-                      "isSceneCarrying": 0,
-                      "lowerFaceBlendAdditive": 1,
-                      "muteAnimEvents": "0",
-                      "neckWeight": 1,
-                      "performer": {
-                        "$type": "scnPerformerId",
-                        "id": 1
-                      },
-                      "pitchLimitBottom": 0,
-                      "pitchLimitTop": 0,
-                      "playerData": {
-                        "$type": "scnPlayerAnimData",
-                        "isEndOfCarryingAnimation": 0,
-                        "tierData": null,
-                        "unmountBodyCarry": 1,
-                        "useZSnapping": 0
-                      },
-                      "poseBlendOutWorkspot": null,
-                      "rootMotionData": {
-                        "$type": "scnPlaySkAnimRootMotionData",
-                        "customBlendInCurve": "SinusoidalEaseInOut",
-                        "customBlendInTime": -1,
-                        "enabled": 0,
-                        "meshDissolvingEnabled": 1,
-                        "originMarker": {
-                          "$type": "scnMarker",
-                          "entityRef": {
-                            "$type": "gameEntityReference",
-                            "dynamicEntityUniqueName": {
-                              "$type": "CName",
-                              "$storage": "string",
-                              "$value": "None"
-                            },
-                            "names": [],
-                            "reference": {
-                              "$type": "NodeRef",
-                              "$storage": "uint64",
-                              "$value": "0"
-                            },
-                            "sceneActorContextName": {
-                              "$type": "CName",
-                              "$storage": "string",
-                              "$value": "None"
-                            },
-                            "slotName": {
-                              "$type": "CName",
-                              "$storage": "string",
-                              "$value": "None"
-                            },
-                            "type": "EntityRef"
-                          },
-                          "isMounted": 1,
-                          "localMarkerId": {
-                            "$type": "CName",
-                            "$storage": "string",
-                            "$value": "None"
-                          },
-                          "nodeRef": {
-                            "$type": "NodeRef",
-                            "$storage": "uint64",
-                            "$value": "0"
-                          },
-                          "slotName": {
-                            "$type": "CName",
-                            "$storage": "string",
-                            "$value": "None"
-                          },
-                          "type": "Global"
-                        },
-                        "originOffset": {
-                          "$type": "Transform",
-                          "orientation": {
-                            "$type": "Quaternion",
-                            "i": 0,
-                            "j": 0,
-                            "k": 0,
-                            "r": 1
-                          },
-                          "position": {
-                            "$type": "Vector4",
-                            "W": 0,
-                            "X": 0,
-                            "Y": 0,
-                            "Z": 0
-                          }
-                        },
-                        "placementMode": "Blend",
-                        "removePitchRollRotation": 1,
-                        "snapToGround": 0,
-                        "snapToGroundEnd": 0,
-                        "snapToGroundStart": 0,
-                        "trajectoryLOD": [],
-                        "vehicleChangePhysicsState": 1,
-                        "vehicleEnabledPhysicsOnEnd": 1
-                      },
-                      "scalingData": null,
-                      "startTime": 650,
-                      "stayInScene": 0,
-                      "type": "0",
-                      "upperFaceBlendAdditive": 1,
-                      "vehicleProceduralCameraWeight": 0,
-                      "yawLimitLeft": 0,
-                      "yawLimitRight": 0
-                    }
                   }
                 ],
                 "ffStrategy": "automatic",
@@ -4741,18 +4470,18 @@
                 ],
                 "sectionDuration": {
                   "$type": "scnSceneTime",
-                  "stu": 4310
+                  "stu": 700
                 }
               }
             },
             {
-              "HandleId": "57",
+              "HandleId": "53",
               "Data": {
                 "$type": "scnSectionNode",
                 "actorBehaviors": [],
                 "events": [
                   {
-                    "HandleId": "58",
+                    "HandleId": "54",
                     "Data": {
                       "$type": "scnLookAtEvent",
                       "basicData": {
@@ -4869,7 +4598,7 @@
                     }
                   },
                   {
-                    "HandleId": "59",
+                    "HandleId": "55",
                     "Data": {
                       "$type": "scnDialogLineEvent",
                       "additionalSpeakers": {
@@ -4887,7 +4616,7 @@
                       "scalingData": null,
                       "screenplayLineId": {
                         "$type": "scnscreenplayItemId",
-                        "id": 2561
+                        "id": 2305
                       },
                       "startTime": 750,
                       "type": "0",
@@ -4906,6 +4635,187 @@
                         "voContext": "Vo_Context_Quest",
                         "voExpression": "Vo_Expression_Spoken"
                       }
+                    }
+                  },
+                  {
+                    "HandleId": "56",
+                    "Data": {
+                      "$type": "scnPlaySkAnimEvent",
+                      "actorComponent": {
+                        "$type": "CName",
+                        "$storage": "string",
+                        "$value": "body"
+                      },
+                      "animData": {
+                        "$type": "scneventsPlayAnimEventExData",
+                        "basic": {
+                          "$type": "scneventsPlayAnimEventData",
+                          "blendIn": 0.5,
+                          "blendInCurve": "SinusoidalEaseInOut",
+                          "blendOut": 0.5,
+                          "blendOutCurve": "SinusoidalEaseInOut",
+                          "clipEnd": 0,
+                          "clipFront": 0,
+                          "stretch": 1
+                        },
+                        "bodyPartMask": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "chest_upper_bdy"
+                        },
+                        "weight": 1
+                      },
+                      "animName": {
+                        "HandleId": "57",
+                        "Data": {
+                          "$type": "scnAnimName",
+                          "type": "direct",
+                          "unk1": [
+                            {
+                              "$type": "CName",
+                              "$storage": "string",
+                              "$value": "stand__arms_crossed_front__01__describe_right__02"
+                            }
+                          ],
+                          "unk2": []
+                        }
+                      },
+                      "blendOverride": "CopyPitch_CopyYaw",
+                      "cameraBlendInDuration": 1,
+                      "cameraBlendOutDuration": 1,
+                      "cameraParallaxSpace": "Trajectory",
+                      "cameraParallaxWeight": 0,
+                      "cameraUseTrajectorySpace": 1,
+                      "convertToAdditive": 1,
+                      "duration": 3267,
+                      "enableWorldSpaceSmoothing": 1,
+                      "executionTagFlags": 0,
+                      "eyesBlendAdditive": 1,
+                      "FPPControlActive": 0,
+                      "gameplayAnimName": {
+                        "HandleId": "58",
+                        "Data": {
+                          "$type": "scnAnimName",
+                          "type": "direct",
+                          "unk1": [
+                            {
+                              "$type": "CName",
+                              "$storage": "string",
+                              "$value": "None"
+                            }
+                          ],
+                          "unk2": []
+                        }
+                      },
+                      "genderSpecificParams": [],
+                      "id": {
+                        "$type": "scnSceneEventId",
+                        "id": "3027037120438365271"
+                      },
+                      "idleIsMountedWorkspot": 0,
+                      "isSceneCarrying": 0,
+                      "lowerFaceBlendAdditive": 1,
+                      "muteAnimEvents": "0",
+                      "neckWeight": 1,
+                      "performer": {
+                        "$type": "scnPerformerId",
+                        "id": 1
+                      },
+                      "pitchLimitBottom": 0,
+                      "pitchLimitTop": 0,
+                      "playerData": {
+                        "$type": "scnPlayerAnimData",
+                        "isEndOfCarryingAnimation": 0,
+                        "tierData": null,
+                        "unmountBodyCarry": 1,
+                        "useZSnapping": 0
+                      },
+                      "poseBlendOutWorkspot": null,
+                      "rootMotionData": {
+                        "$type": "scnPlaySkAnimRootMotionData",
+                        "customBlendInCurve": "SinusoidalEaseInOut",
+                        "customBlendInTime": -1,
+                        "enabled": 0,
+                        "meshDissolvingEnabled": 1,
+                        "originMarker": {
+                          "$type": "scnMarker",
+                          "entityRef": {
+                            "$type": "gameEntityReference",
+                            "dynamicEntityUniqueName": {
+                              "$type": "CName",
+                              "$storage": "string",
+                              "$value": "None"
+                            },
+                            "names": [],
+                            "reference": {
+                              "$type": "NodeRef",
+                              "$storage": "uint64",
+                              "$value": "0"
+                            },
+                            "sceneActorContextName": {
+                              "$type": "CName",
+                              "$storage": "string",
+                              "$value": "None"
+                            },
+                            "slotName": {
+                              "$type": "CName",
+                              "$storage": "string",
+                              "$value": "None"
+                            },
+                            "type": "EntityRef"
+                          },
+                          "isMounted": 1,
+                          "localMarkerId": {
+                            "$type": "CName",
+                            "$storage": "string",
+                            "$value": "None"
+                          },
+                          "nodeRef": {
+                            "$type": "NodeRef",
+                            "$storage": "uint64",
+                            "$value": "0"
+                          },
+                          "slotName": {
+                            "$type": "CName",
+                            "$storage": "string",
+                            "$value": "None"
+                          },
+                          "type": "Global"
+                        },
+                        "originOffset": {
+                          "$type": "Transform",
+                          "orientation": {
+                            "$type": "Quaternion",
+                            "i": 0,
+                            "j": 0,
+                            "k": 0,
+                            "r": 1
+                          },
+                          "position": {
+                            "$type": "Vector4",
+                            "W": 0,
+                            "X": 0,
+                            "Y": 0,
+                            "Z": 0
+                          }
+                        },
+                        "placementMode": "Blend",
+                        "removePitchRollRotation": 1,
+                        "snapToGround": 0,
+                        "snapToGroundEnd": 0,
+                        "snapToGroundStart": 0,
+                        "trajectoryLOD": [],
+                        "vehicleChangePhysicsState": 1,
+                        "vehicleEnabledPhysicsOnEnd": 1
+                      },
+                      "scalingData": null,
+                      "startTime": 800,
+                      "stayInScene": 0,
+                      "type": "0",
+                      "upperFaceBlendAdditive": 1,
+                      "vehicleProceduralCameraWeight": 0,
+                      "yawLimitLeft": 0,
+                      "yawLimitRight": 0
                     }
                   }
                 ],
@@ -4955,13 +4865,13 @@
               }
             },
             {
-              "HandleId": "60",
+              "HandleId": "59",
               "Data": {
                 "$type": "scnSectionNode",
                 "actorBehaviors": [],
                 "events": [
                   {
-                    "HandleId": "61",
+                    "HandleId": "60",
                     "Data": {
                       "$type": "scnLookAtEvent",
                       "basicData": {
@@ -5078,7 +4988,7 @@
                     }
                   },
                   {
-                    "HandleId": "62",
+                    "HandleId": "61",
                     "Data": {
                       "$type": "scnDialogLineEvent",
                       "additionalSpeakers": {
@@ -5096,7 +5006,7 @@
                       "scalingData": null,
                       "screenplayLineId": {
                         "$type": "scnscreenplayItemId",
-                        "id": 2817
+                        "id": 2561
                       },
                       "startTime": 600,
                       "type": "0",
@@ -5164,7 +5074,7 @@
               }
             },
             {
-              "HandleId": "63",
+              "HandleId": "62",
               "Data": {
                 "$type": "scnEndNode",
                 "ffStrategy": "automatic",
@@ -5177,7 +5087,7 @@
               }
             },
             {
-              "HandleId": "64",
+              "HandleId": "63",
               "Data": {
                 "$type": "scnQuestNode",
                 "ffStrategy": "automatic",
@@ -5229,24 +5139,24 @@
                   }
                 ],
                 "questNode": {
-                  "HandleId": "65",
+                  "HandleId": "64",
                   "Data": {
                     "$type": "questPauseConditionNodeDefinition",
                     "condition": {
-                      "HandleId": "66",
+                      "HandleId": "65",
                       "Data": {
                         "$type": "questDistanceCondition",
                         "type": {
-                          "HandleId": "67",
+                          "HandleId": "66",
                           "Data": {
                             "$type": "questDistanceComparison_ConditionType",
                             "comparisonType": "Greater",
                             "distanceDefinition1": {
-                              "HandleId": "68",
+                              "HandleId": "67",
                               "Data": {
                                 "$type": "questObjectDistance",
                                 "entityRef": {
-                                  "HandleId": "69",
+                                  "HandleId": "68",
                                   "Data": {
                                     "$type": "questUniversalRef",
                                     "entityReference": {
@@ -5312,10 +5222,10 @@
                               }
                             },
                             "distanceDefinition2": {
-                              "HandleId": "70",
+                              "HandleId": "69",
                               "Data": {
                                 "$type": "questValueDistance",
-                                "distanceValue": 12
+                                "distanceValue": 9
                               }
                             }
                           }
@@ -5325,7 +5235,7 @@
                     "id": 20,
                     "sockets": [
                       {
-                        "HandleId": "71",
+                        "HandleId": "70",
                         "Data": {
                           "$type": "questSocketDefinition",
                           "connections": [],
@@ -5338,7 +5248,7 @@
                         }
                       },
                       {
-                        "HandleId": "72",
+                        "HandleId": "71",
                         "Data": {
                           "$type": "questSocketDefinition",
                           "connections": [],
@@ -5351,7 +5261,7 @@
                         }
                       },
                       {
-                        "HandleId": "73",
+                        "HandleId": "72",
                         "Data": {
                           "$type": "questSocketDefinition",
                           "connections": [],
@@ -5369,7 +5279,7 @@
               }
             },
             {
-              "HandleId": "74",
+              "HandleId": "73",
               "Data": {
                 "$type": "scnEndNode",
                 "ffStrategy": "automatic",
@@ -5382,7 +5292,7 @@
               }
             },
             {
-              "HandleId": "75",
+              "HandleId": "74",
               "Data": {
                 "$type": "scnQuestNode",
                 "ffStrategy": "automatic",
@@ -5421,7 +5331,7 @@
                   }
                 ],
                 "questNode": {
-                  "HandleId": "76",
+                  "HandleId": "75",
                   "Data": {
                     "$type": "questUseWorkspotNodeDefinition",
                     "entityReference": {
@@ -5457,7 +5367,7 @@
                     },
                     "id": 22,
                     "paramsV1": {
-                      "HandleId": "77",
+                      "HandleId": "76",
                       "Data": {
                         "$type": "questUseWorkspotParamsV1",
                         "changeWorkspot": 1,
@@ -5527,7 +5437,7 @@
                     },
                     "sockets": [
                       {
-                        "HandleId": "78",
+                        "HandleId": "77",
                         "Data": {
                           "$type": "questSocketDefinition",
                           "connections": [],
@@ -5540,7 +5450,7 @@
                         }
                       },
                       {
-                        "HandleId": "79",
+                        "HandleId": "78",
                         "Data": {
                           "$type": "questSocketDefinition",
                           "connections": [],
@@ -5553,7 +5463,7 @@
                         }
                       },
                       {
-                        "HandleId": "80",
+                        "HandleId": "79",
                         "Data": {
                           "$type": "questSocketDefinition",
                           "connections": [],
@@ -5571,7 +5481,7 @@
               }
             },
             {
-              "HandleId": "81",
+              "HandleId": "80",
               "Data": {
                 "$type": "scnQuestNode",
                 "ffStrategy": "automatic",
@@ -5610,13 +5520,13 @@
                   }
                 ],
                 "questNode": {
-                  "HandleId": "82",
+                  "HandleId": "81",
                   "Data": {
                     "$type": "questFactsDBManagerNodeDefinition",
                     "id": 23,
                     "sockets": [
                       {
-                        "HandleId": "83",
+                        "HandleId": "82",
                         "Data": {
                           "$type": "questSocketDefinition",
                           "connections": [],
@@ -5629,7 +5539,7 @@
                         }
                       },
                       {
-                        "HandleId": "84",
+                        "HandleId": "83",
                         "Data": {
                           "$type": "questSocketDefinition",
                           "connections": [],
@@ -5642,7 +5552,7 @@
                         }
                       },
                       {
-                        "HandleId": "85",
+                        "HandleId": "84",
                         "Data": {
                           "$type": "questSocketDefinition",
                           "connections": [],
@@ -5656,7 +5566,7 @@
                       }
                     ],
                     "type": {
-                      "HandleId": "86",
+                      "HandleId": "85",
                       "Data": {
                         "$type": "questSetVar_NodeType",
                         "factName": "cc_g05_said_yes",
@@ -5669,7 +5579,7 @@
               }
             },
             {
-              "HandleId": "87",
+              "HandleId": "86",
               "Data": {
                 "$type": "scnQuestNode",
                 "ffStrategy": "automatic",
@@ -5708,13 +5618,13 @@
                   }
                 ],
                 "questNode": {
-                  "HandleId": "88",
+                  "HandleId": "87",
                   "Data": {
                     "$type": "questFactsDBManagerNodeDefinition",
                     "id": 24,
                     "sockets": [
                       {
-                        "HandleId": "89",
+                        "HandleId": "88",
                         "Data": {
                           "$type": "questSocketDefinition",
                           "connections": [],
@@ -5727,7 +5637,7 @@
                         }
                       },
                       {
-                        "HandleId": "90",
+                        "HandleId": "89",
                         "Data": {
                           "$type": "questSocketDefinition",
                           "connections": [],
@@ -5740,7 +5650,7 @@
                         }
                       },
                       {
-                        "HandleId": "91",
+                        "HandleId": "90",
                         "Data": {
                           "$type": "questSocketDefinition",
                           "connections": [],
@@ -5754,7 +5664,7 @@
                       }
                     ],
                     "type": {
-                      "HandleId": "92",
+                      "HandleId": "91",
                       "Data": {
                         "$type": "questSetVar_NodeType",
                         "factName": "cc_g05_said_yes",
@@ -5767,7 +5677,7 @@
               }
             },
             {
-              "HandleId": "93",
+              "HandleId": "92",
               "Data": {
                 "$type": "scnQuestNode",
                 "ffStrategy": "automatic",
@@ -5833,15 +5743,15 @@
                   }
                 ],
                 "questNode": {
-                  "HandleId": "94",
+                  "HandleId": "93",
                   "Data": {
                     "$type": "questConditionNodeDefinition",
                     "condition": {
-                      "HandleId": "95",
+                      "HandleId": "94",
                       "Data": {
                         "$type": "questFactsDBCondition",
                         "type": {
-                          "HandleId": "96",
+                          "HandleId": "95",
                           "Data": {
                             "$type": "questVarComparison_ConditionType",
                             "comparisonType": "Greater",
@@ -5854,7 +5764,7 @@
                     "id": 25,
                     "sockets": [
                       {
-                        "HandleId": "97",
+                        "HandleId": "96",
                         "Data": {
                           "$type": "questSocketDefinition",
                           "connections": [],
@@ -5867,7 +5777,7 @@
                         }
                       },
                       {
-                        "HandleId": "98",
+                        "HandleId": "97",
                         "Data": {
                           "$type": "questSocketDefinition",
                           "connections": [],
@@ -5880,7 +5790,7 @@
                         }
                       },
                       {
-                        "HandleId": "99",
+                        "HandleId": "98",
                         "Data": {
                           "$type": "questSocketDefinition",
                           "connections": [],
@@ -5893,7 +5803,7 @@
                         }
                       },
                       {
-                        "HandleId": "100",
+                        "HandleId": "99",
                         "Data": {
                           "$type": "questSocketDefinition",
                           "connections": [],
@@ -6262,47 +6172,11 @@
             "femaleLipsyncAnimationName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "f_2EBDA2297C14B350"
-            },
-            "itemId": {
-              "$type": "scnscreenplayItemId",
-              "id": 2305
-            },
-            "locstringId": {
-              "$type": "scnlocLocstringId",
-              "ruid": "3368026395402089296"
-            },
-            "maleLipsyncAnimationName": {
-              "$type": "CName",
-              "$storage": "string",
-              "$value": "f_2EBDA2297C14B350"
-            },
-            "speaker": {
-              "$type": "scnActorId",
-              "id": 0
-            },
-            "usage": {
-              "$type": "scnscreenplayLineUsage",
-              "playerGenderMask": {
-                "$type": "scnGenderMask",
-                "mask": 3
-              }
-            }
-          },
-          {
-            "$type": "scnscreenplayDialogLine",
-            "addressee": {
-              "$type": "scnActorId",
-              "id": 0
-            },
-            "femaleLipsyncAnimationName": {
-              "$type": "CName",
-              "$storage": "string",
               "$value": "f_2EBDB1297C14CCCD"
             },
             "itemId": {
               "$type": "scnscreenplayItemId",
-              "id": 2561
+              "id": 2305
             },
             "locstringId": {
               "$type": "scnlocLocstringId",
@@ -6338,7 +6212,7 @@
             },
             "itemId": {
               "$type": "scnscreenplayItemId",
-              "id": 2817
+              "id": 2561
             },
             "locstringId": {
               "$type": "scnlocLocstringId",

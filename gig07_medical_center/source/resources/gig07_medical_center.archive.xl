@@ -1,0 +1,199 @@
+localization:
+  onscreens:
+    en-us:
+      - mod\medical_center\localization\en-us.json
+resource:
+  patch:
+    mod\medical_center\lift\lift.devices:
+      - base\worlds\03_night_city\_compiled\default\03_night_city.devices
+      - base\worlds\03_night_city\_compiled\default\03_night_city_init.devices
+    mod\medical_center\lift\center.devices:
+      - base\worlds\03_night_city\_compiled\default\03_night_city.devices
+      - base\worlds\03_night_city\_compiled\default\03_night_city_init.devices
+    mod\medical_center\lift\lift.psrep:
+      - base\worlds\03_night_city\_compiled\default\03_night_city.psrep
+streaming:
+  blocks:
+    - mod\worlds\03_night_city\_compiled\default\cc_g07_center.streamingblock
+    - mod\worlds\03_night_city\_compiled\default\cc_g07_nav.streamingblock
+    - mod\worlds\03_night_city\_compiled\default\cc_g07_front.streamingblock
+    - mod\worlds\03_night_city\_compiled\default\cc_g07_back.streamingblock
+    - mod\worlds\03_night_city\_compiled\default\cc_g07_top.streamingblock
+  sectors:
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-11_13_0_1.streamingsector
+      expectedNodes: 1405
+      nodeDeletions:
+        - index: 324
+          type: worldEntityProxyMeshNode
+        - index: 327
+          type: worldEntityProxyMeshNode
+        - index: 330
+          type: worldEntityProxyMeshNode
+        - index: 331
+          type: worldEntityProxyMeshNode
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-21_27_0_0.streamingsector
+      expectedNodes: 299
+      nodeDeletions:
+        - index: 112
+          type: worldEntityNode
+        - index: 113
+          type: worldEntityNode
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-21_27_0_0.streamingsector
+      expectedNodes: 299
+      nodeMutations:
+        - index: 21
+          type: worldCookedGenericProxyMeshNode
+          scale: [0, 0, 0]
+        - index: 22
+          type: worldCookedGenericProxyMeshNode
+          scale: [0, 0, 0]
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-21_27_0_0.streamingsector
+      expectedNodes: 299
+      nodeDeletions:
+        - index: 21
+          type: worldGenericProxyMeshNode
+        - index: 22
+          type: worldGenericProxyMeshNode
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-22_27_0_0.streamingsector
+      expectedNodes: 889
+      nodeDeletions:
+        - index: 423
+          type: worldEntityNode
+        - index: 425
+          type: worldEntityNode
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-22_27_0_0.streamingsector
+      expectedNodes: 889
+      nodeMutations:
+        - index: 55
+          type: worldCookedGenericProxyMeshNode
+          scale: [0, 0, 0]
+        - index: 56
+          type: worldCookedGenericProxyMeshNode
+          scale: [0, 0, 0]
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-22_27_0_0.streamingsector
+      expectedNodes: 889
+      nodeDeletions:
+        - index: 55
+          type: worldGenericProxyMeshNode
+        - index: 56
+          type: worldGenericProxyMeshNode
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-2_1_0_4.streamingsector
+      expectedNodes: 1360
+      nodeDeletions:
+        - index: 1257
+          type: worldInstancedOccluderNode
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-2_1_0_4.streamingsector
+      expectedNodes: 1348
+      nodeDeletions:
+        - index: 1257
+          type: worldInstancedOccluderNode
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-2_1_0_4.streamingsector
+      expectedNodes: 1359
+      nodeDeletions:
+        - index: 1256
+          type: worldInstancedOccluderNode
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-2_1_0_4.streamingsector
+      expectedNodes: 1347
+      nodeDeletions:
+        - index: 1256
+          type: worldInstancedOccluderNode
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-3_3_0_3.streamingsector
+      expectedNodes: 2095
+      nodeDeletions:
+        - index: 1703
+          type: worldInstancedMeshNode
+          expectedInstances: 38
+          instanceDeletions: [3, 22]
+      nodeMutations:
+        - index: 608
+          type: worldCookedStaticDecalNode
+          position: [-1350.63196, 1791.13721, 129.0, 0.0]
+          orientation: [0.0, 0.0, -0.999048, -0.0436194]
+          scale: [60.845993, 60.845993, 0.5]
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-3_3_0_3.streamingsector
+      expectedNodes: 2094
+      nodeDeletions:
+        - index: 1755
+          type: worldInstancedMeshNode
+          expectedInstances: 38
+          instanceDeletions: [3, 22]
+      nodeMutations:
+        - index: 608
+          type: worldStaticDecalNode
+          position: [-1350.63196, 1791.13721, 129.0, 0.0]
+          orientation: [0.0, 0.0, -0.999048, -0.0436194]
+          scale: [60.845993, 60.845993, 0.5]
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-6_6_0_2.streamingsector
+      expectedNodes: 2506
+      nodeDeletions:
+        - index: 2501
+          type: worldCookedCollisionNode
+          expectedActors: 1
+          actorDeletions: [0]
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-6_6_0_2.streamingsector
+      expectedNodes: 2506
+      nodeDeletions:
+        - index: 2501
+          type: worldCollisionNode
+          expectedActors: 1
+          actorDeletions: [0]
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-6_6_0_2.streamingsector
+      expectedNodes: 2503
+      nodeDeletions:
+        - index: 2498
+          type: worldCookedCollisionNode
+          expectedActors: 1
+          actorDeletions: [0]
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-6_6_0_2.streamingsector
+      expectedNodes: 2503
+      nodeDeletions:
+        - index: 2498
+          type: worldCollisionNode
+          expectedActors: 1
+          actorDeletions: [0]
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-11_13_0_1.streamingsector
+      expectedNodes: 1405
+      nodeDeletions:
+        - index: 1371
+          type: worldCookedCollisionNode
+          expectedActors: 32
+          actorDeletions: [12, 13, 21, 24]
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-11_13_0_1.streamingsector
+      expectedNodes: 1405
+      nodeDeletions:
+        - index: 1371
+          type: worldCollisionNode
+          expectedActors: 32
+          actorDeletions: [12, 13, 21, 24]
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-6_6_0_2.streamingsector
+      expectedNodes: 2506
+      nodeDeletions:
+        - index: 2382
+          type: worldInstancedMeshNode
+          expectedInstances: 32
+          instanceDeletions: [9, 10, 12, 15]
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-6_6_0_2.streamingsector
+      expectedNodes: 2503
+      nodeDeletions:
+        - index: 2379
+          type: worldInstancedMeshNode
+          expectedInstances: 32
+          instanceDeletions: [9, 10, 12, 15]
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-6_6_0_2.streamingsector
+      expectedNodes: 2506
+      nodeDeletions:
+        - index: 2383
+          type: worldInstancedMeshNode
+          expectedInstances: 32
+          instanceDeletions: [9, 10, 12, 15]
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-6_6_0_2.streamingsector
+      expectedNodes: 2503
+      nodeDeletions:
+        - index: 2380
+          type: worldInstancedMeshNode
+          expectedInstances: 32
+          instanceDeletions: [9, 10, 12, 15]
+quest:
+  phases:
+    - path: mod\medical_center\quest\gig07_center.questphase
+      parent: cyberpunk2077.quest

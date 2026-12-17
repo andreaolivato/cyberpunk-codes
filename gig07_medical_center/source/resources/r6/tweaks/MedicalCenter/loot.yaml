@@ -1,0 +1,101 @@
+LootTables.cc_g07_armory_gun_item:
+  $base: LootTables.Loot_ma_bls_ina_se1_22_inline0
+  itemID: Items.Preset_Zhuo_Trauma
+
+LootTables.cc_g07_armory_gun:
+  $type: gamedataLootTable_Record
+  lootGenerationType: dropChance
+  lootItems: [ LootTables.cc_g07_armory_gun_item ]
+  minItemsToLoot: 1
+  maxItemsToLoot: 1
+
+LootTables.cc_g07_armory_crate:
+  $type: gamedataLootTable_Record
+  lootGenerationType: dropChance
+  lootItems:
+    - $type: gamedataLootItem_Record
+      itemID: Items.LegendaryMaterial1
+      dropChance: 1.0
+      dropCountMin: 8
+      dropCountMax: 8
+    - $type: gamedataLootItem_Record
+      itemID: Items.EpicMaterial1
+      dropChance: 1.0
+      dropCountMin: 15
+      dropCountMax: 15
+    - $type: gamedataLootItem_Record
+      itemID: Items.QuickHackLegendaryMaterial1
+      dropChance: 1.0
+      dropCountMin: 4
+      dropCountMax: 4
+    - $type: gamedataLootItem_Record
+      itemID: Items.QuickHackEpicMaterial1
+      dropChance: 1.0
+      dropCountMin: 8
+      dropCountMax: 8
+    - $type: gamedataLootItem_Record
+      itemID: Ammo.HandgunAmmo
+      dropChance: 1.0
+      dropCountMin: 100
+      dropCountMax: 100
+    - $type: gamedataLootItem_Record
+      itemID: Ammo.RifleAmmo
+      dropChance: 1.0
+      dropCountMin: 180
+      dropCountMax: 180
+    - $type: gamedataLootItem_Record
+      itemID: Ammo.ShotgunAmmo
+      dropChance: 1.0
+      dropCountMin: 50
+      dropCountMax: 50
+    - $type: gamedataLootItem_Record
+      itemID: Ammo.SniperRifleAmmo
+      dropChance: 1.0
+      dropCountMin: 30
+      dropCountMax: 30
+  minItemsToLoot: 8
+  maxItemsToLoot: 8
+
+LootTables.cc_g07_parts:
+  $type: gamedataLootTable_Record
+  lootGenerationType: dropChance
+  lootItems:
+    - $type: gamedataLootItem_Record
+      itemID: Items.CommonMaterial1
+      dropChance: 1.0
+      dropCountMin: 10
+      dropCountMax: 20
+    - $type: gamedataLootItem_Record
+      itemID: Items.UncommonMaterial1
+      dropChance: 1.0
+      dropCountMin: 8
+      dropCountMax: 14
+    - $type: gamedataLootItem_Record
+      itemID: Items.RareMaterial1
+      dropChance: 1.0
+      dropCountMin: 4
+      dropCountMax: 8
+  minItemsToLoot: 3
+  maxItemsToLoot: 3
+
+LootTables.cc_g07_parts_fine:
+  $type: gamedataLootTable_Record
+  lootGenerationType: dropChance
+  lootItems:
+    - $type: gamedataLootItem_Record
+      itemID: Items.RareMaterial1
+      dropChance: 1.0
+      dropCountMin: 6
+      dropCountMax: 10
+    - $type: gamedataLootItem_Record
+      itemID: Items.EpicMaterial1
+      dropChance: 1.0
+      dropCountMin: 2
+      dropCountMax: 4
+    - $type: gamedataLootItem_Record
+      itemID: Items.QuickHackRareMaterial1
+      dropChance: 1.0
+      dropCountMin: 2
+      dropCountMax: 4
+  minItemsToLoot: 3
+  maxItemsToLoot: 3

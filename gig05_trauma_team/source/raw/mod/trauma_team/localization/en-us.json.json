@@ -3,7 +3,7 @@
     "WolvenKitVersion": "10.0.0-beta.1",
     "WKitJsonVersion": "0.0.9",
     "GameVersion": 2500,
-    "ExportedDateTime": "2026-11-15T12:46:41.7706069Z",
+    "ExportedDateTime": "2026-12-17T11:53:55.7468349Z",
     "DataType": "CR2W",
     "ArchiveFileName": "C:\\Users\\andre\\OneDrive\\Desktop\\cyberpunk-gigs\\gig05_trauma_team\\source\\archive\\mod\\trauma_team\\localization\\en-us.json"
   },
@@ -41,7 +41,7 @@
             },
             {
               "$type": "localizationPersistenceOnScreenEntry",
-              "femaleVariant": "Take the staff elevator to the roof",
+              "femaleVariant": "Go to the armory inside the Medical Center",
               "maleVariant": "",
               "primaryKey": "0",
               "secondaryKey": "cc-g05-obj-up"
@@ -62,6 +62,13 @@
             },
             {
               "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Take the elevator to the roof",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "cc-g05-obj-elevator"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
               "femaleVariant": "Talk to the crew leader",
               "maleVariant": "",
               "primaryKey": "0",
@@ -69,7 +76,7 @@
             },
             {
               "$type": "localizationPersistenceOnScreenEntry",
-              "femaleVariant": "Take the elevator down",
+              "femaleVariant": "Take the elevator down and leave the Medical Center",
               "maleVariant": "",
               "primaryKey": "0",
               "secondaryKey": "cc-g05-obj-down"
@@ -265,6 +272,13 @@
             },
             {
               "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Join Trauma Team needs the mod Medical Center. Install it, then load this save again.",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "cc-g05-need-center"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
               "femaleVariant": "Trauma Team recruiter",
               "maleVariant": "",
               "primaryKey": "0",
@@ -272,14 +286,14 @@
             },
             {
               "$type": "localizationPersistenceOnScreenEntry",
-              "femaleVariant": "Staff elevator",
+              "femaleVariant": "Armory",
               "maleVariant": "",
               "primaryKey": "0",
               "secondaryKey": "cc-g05-pin-pin-up"
             },
             {
               "$type": "localizationPersistenceOnScreenEntry",
-              "femaleVariant": "Staff elevator",
+              "femaleVariant": "Medical Center exit",
               "maleVariant": "",
               "primaryKey": "0",
               "secondaryKey": "cc-g05-pin-pin-down"
@@ -391,7 +405,7 @@
             },
             {
               "$type": "localizationPersistenceOnScreenEntry",
-              "femaleVariant": "New shift posted. Your crew is waiting on the roof. Staff elevator, then the armory.",
+              "femaleVariant": "New shift posted. Your crew is waiting on the roof. Get changed in the armory, then take the elevator up. Your crew card opens both.",
               "maleVariant": "",
               "primaryKey": "0",
               "secondaryKey": "cc-g05-msg-s2"

@@ -19,6 +19,7 @@ Everything that is original to the gig needs to be translated:
 - Dispatch's messages
 - the objectives and map captions
 - the names the scanner shows
+- the notices on screen
 - the dialogue buttons.
 - the subtitles for the characters invented for this gig: Nisha and Brekke.
 - (optional) the voice of Nisha and Brekke.
@@ -54,7 +55,7 @@ Nothing else.
    The subtitles of Nisha and Brekke look like this:
 
    ```
-   <kiroshi l="eng" o="Hold on to the rail. Don't lean out." t="Hold on to the rail. Don't lean out." b="" a=""/>
+   <kiroshi l="eng" o="The first call is a Silver client. His biomonitor went flat on a hotel roof four minutes ago." t="The first call is a Silver client. His biomonitor went flat on a hotel roof four minutes ago." b="" a=""/>
    ```
 
    Replace ONLY the text inside `t="..."` with your translation and leave
@@ -81,7 +82,7 @@ language. Record each line in `lines.json` and convert the takes to the
 
 Once you have all your .wem files, copy them under
 `source\archive\mod\trauma_team_translation\vo\` with the names defined in
-`vomap.json` (e.g. `gig05_brief__l01.wem`). Then copy
+`vomap.json` (e.g. `gig05_brief__l02.wem`). Then copy
 `optional-voice/vomap.json.json` from the kit into the matching folder under
 `raw`, right-click `raw` and "Convert from JSON", and uncomment the
 `vomaps:` lines in the manifest.

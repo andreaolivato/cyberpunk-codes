@@ -13,7 +13,27 @@ each mod's Nexus Changelog tab.
 
 ---
 
+# Medical Center
+
+## 1.0.0 (2026-12-17)
+
+- **Added: the Medical Center in Little China is open.** 21 rooms on the ground floor, 71 people, 139 things to loot and an elevator to the roof.
+- **Added: an access point on top of the elevator on the roof.**
+- **Added: the Trauma Team locker room and the elevator open with a crew card.** You get it in Join Trauma Team when you accept the job.
+
+---
+
 # Join Trauma Team
+
+## 1.6.0 (2026-12-17)
+
+- **Added: the Medical Center mod is now required.** Without it no new shift starts. The new dedicated mod creates a more immersive and lore-accurate MedCenter with staff, rooms, and more.
+- **Changed: the armory is now on the ground floor of the Medical Center.** It replaces the rooms on the roof.
+- **Changed: the elevator is now inside the Medical Center.** It replaces the one in the back yard.
+- **Added: an objective and a marker for the elevator after you get changed.**
+- **Added: an access card for the Trauma Team armory and the elevator.** You get it after the interview, or when you load your save if you had already played the mod.
+- **Added: a Trauma Team gun, crafting parts and ammo (some loot basically) in the armory.**
+- **Fixed: the recruiter stood in front of the Career Opportunities drop box.** Moved 10 m away. Reported by FabledFire60.
 
 ## 1.5.2 (2026-12-07)
 
