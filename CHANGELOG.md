@@ -15,6 +15,10 @@ each mod's Nexus Changelog tab.
 
 # Medical Center
 
+## 1.0.2 (2026-12-18)
+
+- **Fixed: improved the toilets' appearance.** Reported by 3252352356464356.
+
 ## 1.0.1 (2026-12-18)
 
 - **Fixed: the narrow windows beside the street doors showed a fake office.** They are clear glass now, onto the real entrance behind them. Reported by Chudron and KeeberWEEBER.
