@@ -15,6 +15,11 @@ each mod's Nexus Changelog tab.
 
 # Medical Center
 
+## 1.0.1 (2026-12-18)
+
+- **Fixed: the narrow windows beside the street doors showed a fake office.** They are clear glass now, onto the real entrance behind them. Reported by Chudron and KeeberWEEBER.
+- **Fixed: a red light on the roof stood inside the elevator house.**
+
 ## 1.0.0 (2026-12-17)
 
 - **Added: the Medical Center in Little China is open.** 21 rooms on the ground floor, 71 people, 139 things to loot and an elevator to the roof.

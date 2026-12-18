@@ -77,6 +77,34 @@ streaming:
           type: worldGenericProxyMeshNode
         - index: 56
           type: worldGenericProxyMeshNode
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-21_27_0_0.streamingsector
+      expectedNodes: 299
+      nodeDeletions:
+        - index: 232
+          type: worldCookedStaticMeshNode
+        - index: 234
+          type: worldCookedStaticMeshNode
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-21_27_0_0.streamingsector
+      expectedNodes: 299
+      nodeDeletions:
+        - index: 232
+          type: worldStaticMeshNode
+        - index: 234
+          type: worldStaticMeshNode
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-22_27_0_0.streamingsector
+      expectedNodes: 889
+      nodeDeletions:
+        - index: 618
+          type: worldCookedStaticMeshNode
+        - index: 619
+          type: worldCookedStaticMeshNode
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-22_27_0_0.streamingsector
+      expectedNodes: 889
+      nodeDeletions:
+        - index: 618
+          type: worldStaticMeshNode
+        - index: 619
+          type: worldStaticMeshNode
     - path: base\worlds\03_night_city\_compiled\default\exterior_-2_1_0_4.streamingsector
       expectedNodes: 1360
       nodeDeletions:
