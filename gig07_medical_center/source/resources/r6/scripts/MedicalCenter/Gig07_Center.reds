@@ -20,6 +20,30 @@ public abstract class CCG07Center {
         return d.Y > 26.0 ? v.X < -38.5 : v.Y < 25.5;
     }
 
+    public static func PromptDoor(at: Vector4) -> Bool {
+        let c: Vector4 = CCG07Center.InCenterFrame(at);
+        return CCG07Center.Near(c, -2.85, 14.5) || CCG07Center.Near(c, -2.85, 22.5)
+            || CCG07Center.Near(c, -3.0, 16.6) || CCG07Center.Near(c, -0.5, 16.6)
+            || CCG07Center.Near(c, -3.0, 20.4) || CCG07Center.Near(c, -0.5, 20.4)
+            || CCG07Center.CheckDoor(at);
+    }
+    public static func CheckDoor(at: Vector4) -> Bool {
+        let c: Vector4 = CCG07Center.InCenterFrame(at);
+        return CCG07Center.Near(c, -42.2, 14.5) || CCG07Center.Near(c, -36.5, 18.75)
+            || CCG07Center.Near(c, -38.0, 7.0) || CCG07Center.Near(c, -42.2, 11.5);
+    }
+    public static func CheckPassed(c: ref<BaseSkillCheckContainer>) -> Bool {
+        if !IsDefined(c) {
+            return false;
+        }
+        let demo: ref<DemolitionSkillCheck> = c.GetDemolitionSlot();
+        let engi: ref<EngineeringSkillCheck> = c.GetEngineeringSlot();
+        return (IsDefined(demo) && demo.IsPassed()) || (IsDefined(engi) && engi.IsPassed());
+    }
+    public static func Near(c: Vector4, x: Float, y: Float) -> Bool {
+        return AbsF(c.X - x) < 0.4 && AbsF(c.Y - y) < 0.4 && c.Z > 17.0 && c.Z < 20.0;
+    }
+
     public static func LiftX() -> Float { return -1374.02; }
     public static func LiftY() -> Float { return 1780.25; }
     public static func AtElevator(p: Vector4) -> Bool {
@@ -34,6 +58,10 @@ public abstract class CCG07Center {
     public static func InCenter(p: Vector4) -> Bool {
         let c: Vector4 = CCG07Center.InCenterFrame(p);
         return c.Z > 17.0 && c.Z < 24.0 && c.X > -47.0 && c.X < 8.8 && c.Y > 0.3 && c.Y < 36.0;
+    }
+    public static func InTeamWing(p: Vector4) -> Bool {
+        let c: Vector4 = CCG07Center.InCenterFrame(p);
+        return c.X > -47.0 && c.X < -27.0 && c.Y > 25.5 && c.Y < 35.0;
     }
     public static func OnRoof(p: Vector4) -> Bool {
         return p.Z > CCG07Center.RoofLine() - 2.0 && p.X > -1396.0 && p.X < -1257.0
@@ -147,6 +175,37 @@ private final func ToggleDoorOpeningState(activator: ref<GameObject>) -> Void {
 }
 
 @wrapMethod(Door)
+protected cb func OnGameAttached() -> Bool {
+    let r: Bool = wrappedMethod();
+    let ps: ref<DoorControllerPS> = this.GetDevicePS();
+    if IsDefined(ps) && NotEquals(ps.GetDoorType(), EDoorType.INTERACTIVE) && CCG07Center.PromptDoor(this.GetWorldPosition()) {
+        let e: ref<SetDoorType> = new SetDoorType();
+        e.doorTypeSideOne = EDoorType.INTERACTIVE;
+        e.doorTypeSideTwo = EDoorType.INTERACTIVE;
+        ps.SetNewDoorType(e);
+    }
+    if IsDefined(ps) && CCG07Center.CheckDoor(this.GetWorldPosition()) && !ps.IsLocked() && !ps.IsOpen()
+        && !CCG07Center.CheckPassed(ps.GetSkillCheckContainer()) {
+        ps.SetIsLocked(true);
+    }
+    return r;
+}
+
+@wrapMethod(Door)
+protected func ResolveGameplayState() -> Void {
+    wrappedMethod();
+    let ps: ref<DoorControllerPS> = this.GetDevicePS();
+    if IsDefined(ps) && CCG07Center.CheckDoor(this.GetWorldPosition()) {
+        let c: ref<BaseSkillCheckContainer> = ps.GetSkillCheckContainer();
+        let engi: ref<EngineeringSkillCheck> = IsDefined(c) ? c.GetEngineeringSlot() : null;
+        let check: ref<GameplaySkillCondition> = IsDefined(engi) ? engi.GetBaseSkill() : null;
+        if IsDefined(check) {
+            check.TrySetRequiredLevel(5);
+        }
+    }
+}
+
+@wrapMethod(Door)
 protected final func EnableOccluderInstanly() -> Void {
     if CCG07Center.AtElevator(this.GetWorldPosition()) {
         this.DisableOccluder();
@@ -156,6 +215,9 @@ protected final func EnableOccluderInstanly() -> Void {
 }
 
 public class MedicalCenter extends ScriptableSystem {
+
+    private let unarmed: Bool;
+    private let unarmedKnown: Bool;
 
     private func OnAttach() -> Void {
         this.Schedule(4.0);
@@ -183,66 +245,42 @@ public class MedicalCenter extends ScriptableSystem {
         this.Set(qs, "cc_g07_alone", CCG07Alone());
         let pos: Vector4 = player.GetWorldPosition();
         this.Set(qs, "cc_g07_inside", CCG07Center.InCenter(pos) ? 1 : 0);
+        this.NoWeapons(player, CCG07Center.InCenter(pos) && !CCG07Center.InTeamWing(pos));
         if CCG07Center.OnRoof(pos) {
             this.Set(qs, "cc_g07_lift_up", 1);
         }
         let c: Vector4 = CCG07Center.InCenterFrame(pos);
-        if AbsF(c.X) > 150.0 || AbsF(c.Y) > 150.0 {
+        let far: Float = MaxF(AbsF(c.X), AbsF(c.Y));
+        if far < 300.0 {
+            this.Set(qs, "cc_g07_near", 1);
+        } else {
+            if far > 400.0 {
+                this.Set(qs, "cc_g07_near", 0);
+            }
+        }
+        if far > 400.0 {
             this.Schedule(5.0);
             return;
         }
-        this.ClearShaft(game, player);
         this.Schedule(1.0);
+    }
+
+    private func NoWeapons(player: ref<PlayerPuppet>, on: Bool) -> Void {
+        if this.unarmedKnown && Equals(on, this.unarmed) {
+            return;
+        }
+        this.unarmedKnown = true;
+        this.unarmed = on;
+        if on {
+            StatusEffectHelper.ApplyStatusEffect(player, t"GameplayRestriction.cc_g07_no_weapons");
+        } else {
+            StatusEffectHelper.RemoveStatusEffect(player, t"GameplayRestriction.cc_g07_no_weapons");
+        }
     }
 
     private func Set(qs: ref<QuestsSystem>, fact: String, value: Int32) -> Void {
         if qs.GetFactStr(fact) != value {
             qs.SetFactStr(fact, value);
-        }
-    }
-
-    private let m_shaftCleared: array<EntityID>;
-
-    private func ClearShaft(game: GameInstance, player: ref<PlayerPuppet>) -> Void {
-        let axis: Vector4 = new Vector4(CCG07Center.LiftX(), CCG07Center.LiftY(), 0.0, 1.0);
-        let at: Vector4 = player.GetWorldPosition();
-        at.Z = 0.0;
-        if Vector4.Distance(at, axis) > 60.0 {
-            return;
-        }
-        let query: TargetSearchQuery = TSQ_NPC();
-        query.testedSet = TargetingSet.Complete;
-        query.includeSecondaryTargets = false;
-        query.ignoreInstigator = true;
-        query.maxDistance = 80.0;
-        query.filterObjectByDistance = true;
-        let parts: array<TS_TargetPartInfo>;
-        GameInstance.GetTargetingSystem(game).GetTargetParts(player, query, parts);
-        let i: Int32 = 0;
-        while i < ArraySize(parts) {
-            let car: ref<VehicleObject> = TS_TargetPartInfo.GetComponent(parts[i]).GetEntity() as VehicleObject;
-            if IsDefined(car) && !ArrayContains(this.m_shaftCleared, car.GetEntityID()) {
-                let p: Vector4 = car.GetWorldPosition();
-                let flat: Vector4 = new Vector4(p.X, p.Y, 0.0, 1.0);
-                if Vector4.Distance(flat, axis) < 4.5 && p.Z < CCG07Center.RoofLine() - 20.0
-                        && !car.IsPlayerVehicle()
-                        && VehicleComponent.GetNumberOfOccupiedSlots(game, car) == 0 {
-                    ArrayPush(this.m_shaftCleared, car.GetEntityID());
-                    this.DisposeByName(car);
-                }
-            }
-            i += 1;
-        }
-    }
-
-    private func DisposeByName(body: ref<IScriptable>) -> Void {
-        let cls: ref<ReflectionClass> = Reflection.GetClassOf(body);
-        if !IsDefined(cls) {
-            return;
-        }
-        let fn: ref<ReflectionMemberFunc> = cls.GetFunction(n"Dispose");
-        if IsDefined(fn) {
-            fn.Call(body);
         }
     }
 }

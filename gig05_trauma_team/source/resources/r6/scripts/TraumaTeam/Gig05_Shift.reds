@@ -98,8 +98,8 @@ public abstract class CCG05Shift {
     public static func CrewCard() -> TweakDBID { return t"Keycards.cc_g07_crew_card"; }
     public static func Pad() -> Vector4 { return new Vector4(-1362.0, 1793.0, 128.0, 1.0); }
     public static func PadSpots() -> array<Vector4> {
-        return [new Vector4(-1361.0, 1787.4, 129.2, 1.0), new Vector4(-1357.0, 1789.6, 129.2, 1.0),
-                new Vector4(-1365.0, 1789.6, 129.2, 1.0)];
+        return [new Vector4(-1361.0, 1787.4, 129.0, 1.0), new Vector4(-1357.0, 1789.6, 129.0, 1.0),
+                new Vector4(-1365.0, 1789.6, 129.0, 1.0)];
     }
     public static func RoundV(a: Vector4, b: Vector4, v: Vector4) -> Vector4 {
         let ex: Float = b.X - a.X;
@@ -173,7 +173,7 @@ public abstract class CCG05Shift {
         if i == 5 { return new Vector4(-1121.36, -332.56, 55.36, 1.0); }
         if i == 6 { return new Vector4(-1248.78, 68.53, 8.01, 1.0); }
         if i == 7 { return new Vector4(-2431.02, -631.33, 7.32, 1.0); }
-        if i == 8 { return new Vector4(-1362.0, 1793.0, 129.2, 1.0); }
+        if i == 8 { return new Vector4(-1362.0, 1793.0, 129.0, 1.0); }
         return new Vector4(-1082.6, 1751.1, 129.2, 1.0);
     }
     public static func RoofLine() -> Float { return 128.5; }
@@ -190,7 +190,16 @@ public abstract class CCG05Shift {
         let c: Vector4 = CCG05Shift.InCenterFrame(p);
         return CCG05Shift.InCenter(p) && c.X > -38.5 && c.X < -27.0 && c.Y > 25.5 && c.Y < 34.5;
     }
-    public static func RoofLanding() -> Vector4 { return new Vector4(-1374.4, 1775.96, 129.3, 1.0); }
+    public static func ArmoryObjectiveOn(game: GameInstance) -> Bool {
+        let jm: ref<JournalManager> = GameInstance.GetJournalManager(game);
+        if !IsDefined(jm) {
+            return false;
+        }
+        let entry: wref<JournalEntry> = jm.GetEntryByString(
+            "quests/street_stories/cc_g05_trauma_team/phase_main/obj_up", "gameJournalQuestObjective");
+        return IsDefined(entry) && Equals(jm.GetEntryState(entry), gameJournalEntryState.Active);
+    }
+    public static func RoofLanding() -> Vector4 { return new Vector4(-1374.4, 1775.96, 129.1, 1.0); }
     public static func OnRoof(p: Vector4) -> Bool {
         return p.Z > CCG05Shift.RoofLine() - 2.0 && p.X > -1396.0 && p.X < -1257.0
             && p.Y > 1739.0 && p.Y < 1826.0;
@@ -250,6 +259,7 @@ public class TraumaTeamShift extends ScriptableSystem {
     private let m_padTicks: Int32;
     private let m_padRest: Int32;
     private let m_padCount: Int32;
+    private let m_padZ: Float;
     private let m_settings: ref<CCG05Settings>;
     private let m_screen: Int32;
     private let m_screenKnown: Bool;
@@ -399,6 +409,7 @@ public class TraumaTeamShift extends ScriptableSystem {
         this.Park(game, qs);
         this.Screen(game, qs);
         this.Regroup(game, qs);
+        this.OldBoardWait(game, qs);
         this.MedicRush(game, qs, player);
         this.CrewHome(game, qs, player);
         this.Ready(game, qs, player);
@@ -802,7 +813,8 @@ public class TraumaTeamShift extends ScriptableSystem {
     private func AtLift(game: GameInstance, qs: ref<QuestsSystem>, player: ref<PlayerPuppet>) -> Void {
         let pos: Vector4 = player.GetWorldPosition();
         let inside: Bool = CCG05Shift.InCenter(pos);
-        if qs.GetFactStr("cc_g05_on_roof") <= 0 && this.ShiftTaken(qs)
+        if qs.GetFactStr("cc_g05_on_roof") <= 0
+                && (this.ShiftTaken(qs) || CCG05Shift.ArmoryObjectiveOn(game))
                 && (CCG05Shift.InArmory(pos) || CCG05Shift.OnRoof(pos)) {
             qs.SetFactStr("cc_g05_on_roof", 1);
             let ts: ref<TransactionSystem> = GameInstance.GetTransactionSystem(game);
@@ -919,10 +931,17 @@ public class TraumaTeamShift extends ScriptableSystem {
             return;
         }
         let waiting: Bool = qs.GetFactStr("cc_g05_hired") > 0 && qs.GetFactStr("cc_g05_on_roof") > 0
-            && qs.GetFactStr("cc_g05_suit_up") > 0 && qs.GetFactStr("cc_g05_board_taken") <= 0
+            && qs.GetFactStr("cc_g05_suit_up") > 0
             && qs.GetFactStr("cc_g05_on_shift") <= 0 && qs.GetFactStr("cc_g05_aboard") <= 0
-            && qs.GetFactStr("cc_g05_s2_go") <= 0 && qs.GetFactStr("cc_g05_pad_lost") == 0;
-        if !waiting || !CCG05Shift.OnRoof(player.GetWorldPosition()) || !this.ResolveCommunity() {
+            && qs.GetFactStr("cc_g05_pad_lost") == 0;
+        let at: Vector4 = player.GetWorldPosition();
+        if !waiting || !CCG05Shift.OnRoof(at) || !this.ResolveCommunity() {
+            this.m_padTicks = 0;
+            return;
+        }
+        let rising: Bool = AbsF(at.Z - this.m_padZ) > 0.05;
+        this.m_padZ = at.Z;
+        if rising {
             this.m_padTicks = 0;
             return;
         }
@@ -1308,6 +1327,19 @@ public class TraumaTeamShift extends ScriptableSystem {
         cmd.desiredDistanceFromTarget = CCG05Shift.MedicNear();
         cmd.finishWhenDestinationReached = true;
         AIComponent.SendCommand(medic, cmd);
+    }
+
+    private func OldBoardWait(game: GameInstance, qs: ref<QuestsSystem>) -> Void {
+        if qs.GetFactStr("cc_g05_board_taken") > 0 {
+            return;
+        }
+        let jm: ref<JournalManager> = GameInstance.GetJournalManager(game);
+        if !IsDefined(jm) { return; }
+        let entry: wref<JournalEntry> = jm.GetEntryByString(
+            "quests/street_stories/cc_g05_trauma_team/phase_main/obj_board", "gameJournalQuestObjective");
+        if IsDefined(entry) && Equals(jm.GetEntryState(entry), gameJournalEntryState.Active) {
+            qs.SetFactStr("cc_g05_board_taken", 1);
+        }
     }
 
     private func Regroup(game: GameInstance, qs: ref<QuestsSystem>) -> Void {

@@ -3,7 +3,7 @@
     "WolvenKitVersion": "10.0.0-beta.1",
     "WKitJsonVersion": "0.0.9",
     "GameVersion": 2500,
-    "ExportedDateTime": "2026-12-17T08:19:59.2719089Z",
+    "ExportedDateTime": "2026-12-21T08:37:08.3153836Z",
     "DataType": "CR2W",
     "ArchiveFileName": "C:\\Users\\andre\\OneDrive\\Desktop\\cyberpunk-gigs\\gig07_medical_center\\source\\archive\\mod\\medical_center\\quest\\gig07_center.questphase"
   },
@@ -2042,22 +2042,46 @@
                 "condition": {
                   "HandleId": "147",
                   "Data": {
-                    "$type": "questFactsDBCondition",
-                    "type": {
-                      "HandleId": "148",
-                      "Data": {
-                        "$type": "questVarComparison_ConditionType",
-                        "comparisonType": "Greater",
-                        "factName": "cc_g07_alone",
-                        "value": 0
+                    "$type": "questLogicalCondition",
+                    "conditions": [
+                      {
+                        "HandleId": "148",
+                        "Data": {
+                          "$type": "questFactsDBCondition",
+                          "type": {
+                            "HandleId": "149",
+                            "Data": {
+                              "$type": "questVarComparison_ConditionType",
+                              "comparisonType": "Greater",
+                              "factName": "cc_g07_alone",
+                              "value": 0
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "HandleId": "150",
+                        "Data": {
+                          "$type": "questFactsDBCondition",
+                          "type": {
+                            "HandleId": "151",
+                            "Data": {
+                              "$type": "questVarComparison_ConditionType",
+                              "comparisonType": "Greater",
+                              "factName": "cc_g07_near",
+                              "value": 0
+                            }
+                          }
+                        }
                       }
-                    }
+                    ],
+                    "operation": "AND"
                   }
                 },
                 "id": 20,
                 "sockets": [
                   {
-                    "HandleId": "149",
+                    "HandleId": "152",
                     "Data": {
                       "$type": "questSocketDefinition",
                       "connections": [],
@@ -2073,21 +2097,21 @@
                     "HandleRefId": "145"
                   },
                   {
-                    "HandleId": "150",
+                    "HandleId": "153",
                     "Data": {
                       "$type": "questSocketDefinition",
                       "connections": [
                         {
-                          "HandleId": "151",
+                          "HandleId": "154",
                           "Data": {
                             "$type": "graphGraphConnectionDefinition",
                             "destination": {
-                              "HandleId": "152",
+                              "HandleId": "155",
                               "Data": {
                                 "$type": "questSocketDefinition",
                                 "connections": [
                                   {
-                                    "HandleRefId": "151"
+                                    "HandleRefId": "154"
                                   }
                                 ],
                                 "name": {
@@ -2099,7 +2123,7 @@
                               }
                             },
                             "source": {
-                              "HandleRefId": "150"
+                              "HandleRefId": "153"
                             }
                           }
                         }
@@ -2116,14 +2140,14 @@
               }
             },
             {
-              "HandleId": "153",
+              "HandleId": "156",
               "Data": {
                 "$type": "questSpawnManagerNodeDefinition",
                 "actions": [
                   {
                     "$type": "questSpawnManagerNodeActionEntry",
                     "type": {
-                      "HandleId": "154",
+                      "HandleId": "157",
                       "Data": {
                         "$type": "questCommunityTemplate_NodeType",
                         "action": "Activate",
@@ -2149,7 +2173,7 @@
                 "id": 21,
                 "sockets": [
                   {
-                    "HandleId": "155",
+                    "HandleId": "158",
                     "Data": {
                       "$type": "questSocketDefinition",
                       "connections": [],
@@ -2162,24 +2186,24 @@
                     }
                   },
                   {
-                    "HandleRefId": "152"
+                    "HandleRefId": "155"
                   },
                   {
-                    "HandleId": "156",
+                    "HandleId": "159",
                     "Data": {
                       "$type": "questSocketDefinition",
                       "connections": [
                         {
-                          "HandleId": "157",
+                          "HandleId": "160",
                           "Data": {
                             "$type": "graphGraphConnectionDefinition",
                             "destination": {
-                              "HandleId": "158",
+                              "HandleId": "161",
                               "Data": {
                                 "$type": "questSocketDefinition",
                                 "connections": [
                                   {
-                                    "HandleRefId": "157"
+                                    "HandleRefId": "160"
                                   }
                                 ],
                                 "name": {
@@ -2191,7 +2215,7 @@
                               }
                             },
                             "source": {
-                              "HandleRefId": "156"
+                              "HandleRefId": "159"
                             }
                           }
                         }
@@ -2208,28 +2232,52 @@
               }
             },
             {
-              "HandleId": "159",
+              "HandleId": "162",
               "Data": {
                 "$type": "questPauseConditionNodeDefinition",
                 "condition": {
-                  "HandleId": "160",
+                  "HandleId": "163",
                   "Data": {
-                    "$type": "questFactsDBCondition",
-                    "type": {
-                      "HandleId": "161",
-                      "Data": {
-                        "$type": "questVarComparison_ConditionType",
-                        "comparisonType": "Less",
-                        "factName": "cc_g07_alone",
-                        "value": 1
+                    "$type": "questLogicalCondition",
+                    "conditions": [
+                      {
+                        "HandleId": "164",
+                        "Data": {
+                          "$type": "questFactsDBCondition",
+                          "type": {
+                            "HandleId": "165",
+                            "Data": {
+                              "$type": "questVarComparison_ConditionType",
+                              "comparisonType": "Less",
+                              "factName": "cc_g07_alone",
+                              "value": 1
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "HandleId": "166",
+                        "Data": {
+                          "$type": "questFactsDBCondition",
+                          "type": {
+                            "HandleId": "167",
+                            "Data": {
+                              "$type": "questVarComparison_ConditionType",
+                              "comparisonType": "Less",
+                              "factName": "cc_g07_near",
+                              "value": 1
+                            }
+                          }
+                        }
                       }
-                    }
+                    ],
+                    "operation": "OR"
                   }
                 },
                 "id": 22,
                 "sockets": [
                   {
-                    "HandleId": "162",
+                    "HandleId": "168",
                     "Data": {
                       "$type": "questSocketDefinition",
                       "connections": [],
@@ -2242,7 +2290,7 @@
                     }
                   },
                   {
-                    "HandleRefId": "158"
+                    "HandleRefId": "161"
                   },
                   {
                     "HandleRefId": "35"

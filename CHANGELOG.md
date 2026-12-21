@@ -15,6 +15,31 @@ each mod's Nexus Changelog tab.
 
 # Medical Center
 
+## 1.0.6 (2026-12-21)
+
+- **Fixed: NPCs were removed or disappeared across the whole city due to too many NPCs being spawned inside the hospital.** Fixed by restricting loading of our NPCs only when much more near the medical center. Reported by m1kem4re, WooopsyDaisy, Noxem117 and nuncaquiseirme.
+- **Changed: the interiors keep the same brightness at every hour of the day, and the light no longer turns orange near the street doors.**
+- **Changed: the toilet doors open with F, and the doors for ORs open only with Technical Ability 5.** Suggested by adarsops.
+- **Added: a railing round the edge of the roof.** Suggested by adarsops.
+- **Fixed: the office desks faced the wrong way.** Reported by LiquidBronze.
+- **Added: monitor arms under every screen and computer.** Suggested by LiquidBronze.
+- **Fixed: floating objects and sinking NPCs (wrong positions on world builder).** Reported by LiquidBronze.
+- **Added: weapons cannot be used on the ground floor, except in the Trauma Team armory and at the elevator.** Suggested by LiquidBronze.
+
+## 1.0.5 (2026-12-20)
+
+- **Fixed: missing solid floor between the lobby and the wings.** Reported by Symbiian and Cheeggs.
+- **Fixed: the far end of each corridor glowed white in daylight, and the roof looked washed out when the elevator opened.** Reported by rexxyboy67.
+- **Fixed: the elevator buttons stood off the wall.**
+
+## 1.0.4 (2026-12-19)
+
+- **Changed: improved the lighting.** Reported by tall70 and rexxyboy67.
+
+## 1.0.3 (2026-12-19)
+
+- **Fixed: the rooms were too bright, washed out in HDR.** The inside is half as bright now. Reported by Punkonomics.
+
 ## 1.0.2 (2026-12-18)
 
 - **Fixed: improved the toilets' appearance.** Reported by 3252352356464356.
@@ -33,6 +58,22 @@ each mod's Nexus Changelog tab.
 ---
 
 # Join Trauma Team
+
+## 1.6.4 (2026-12-21)
+
+- **Fixed: improved roof positioning of AVs and crews.** Needs Medical Center 1.0.6.
+
+## 1.6.3 (2026-12-19)
+
+- **Fixed: V cannot move after "Board the AV" on saves from before 1.5.0.** That old prompt no longer appears. Reported by supergavin12345.
+
+## 1.6.2 (2026-12-19)
+
+- **Fixed: no "Get changed" prompt at the armory lockers on some saves.** Reported by supergavin12345.
+
+## 1.6.1 (2026-12-19)
+
+- **Fixed: AV and crew missing on the roof on a repeated shift or on shift 2.** They are now put back on the pad on every shift. Reported by Xeon006.
 
 ## 1.6.0 (2026-12-17)
 

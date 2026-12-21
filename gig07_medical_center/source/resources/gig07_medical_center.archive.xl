@@ -108,21 +108,29 @@ streaming:
     - path: base\worlds\03_night_city\_compiled\default\exterior_-2_1_0_4.streamingsector
       expectedNodes: 1360
       nodeDeletions:
+        - index: 1235
+          type: worldInstancedOccluderNode
         - index: 1257
           type: worldInstancedOccluderNode
     - path: base\worlds\03_night_city\_compiled\default\exterior_-2_1_0_4.streamingsector
       expectedNodes: 1348
       nodeDeletions:
+        - index: 1234
+          type: worldInstancedOccluderNode
         - index: 1257
           type: worldInstancedOccluderNode
     - path: base\worlds\03_night_city\_compiled\default\exterior_-2_1_0_4.streamingsector
       expectedNodes: 1359
       nodeDeletions:
+        - index: 1233
+          type: worldInstancedOccluderNode
         - index: 1256
           type: worldInstancedOccluderNode
     - path: base\worlds\03_night_city\_compiled\default\exterior_-2_1_0_4.streamingsector
       expectedNodes: 1347
       nodeDeletions:
+        - index: 1234
+          type: worldInstancedOccluderNode
         - index: 1256
           type: worldInstancedOccluderNode
     - path: base\worlds\03_night_city\_compiled\default\exterior_-3_3_0_3.streamingsector
@@ -132,12 +140,52 @@ streaming:
           type: worldInstancedMeshNode
           expectedInstances: 38
           instanceDeletions: [3, 22]
+        - index: 1723
+          type: worldInstancedMeshNode
+          expectedInstances: 3
+          instanceDeletions: [0, 1, 2]
+        - index: 1724
+          type: worldInstancedMeshNode
+          expectedInstances: 3
+          instanceDeletions: [0, 1, 2]
+        - index: 1725
+          type: worldInstancedMeshNode
+          expectedInstances: 8
+          instanceDeletions: [0, 1, 2, 3]
+        - index: 1726
+          type: worldInstancedMeshNode
+          expectedInstances: 3
+          instanceDeletions: [0, 1, 2]
+        - index: 1727
+          type: worldInstancedMeshNode
+          expectedInstances: 8
+          instanceDeletions: [0, 1]
+        - index: 1728
+          type: worldInstancedMeshNode
+          expectedInstances: 3
+          instanceDeletions: [0, 1, 2]
+        - index: 1729
+          type: worldInstancedMeshNode
+          expectedInstances: 9
+          instanceDeletions: [0, 1, 2, 3, 4]
+        - index: 1743
+          type: worldInstancedMeshNode
+          expectedInstances: 2
+          instanceDeletions: [0, 1]
+        - index: 1744
+          type: worldInstancedMeshNode
+          expectedInstances: 2
+          instanceDeletions: [0, 1]
+        - index: 1746
+          type: worldInstancedMeshNode
+          expectedInstances: 2
+          instanceDeletions: [0, 1]
       nodeMutations:
         - index: 608
           type: worldCookedStaticDecalNode
           position: [-1350.63196, 1791.13721, 129.0, 0.0]
           orientation: [0.0, 0.0, -0.999048, -0.0436194]
-          scale: [60.845993, 60.845993, 0.5]
+          scale: [60.845993, 60.845993, 0.04]
     - path: base\worlds\03_night_city\_compiled\default\exterior_-3_3_0_3.streamingsector
       expectedNodes: 2094
       nodeDeletions:
@@ -145,12 +193,52 @@ streaming:
           type: worldInstancedMeshNode
           expectedInstances: 38
           instanceDeletions: [3, 22]
+        - index: 1714
+          type: worldInstancedMeshNode
+          expectedInstances: 3
+          instanceDeletions: [0, 1, 2]
+        - index: 1721
+          type: worldInstancedMeshNode
+          expectedInstances: 3
+          instanceDeletions: [0, 1, 2]
+        - index: 1722
+          type: worldInstancedMeshNode
+          expectedInstances: 2
+          instanceDeletions: [0, 1]
+        - index: 1723
+          type: worldInstancedMeshNode
+          expectedInstances: 8
+          instanceDeletions: [0, 1, 2, 3]
+        - index: 1724
+          type: worldInstancedMeshNode
+          expectedInstances: 3
+          instanceDeletions: [0, 1, 2]
+        - index: 1725
+          type: worldInstancedMeshNode
+          expectedInstances: 8
+          instanceDeletions: [0, 1]
+        - index: 1726
+          type: worldInstancedMeshNode
+          expectedInstances: 3
+          instanceDeletions: [0, 1, 2]
+        - index: 1727
+          type: worldInstancedMeshNode
+          expectedInstances: 9
+          instanceDeletions: [0, 1, 2, 3, 4]
+        - index: 1728
+          type: worldInstancedMeshNode
+          expectedInstances: 2
+          instanceDeletions: [0, 1]
+        - index: 1729
+          type: worldInstancedMeshNode
+          expectedInstances: 2
+          instanceDeletions: [0, 1]
       nodeMutations:
         - index: 608
           type: worldStaticDecalNode
           position: [-1350.63196, 1791.13721, 129.0, 0.0]
           orientation: [0.0, 0.0, -0.999048, -0.0436194]
-          scale: [60.845993, 60.845993, 0.5]
+          scale: [60.845993, 60.845993, 0.04]
     - path: base\worlds\03_night_city\_compiled\default\exterior_-6_6_0_2.streamingsector
       expectedNodes: 2506
       nodeDeletions:
@@ -224,4 +312,6 @@ streaming:
 quest:
   phases:
     - path: mod\medical_center\quest\gig07_center.questphase
+      parent: cyberpunk2077.quest
+    - path: mod\medical_center\quest\gig07_staff.questphase
       parent: cyberpunk2077.quest

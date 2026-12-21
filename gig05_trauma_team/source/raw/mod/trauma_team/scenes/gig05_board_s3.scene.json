@@ -3,7 +3,7 @@
     "WolvenKitVersion": "10.0.0-beta.1",
     "WKitJsonVersion": "0.0.9",
     "GameVersion": 2500,
-    "ExportedDateTime": "2026-11-11T14:23:56.4157624Z",
+    "ExportedDateTime": "2026-12-19T12:53:11.2196021Z",
     "DataType": "CR2W",
     "ArchiveFileName": "C:\\Users\\andre\\OneDrive\\Desktop\\cyberpunk-gigs\\gig05_trauma_team\\source\\archive\\mod\\trauma_team\\scenes\\gig05_board_s3.scene"
   },
@@ -429,14 +429,14 @@
                     "questCondition": {
                       "HandleId": "5",
                       "Data": {
-                        "$type": "questCharacterCondition",
+                        "$type": "questFactsDBCondition",
                         "type": {
                           "HandleId": "6",
                           "Data": {
-                            "$type": "questCharacterCombat_ConditionType",
-                            "inverted": 1,
-                            "isPlayer": 0,
-                            "objectRef": null
+                            "$type": "questVarComparison_ConditionType",
+                            "comparisonType": "Greater",
+                            "factName": "cc_g05_board_never",
+                            "value": 0
                           }
                         }
                       }
