@@ -251,18 +251,45 @@ public class MedicalCenter extends ScriptableSystem {
         }
         let c: Vector4 = CCG07Center.InCenterFrame(pos);
         let far: Float = MaxF(AbsF(c.X), AbsF(c.Y));
-        if far < 300.0 {
+        if far < 120.0 {
             this.Set(qs, "cc_g07_near", 1);
         } else {
-            if far > 400.0 {
+            if far > 150.0 {
                 this.Set(qs, "cc_g07_near", 0);
             }
         }
+        this.Rooms(qs, c, far);
         if far > 400.0 {
             this.Schedule(5.0);
             return;
         }
         this.Schedule(1.0);
+    }
+
+    private func Rooms(qs: ref<QuestsSystem>, c: Vector4, far: Float) -> Void {
+        let wide: Bool = c.X > -47.0 && c.X < 8.8 && c.Y < 36.0;
+        let building: Bool = wide && c.Y > 0.3;
+        if building && c.Z < 60.0 {
+            this.Set(qs, "cc_g07_within", 1);
+        } else {
+            if !(wide && c.Y > -1.0 && c.Z < 70.0) {
+                this.Set(qs, "cc_g07_within", 0);
+            }
+        }
+        if (building && c.Z < 60.0) || (c.X > -75.0 && c.X < 35.0 && c.Y > -40.0 && c.Y <= 0.3 && c.Z < 40.0) {
+            this.Set(qs, "cc_g07_door", 1);
+        } else {
+            if !(building && c.Z < 70.0) && !(c.X > -85.0 && c.X < 45.0 && c.Y > -50.0 && c.Y <= 0.3 && c.Z < 45.0) {
+                this.Set(qs, "cc_g07_door", 0);
+            }
+        }
+        if c.Z > 50.0 && far < 300.0 {
+            this.Set(qs, "cc_g07_high", 1);
+        } else {
+            if c.Z < 40.0 || far > 400.0 {
+                this.Set(qs, "cc_g07_high", 0);
+            }
+        }
     }
 
     private func NoWeapons(player: ref<PlayerPuppet>, on: Bool) -> Void {

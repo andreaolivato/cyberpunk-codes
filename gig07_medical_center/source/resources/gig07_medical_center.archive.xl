@@ -18,6 +18,7 @@ streaming:
     - mod\worlds\03_night_city\_compiled\default\cc_g07_nav.streamingblock
     - mod\worlds\03_night_city\_compiled\default\cc_g07_front.streamingblock
     - mod\worlds\03_night_city\_compiled\default\cc_g07_back.streamingblock
+    - mod\worlds\03_night_city\_compiled\default\cc_g07_door.streamingblock
     - mod\worlds\03_night_city\_compiled\default\cc_g07_top.streamingblock
   sectors:
     - path: base\worlds\03_night_city\_compiled\default\exterior_-11_13_0_1.streamingsector
@@ -314,4 +315,6 @@ quest:
     - path: mod\medical_center\quest\gig07_center.questphase
       parent: cyberpunk2077.quest
     - path: mod\medical_center\quest\gig07_staff.questphase
+      parent: cyberpunk2077.quest
+    - path: mod\medical_center\quest\gig07_rooms.questphase
       parent: cyberpunk2077.quest

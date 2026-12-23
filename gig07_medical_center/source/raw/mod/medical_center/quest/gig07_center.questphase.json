@@ -3,7 +3,7 @@
     "WolvenKitVersion": "10.0.0-beta.1",
     "WKitJsonVersion": "0.0.9",
     "GameVersion": 2500,
-    "ExportedDateTime": "2026-12-21T08:37:08.3153836Z",
+    "ExportedDateTime": "2026-12-23T05:27:49.2457664Z",
     "DataType": "CR2W",
     "ArchiveFileName": "C:\\Users\\andre\\OneDrive\\Desktop\\cyberpunk-gigs\\gig07_medical_center\\source\\archive\\mod\\medical_center\\quest\\gig07_center.questphase"
   },
@@ -598,7 +598,7 @@
                         "hours": 0,
                         "miliseconds": 0,
                         "minutes": 0,
-                        "seconds": 2
+                        "seconds": 6
                       }
                     }
                   }
@@ -958,7 +958,7 @@
                         "hours": 0,
                         "miliseconds": 0,
                         "minutes": 0,
-                        "seconds": 2
+                        "seconds": 6
                       }
                     }
                   }
@@ -1071,7 +1071,7 @@
                   "reference": {
                     "$type": "NodeRef",
                     "$storage": "string",
-                    "$value": "$/mod/cc_g07_back/#cc_g07_back_com"
+                    "$value": "$/mod/cc_g07_door/#cc_g07_door_com"
                   },
                   "sceneActorContextName": {
                     "$type": "CName",
@@ -1318,7 +1318,7 @@
                         "hours": 0,
                         "miliseconds": 0,
                         "minutes": 0,
-                        "seconds": 2
+                        "seconds": 6
                       }
                     }
                   }
@@ -1678,7 +1678,7 @@
                         "hours": 0,
                         "miliseconds": 0,
                         "minutes": 0,
-                        "seconds": 2
+                        "seconds": 6
                       }
                     }
                   }
@@ -2068,7 +2068,7 @@
                             "Data": {
                               "$type": "questVarComparison_ConditionType",
                               "comparisonType": "Greater",
-                              "factName": "cc_g07_near",
+                              "factName": "cc_g07_high",
                               "value": 0
                             }
                           }
@@ -2264,7 +2264,7 @@
                             "Data": {
                               "$type": "questVarComparison_ConditionType",
                               "comparisonType": "Less",
-                              "factName": "cc_g07_near",
+                              "factName": "cc_g07_high",
                               "value": 1
                             }
                           }

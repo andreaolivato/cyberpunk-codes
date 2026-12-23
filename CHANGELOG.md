@@ -15,6 +15,11 @@ each mod's Nexus Changelog tab.
 
 # Medical Center
 
+## 1.0.7 (2026-12-23)
+
+- **Fixed: improved how we load NPCs to save crowd limits and allow more NPCs outside.** The medical center NPCs now load gradually as you approach instead of all together. 120 m away there's zero effect, then they load as you get nearer. The bulk of them only appear once you're inside the medical center, so the crowd and traffic outside should no longer decrease. They are also removed when you exit. Reported by Wilhelm999, KeeberWEEBER, and 213365.
+- **Changed: the AVs and crews on the roof are only spawned during the elevator ride to the roof.**
+
 ## 1.0.6 (2026-12-21)
 
 - **Fixed: NPCs were removed or disappeared across the whole city due to too many NPCs being spawned inside the hospital.** Fixed by restricting loading of our NPCs only when much more near the medical center. Reported by m1kem4re, WooopsyDaisy, Noxem117 and nuncaquiseirme.
@@ -58,6 +63,10 @@ each mod's Nexus Changelog tab.
 ---
 
 # Join Trauma Team
+
+## 1.6.5 (2026-12-23)
+
+- **Fixed: the AVs and crews on the roof only load during the elevator ride to the roof.** Needs Medical Center 1.0.7.
 
 ## 1.6.4 (2026-12-21)
 

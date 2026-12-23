@@ -3,7 +3,7 @@
     "WolvenKitVersion": "10.0.0-beta.1",
     "WKitJsonVersion": "0.0.9",
     "GameVersion": 2500,
-    "ExportedDateTime": "2026-12-21T08:52:09.8537850Z",
+    "ExportedDateTime": "2026-12-23T05:40:19.7011635Z",
     "DataType": "CR2W",
     "ArchiveFileName": "C:\\Users\\andre\\OneDrive\\Desktop\\cyberpunk-gigs\\gig07_medical_center\\source\\archive\\mod\\worlds\\03_night_city\\_compiled\\default\\cc_g07_back.streamingsector"
   },
@@ -29,6 +29,298 @@
         "Flags": 4063232,
         "Type": "WolvenKit.RED4.Archive.Buffer.worldNodeDataBuffer, WolvenKit.RED4, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null",
         "Data": [
+          {
+            "$type": "worldCompiledNodeInstanceSetupInfo",
+            "dataGroup": "Base",
+            "externalInplaceResourceHash": {
+              "DepotPath": {
+                "$type": "ResourcePath",
+                "$storage": "uint64",
+                "$value": "0"
+              },
+              "Flags": "Default"
+            },
+            "globalNodeId": {
+              "$type": "worldGlobalNodeID",
+              "hash": "12642195969884660529"
+            },
+            "instanceIndex": 0,
+            "nodeFlags": "FLAG_AllowForceStreamIn, FLAG_IsInterior, FLAG_NoCollision, FLAG_Quest, FLAG_Building, FLAG_IsExludedOnConsole",
+            "nodeIdx": "0",
+            "patchedNode": {
+              "$type": "NodeRef",
+              "$storage": "uint64",
+              "$value": "0"
+            },
+            "preboostStreamingRefPoint": {
+              "$type": "Vector3",
+              "X": -1376.07715,
+              "Y": 1755.53064,
+              "Z": 19.2199993
+            },
+            "proxyMeshId": {
+              "$type": "worldGlobalNodeID",
+              "hash": "0"
+            },
+            "scale": {
+              "$type": "Vector3",
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "secondaryRefPointDistance": 1.50463277E-36,
+            "secondaryRefPointPosition": {
+              "$type": "Vector3",
+              "X": 0,
+              "Y": 0,
+              "Z": 0
+            },
+            "streamingDistance": 7.17464814E-43,
+            "streamingPriority": "0",
+            "streamingRefPoint": {
+              "$type": "Vector3",
+              "X": -1376.07715,
+              "Y": 1755.53064,
+              "Z": 19.2199993
+            },
+            "todvisMask": "17096",
+            "transform": {
+              "$type": "Transform",
+              "orientation": {
+                "$type": "Quaternion",
+                "i": 0,
+                "j": 0,
+                "k": -0.782608151,
+                "r": 0.622514665
+              },
+              "position": {
+                "$type": "Vector4",
+                "W": 0,
+                "X": -1376.07715,
+                "Y": 1755.53064,
+                "Z": 19.2199993
+              }
+            }
+          },
+          {
+            "$type": "worldCompiledNodeInstanceSetupInfo",
+            "dataGroup": "Base",
+            "externalInplaceResourceHash": {
+              "DepotPath": {
+                "$type": "ResourcePath",
+                "$storage": "uint64",
+                "$value": "0"
+              },
+              "Flags": "Default"
+            },
+            "globalNodeId": {
+              "$type": "worldGlobalNodeID",
+              "hash": "6592842202467386228"
+            },
+            "instanceIndex": 0,
+            "nodeFlags": "FLAG_AllowForceStreamIn, FLAG_IsInterior, FLAG_NoCollision, FLAG_Quest, FLAG_Building, FLAG_IsExludedOnConsole",
+            "nodeIdx": "0",
+            "patchedNode": {
+              "$type": "NodeRef",
+              "$storage": "uint64",
+              "$value": "0"
+            },
+            "preboostStreamingRefPoint": {
+              "$type": "Vector3",
+              "X": -1376.17175,
+              "Y": 1756.74353,
+              "Z": 18.4300003
+            },
+            "proxyMeshId": {
+              "$type": "worldGlobalNodeID",
+              "hash": "0"
+            },
+            "scale": {
+              "$type": "Vector3",
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "secondaryRefPointDistance": 1.50463295E-36,
+            "secondaryRefPointPosition": {
+              "$type": "Vector3",
+              "X": 0,
+              "Y": 0,
+              "Z": 0
+            },
+            "streamingDistance": 7.17464814E-43,
+            "streamingPriority": "0",
+            "streamingRefPoint": {
+              "$type": "Vector3",
+              "X": -1376.17175,
+              "Y": 1756.74353,
+              "Z": 18.4300003
+            },
+            "todvisMask": "17096",
+            "transform": {
+              "$type": "Transform",
+              "orientation": {
+                "$type": "Quaternion",
+                "i": 0,
+                "j": 0,
+                "k": 0.999048233,
+                "r": 0.0436193869
+              },
+              "position": {
+                "$type": "Vector4",
+                "W": 0,
+                "X": -1376.17175,
+                "Y": 1756.74353,
+                "Z": 18.4300003
+              }
+            }
+          },
+          {
+            "$type": "worldCompiledNodeInstanceSetupInfo",
+            "dataGroup": "Base",
+            "externalInplaceResourceHash": {
+              "DepotPath": {
+                "$type": "ResourcePath",
+                "$storage": "uint64",
+                "$value": "0"
+              },
+              "Flags": "Default"
+            },
+            "globalNodeId": {
+              "$type": "worldGlobalNodeID",
+              "hash": "1885956175019372983"
+            },
+            "instanceIndex": 0,
+            "nodeFlags": "FLAG_AllowForceStreamIn, FLAG_IsInterior, FLAG_NoCollision, FLAG_Quest, FLAG_Building, FLAG_IsExludedOnConsole",
+            "nodeIdx": "0",
+            "patchedNode": {
+              "$type": "NodeRef",
+              "$storage": "uint64",
+              "$value": "0"
+            },
+            "preboostStreamingRefPoint": {
+              "$type": "Vector3",
+              "X": -1375.36731,
+              "Y": 1754.46472,
+              "Z": 18.4300003
+            },
+            "proxyMeshId": {
+              "$type": "worldGlobalNodeID",
+              "hash": "0"
+            },
+            "scale": {
+              "$type": "Vector3",
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "secondaryRefPointDistance": 1.50463313E-36,
+            "secondaryRefPointPosition": {
+              "$type": "Vector3",
+              "X": 0,
+              "Y": 0,
+              "Z": 0
+            },
+            "streamingDistance": 7.17464814E-43,
+            "streamingPriority": "0",
+            "streamingRefPoint": {
+              "$type": "Vector3",
+              "X": -1375.36731,
+              "Y": 1754.46472,
+              "Z": 18.4300003
+            },
+            "todvisMask": "17096",
+            "transform": {
+              "$type": "Transform",
+              "orientation": {
+                "$type": "Quaternion",
+                "i": 0,
+                "j": 0,
+                "k": -0.0436193869,
+                "r": 0.999048233
+              },
+              "position": {
+                "$type": "Vector4",
+                "W": 0,
+                "X": -1375.36731,
+                "Y": 1754.46472,
+                "Z": 18.4300003
+              }
+            }
+          },
+          {
+            "$type": "worldCompiledNodeInstanceSetupInfo",
+            "dataGroup": "Base",
+            "externalInplaceResourceHash": {
+              "DepotPath": {
+                "$type": "ResourcePath",
+                "$storage": "uint64",
+                "$value": "0"
+              },
+              "Flags": "Default"
+            },
+            "globalNodeId": {
+              "$type": "worldGlobalNodeID",
+              "hash": "4787757185000496247"
+            },
+            "instanceIndex": 0,
+            "nodeFlags": "FLAG_AllowForceStreamIn, FLAG_IsInterior, FLAG_NoCollision, FLAG_Quest, FLAG_Building, FLAG_IsExludedOnConsole",
+            "nodeIdx": "0",
+            "patchedNode": {
+              "$type": "NodeRef",
+              "$storage": "uint64",
+              "$value": "0"
+            },
+            "preboostStreamingRefPoint": {
+              "$type": "Vector3",
+              "X": -1376.85791,
+              "Y": 1753.49097,
+              "Z": 18.4300003
+            },
+            "proxyMeshId": {
+              "$type": "worldGlobalNodeID",
+              "hash": "0"
+            },
+            "scale": {
+              "$type": "Vector3",
+              "X": 1,
+              "Y": 1,
+              "Z": 1
+            },
+            "secondaryRefPointDistance": 1.50463331E-36,
+            "secondaryRefPointPosition": {
+              "$type": "Vector3",
+              "X": 0,
+              "Y": 0,
+              "Z": 0
+            },
+            "streamingDistance": 7.17464814E-43,
+            "streamingPriority": "0",
+            "streamingRefPoint": {
+              "$type": "Vector3",
+              "X": -1376.85791,
+              "Y": 1753.49097,
+              "Z": 18.4300003
+            },
+            "todvisMask": "17096",
+            "transform": {
+              "$type": "Transform",
+              "orientation": {
+                "$type": "Quaternion",
+                "i": 0,
+                "j": 0,
+                "k": -0.0436193869,
+                "r": 0.999048233
+              },
+              "position": {
+                "$type": "Vector4",
+                "W": 0,
+                "X": -1376.85791,
+                "Y": 1753.49097,
+                "Z": 18.4300003
+              }
+            }
+          },
           {
             "$type": "worldCompiledNodeInstanceSetupInfo",
             "dataGroup": "Base",
@@ -68,7 +360,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463277E-36,
+            "secondaryRefPointDistance": 1.50463349E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -141,7 +433,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463295E-36,
+            "secondaryRefPointDistance": 1.50463367E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -214,7 +506,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463313E-36,
+            "secondaryRefPointDistance": 1.50463385E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -287,7 +579,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463331E-36,
+            "secondaryRefPointDistance": 1.50463402E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -360,7 +652,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463349E-36,
+            "secondaryRefPointDistance": 1.5046342E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -433,7 +725,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463367E-36,
+            "secondaryRefPointDistance": 1.50463438E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -506,7 +798,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463385E-36,
+            "secondaryRefPointDistance": 1.50463456E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -579,7 +871,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463402E-36,
+            "secondaryRefPointDistance": 1.50463474E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -652,7 +944,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.5046342E-36,
+            "secondaryRefPointDistance": 1.50463492E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -725,7 +1017,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463438E-36,
+            "secondaryRefPointDistance": 1.5046351E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -798,7 +1090,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463456E-36,
+            "secondaryRefPointDistance": 1.50463528E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -871,7 +1163,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463474E-36,
+            "secondaryRefPointDistance": 1.50463546E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -944,7 +1236,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463492E-36,
+            "secondaryRefPointDistance": 1.50463564E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -1017,7 +1309,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.5046351E-36,
+            "secondaryRefPointDistance": 1.50463582E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -1090,7 +1382,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463528E-36,
+            "secondaryRefPointDistance": 1.504636E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -1163,7 +1455,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463546E-36,
+            "secondaryRefPointDistance": 1.50463618E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -1236,7 +1528,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463564E-36,
+            "secondaryRefPointDistance": 1.50463636E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -1309,7 +1601,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463582E-36,
+            "secondaryRefPointDistance": 1.50463654E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -1382,7 +1674,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.504636E-36,
+            "secondaryRefPointDistance": 1.50463672E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -1455,7 +1747,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463618E-36,
+            "secondaryRefPointDistance": 1.50463689E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -1528,7 +1820,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463636E-36,
+            "secondaryRefPointDistance": 1.50463707E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -1601,7 +1893,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463654E-36,
+            "secondaryRefPointDistance": 1.50463725E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -1674,7 +1966,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463672E-36,
+            "secondaryRefPointDistance": 1.50463743E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -1747,7 +2039,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463689E-36,
+            "secondaryRefPointDistance": 1.50463761E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -1820,7 +2112,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463707E-36,
+            "secondaryRefPointDistance": 1.50463779E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -1893,7 +2185,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463725E-36,
+            "secondaryRefPointDistance": 1.50463797E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -1966,7 +2258,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463743E-36,
+            "secondaryRefPointDistance": 1.50463815E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -2039,7 +2331,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463761E-36,
+            "secondaryRefPointDistance": 1.50463833E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -2112,7 +2404,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463779E-36,
+            "secondaryRefPointDistance": 1.50463851E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -2185,7 +2477,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463797E-36,
+            "secondaryRefPointDistance": 1.50463869E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -2258,7 +2550,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463815E-36,
+            "secondaryRefPointDistance": 1.50463887E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -2331,7 +2623,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463833E-36,
+            "secondaryRefPointDistance": 1.50463905E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -2404,7 +2696,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463851E-36,
+            "secondaryRefPointDistance": 1.50463923E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -2477,7 +2769,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463869E-36,
+            "secondaryRefPointDistance": 1.50463941E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -2550,7 +2842,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463887E-36,
+            "secondaryRefPointDistance": 1.50463958E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -2623,7 +2915,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463905E-36,
+            "secondaryRefPointDistance": 1.50463976E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -2696,7 +2988,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463923E-36,
+            "secondaryRefPointDistance": 1.50463994E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -2743,79 +3035,6 @@
             },
             "globalNodeId": {
               "$type": "worldGlobalNodeID",
-              "hash": "14600446502632829402"
-            },
-            "instanceIndex": 0,
-            "nodeFlags": "FLAG_AllowForceStreamIn, FLAG_IsInterior, FLAG_NoCollision, FLAG_Quest, FLAG_Building, FLAG_IsExludedOnConsole",
-            "nodeIdx": "0",
-            "patchedNode": {
-              "$type": "NodeRef",
-              "$storage": "uint64",
-              "$value": "0"
-            },
-            "preboostStreamingRefPoint": {
-              "$type": "Vector3",
-              "X": -1345.57739,
-              "Y": 1750.75427,
-              "Z": 18.4300003
-            },
-            "proxyMeshId": {
-              "$type": "worldGlobalNodeID",
-              "hash": "0"
-            },
-            "scale": {
-              "$type": "Vector3",
-              "X": 1,
-              "Y": 1,
-              "Z": 1
-            },
-            "secondaryRefPointDistance": 1.50463941E-36,
-            "secondaryRefPointPosition": {
-              "$type": "Vector3",
-              "X": 0,
-              "Y": 0,
-              "Z": 0
-            },
-            "streamingDistance": 7.17464814E-43,
-            "streamingPriority": "0",
-            "streamingRefPoint": {
-              "$type": "Vector3",
-              "X": -1345.57739,
-              "Y": 1750.75427,
-              "Z": 18.4300003
-            },
-            "todvisMask": "17096",
-            "transform": {
-              "$type": "Transform",
-              "orientation": {
-                "$type": "Quaternion",
-                "i": 0,
-                "j": 0,
-                "k": -0.737277329,
-                "r": 0.675590217
-              },
-              "position": {
-                "$type": "Vector4",
-                "W": 0,
-                "X": -1345.57739,
-                "Y": 1750.75427,
-                "Z": 18.4300003
-              }
-            }
-          },
-          {
-            "$type": "worldCompiledNodeInstanceSetupInfo",
-            "dataGroup": "Base",
-            "externalInplaceResourceHash": {
-              "DepotPath": {
-                "$type": "ResourcePath",
-                "$storage": "uint64",
-                "$value": "0"
-              },
-              "Flags": "Default"
-            },
-            "globalNodeId": {
-              "$type": "worldGlobalNodeID",
               "hash": "4666063644499972949"
             },
             "instanceIndex": 0,
@@ -2842,7 +3061,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463958E-36,
+            "secondaryRefPointDistance": 1.50464012E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -2915,7 +3134,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 1.50463976E-36,
+            "secondaryRefPointDistance": 1.5046403E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -2975,8 +3194,8 @@
             "preboostStreamingRefPoint": {
               "$type": "Vector3",
               "X": -1351.23596,
-              "Y": 1766.25244,
-              "Z": 18.7900009
+              "Y": 1767.62073,
+              "Z": 18.8250008
             },
             "proxyMeshId": {
               "$type": "worldGlobalNodeID",
@@ -2985,10 +3204,10 @@
             "scale": {
               "$type": "Vector3",
               "X": 91.7023239,
-              "Y": 70.9963303,
+              "Y": 68.2596436,
               "Z": 50
             },
-            "secondaryRefPointDistance": 1.50463994E-36,
+            "secondaryRefPointDistance": 1.50464048E-36,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -3000,8 +3219,8 @@
             "streamingRefPoint": {
               "$type": "Vector3",
               "X": -1351.23596,
-              "Y": 1766.25244,
-              "Z": 18.7900009
+              "Y": 1767.62073,
+              "Z": 18.8250008
             },
             "todvisMask": "17096",
             "transform": {
@@ -3017,8 +3236,8 @@
                 "$type": "Vector4",
                 "W": 0,
                 "X": -1351.23596,
-                "Y": 1766.25244,
-                "Z": 18.7900009
+                "Y": 1767.62073,
+                "Z": 18.8250008
               }
             }
           },
@@ -3061,7 +3280,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 4.81484369E-34,
+            "secondaryRefPointDistance": 4.81484506E-34,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -3134,7 +3353,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 4.81484415E-34,
+            "secondaryRefPointDistance": 4.81484552E-34,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -3207,7 +3426,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 4.81484461E-34,
+            "secondaryRefPointDistance": 4.81484598E-34,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -3280,7 +3499,7 @@
               "Y": 1,
               "Z": 1
             },
-            "secondaryRefPointDistance": 4.81484506E-34,
+            "secondaryRefPointDistance": 4.81484644E-34,
             "secondaryRefPointPosition": {
               "$type": "Vector3",
               "X": 0,
@@ -3317,6 +3536,26 @@
         ]
       },
       "nodeRefs": [
+        {
+          "$type": "NodeRef",
+          "$storage": "string",
+          "$value": "$/mod/cc_g07_back/#cc_g07_back_resus"
+        },
+        {
+          "$type": "NodeRef",
+          "$storage": "string",
+          "$value": "$/mod/cc_g07_back/#cc_g07_back_resus_doc"
+        },
+        {
+          "$type": "NodeRef",
+          "$storage": "string",
+          "$value": "$/mod/cc_g07_back/#cc_g07_back_resus_nurse"
+        },
+        {
+          "$type": "NodeRef",
+          "$storage": "string",
+          "$value": "$/mod/cc_g07_back/#cc_g07_back_resus_crew"
+        },
         {
           "$type": "NodeRef",
           "$storage": "string",
@@ -3505,11 +3744,6 @@
         {
           "$type": "NodeRef",
           "$storage": "string",
-          "$value": "$/mod/cc_g07_back/#cc_g07_back_walk_guard"
-        },
-        {
-          "$type": "NodeRef",
-          "$storage": "string",
           "$value": "$/mod/cc_g07_back/#cc_g07_back_walk_medic"
         },
         {
@@ -3559,7 +3793,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_surgery}"
+              "$value": "{cc_g07_back_resus}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -3621,7 +3855,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_surgeon_1}"
+              "$value": "{cc_g07_back_resus_doc}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -3683,7 +3917,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_surgeon_2}"
+              "$value": "{cc_g07_back_resus_nurse}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -3715,7 +3949,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground__stand_around__01.workspot"
+                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground_tablet__use__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -3745,7 +3979,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_anaesthetist}"
+              "$value": "{cc_g07_back_resus_crew}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -3777,7 +4011,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground_tablet__use__01.workspot"
+                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground_arms_crossed__stand_around__02.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -3807,7 +4041,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_scrubbing}"
+              "$value": "{cc_g07_back_surgery}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -3839,7 +4073,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\high_sink\\generic__stand_high_sink___wash_hands__01.workspot"
+                    "$value": "base\\workspots\\common\\ground\\generic__lie_ground_lean_back__unconscious__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -3869,7 +4103,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_radiologist}"
+              "$value": "{cc_g07_back_surgeon_1}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -3901,7 +4135,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\office\\chair_table_keyboard\\generic__sit_chair_table_keyboard__work__01.workspot"
+                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground__stand_around__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -3931,7 +4165,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_gp_1}"
+              "$value": "{cc_g07_back_surgeon_2}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -3963,7 +4197,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\office\\chair_table_keyboard\\generic__sit_chair_table_keyboard__work__01.workspot"
+                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground__stand_around__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -3993,7 +4227,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_exam_patient}"
+              "$value": "{cc_g07_back_anaesthetist}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -4025,7 +4259,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\chair\\generic__sit_chair__sit_around__02.workspot"
+                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground_tablet__use__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -4055,7 +4289,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_implant_doc}"
+              "$value": "{cc_g07_back_scrubbing}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -4087,7 +4321,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground_tablet__use__02.workspot"
+                    "$value": "base\\workspots\\common\\high_sink\\generic__stand_high_sink___wash_hands__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -4117,7 +4351,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_admin_1}"
+              "$value": "{cc_g07_back_radiologist}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -4179,7 +4413,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_admin_2}"
+              "$value": "{cc_g07_back_gp_1}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -4241,7 +4475,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_admin_4}"
+              "$value": "{cc_g07_back_exam_patient}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -4273,7 +4507,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\office\\chair_table_keyboard\\generic__sit_chair_table_keyboard__work__01.workspot"
+                    "$value": "base\\workspots\\common\\chair\\generic__sit_chair__sit_around__02.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -4303,7 +4537,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_cleaner_2}"
+              "$value": "{cc_g07_back_implant_doc}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -4335,7 +4569,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\ground\\generic__stand_mop__cleaning_floor__01.workspot"
+                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground_tablet__use__02.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -4365,7 +4599,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_lift_crew}"
+              "$value": "{cc_g07_back_admin_1}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -4397,7 +4631,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground_arms_crossed__stand_around__02.workspot"
+                    "$value": "base\\workspots\\office\\chair_table_keyboard\\generic__sit_chair_table_keyboard__work__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -4427,7 +4661,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_crew_bench}"
+              "$value": "{cc_g07_back_admin_2}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -4459,7 +4693,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground_tablet__use__01.workspot"
+                    "$value": "base\\workspots\\office\\chair_table_keyboard\\generic__sit_chair_table_keyboard__work__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -4489,7 +4723,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_crew_lockers}"
+              "$value": "{cc_g07_back_admin_4}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -4521,7 +4755,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\shelf\\generic__stand_shelf_lean_front__search__01.workspot"
+                    "$value": "base\\workspots\\office\\chair_table_keyboard\\generic__sit_chair_table_keyboard__work__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -4551,7 +4785,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_crew_counter}"
+              "$value": "{cc_g07_back_cleaner_2}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -4583,7 +4817,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground_tablet__use__03.workspot"
+                    "$value": "base\\workspots\\common\\ground\\generic__stand_mop__cleaning_floor__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -4613,7 +4847,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_ops_1}"
+              "$value": "{cc_g07_back_lift_crew}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -4645,7 +4879,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\office\\chair_table_keyboard\\generic__sit_chair_table_keyboard__work__01.workspot"
+                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground_arms_crossed__stand_around__02.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -4675,7 +4909,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_ops_2}"
+              "$value": "{cc_g07_back_crew_bench}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -4707,7 +4941,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\office\\chair_table_keyboard\\generic__sit_chair_table_keyboard__work__01.workspot"
+                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground_tablet__use__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -4737,7 +4971,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_ops_3}"
+              "$value": "{cc_g07_back_crew_lockers}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -4769,7 +5003,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\office\\chair_table_keyboard\\generic__sit_chair_table_keyboard__work__01.workspot"
+                    "$value": "base\\workspots\\common\\shelf\\generic__stand_shelf_lean_front__search__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -4799,7 +5033,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_ops_5}"
+              "$value": "{cc_g07_back_crew_counter}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -4831,7 +5065,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\office\\chair_table_keyboard\\generic__sit_chair_table_keyboard__work__01.workspot"
+                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground_tablet__use__03.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -4861,7 +5095,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_ops_lead}"
+              "$value": "{cc_g07_back_ops_1}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -4893,7 +5127,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground_arms_crossed__stand_around__02.workspot"
+                    "$value": "base\\workspots\\office\\chair_table_keyboard\\generic__sit_chair_table_keyboard__work__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -4923,7 +5157,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_break_1}"
+              "$value": "{cc_g07_back_ops_2}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -4955,7 +5189,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\chair\\generic__sit_chair__sit_around__02.workspot"
+                    "$value": "base\\workspots\\office\\chair_table_keyboard\\generic__sit_chair_table_keyboard__work__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -4985,7 +5219,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_break_2}"
+              "$value": "{cc_g07_back_ops_3}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -5017,7 +5251,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\chair\\generic__sit_chair__sit_around__02.workspot"
+                    "$value": "base\\workspots\\office\\chair_table_keyboard\\generic__sit_chair_table_keyboard__work__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -5047,7 +5281,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_break_3}"
+              "$value": "{cc_g07_back_ops_5}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -5079,7 +5313,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\chair\\generic__sit_chair__sit_around__02.workspot"
+                    "$value": "base\\workspots\\office\\chair_table_keyboard\\generic__sit_chair_table_keyboard__work__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -5109,7 +5343,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_break_crew}"
+              "$value": "{cc_g07_back_ops_lead}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -5171,7 +5405,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_break_4}"
+              "$value": "{cc_g07_back_break_1}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -5203,7 +5437,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\couch\\generic__sit_couch_tablet__read__01.workspot"
+                    "$value": "base\\workspots\\common\\chair\\generic__sit_chair__sit_around__02.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -5233,7 +5467,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_ward_1}"
+              "$value": "{cc_g07_back_break_2}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -5265,7 +5499,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\bed\\generic__lie_double_bed__sleep__01.workspot"
+                    "$value": "base\\workspots\\common\\chair\\generic__sit_chair__sit_around__02.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -5295,7 +5529,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_ward_2}"
+              "$value": "{cc_g07_back_break_3}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -5327,7 +5561,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\bed\\generic__lie_double_bed__sleep__01.workspot"
+                    "$value": "base\\workspots\\common\\chair\\generic__sit_chair__sit_around__02.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -5357,7 +5591,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_ward_3}"
+              "$value": "{cc_g07_back_break_crew}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -5389,7 +5623,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\bed\\generic__lie_double_bed__sleep__01.workspot"
+                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground_arms_crossed__stand_around__02.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -5419,7 +5653,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_ward_visitor}"
+              "$value": "{cc_g07_back_break_4}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -5451,7 +5685,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\chair\\generic__sit_chair_cellphone__check__01.workspot"
+                    "$value": "base\\workspots\\common\\couch\\generic__sit_couch_tablet__read__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -5481,7 +5715,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_ward_nurse}"
+              "$value": "{cc_g07_back_ward_1}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -5513,7 +5747,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground_tablet__use__02.workspot"
+                    "$value": "base\\workspots\\common\\bed\\generic__lie_double_bed__sleep__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -5543,7 +5777,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_ward_desk}"
+              "$value": "{cc_g07_back_ward_2}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -5575,7 +5809,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\office\\chair_table_keyboard\\generic__sit_chair_table_keyboard__work__01.workspot"
+                    "$value": "base\\workspots\\common\\bed\\generic__lie_double_bed__sleep__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -5605,7 +5839,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_lab_1}"
+              "$value": "{cc_g07_back_ward_3}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -5637,7 +5871,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground_tablet__use__01.workspot"
+                    "$value": "base\\workspots\\common\\bed\\generic__lie_double_bed__sleep__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -5667,7 +5901,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_lab_2}"
+              "$value": "{cc_g07_back_ward_visitor}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -5699,7 +5933,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground__stand_around__01.workspot"
+                    "$value": "base\\workspots\\common\\chair\\generic__sit_chair_cellphone__check__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -5729,7 +5963,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_morgue_1}"
+              "$value": "{cc_g07_back_ward_nurse}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -5791,7 +6025,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_walk_nurse}"
+              "$value": "{cc_g07_back_ward_desk}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -5823,7 +6057,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground__stand_around__01.workspot"
+                    "$value": "base\\workspots\\office\\chair_table_keyboard\\generic__sit_chair_table_keyboard__work__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -5853,7 +6087,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_walk_guard}"
+              "$value": "{cc_g07_back_lab_1}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -5885,7 +6119,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground__stand_around__01.workspot"
+                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground_tablet__use__01.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -5915,7 +6149,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_walk_medic}"
+              "$value": "{cc_g07_back_lab_2}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -5977,7 +6211,7 @@
             "debugName": {
               "$type": "CName",
               "$storage": "string",
-              "$value": "{cc_g07_back_walk_lab}"
+              "$value": "{cc_g07_back_morgue_1}"
             },
             "disableBumps": 0,
             "isHostOnly": 0,
@@ -6009,7 +6243,7 @@
                   "DepotPath": {
                     "$type": "ResourcePath",
                     "$storage": "string",
-                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground__stand_around__01.workspot"
+                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground_tablet__use__02.workspot"
                   },
                   "Flags": "Soft"
                 },
@@ -6027,12 +6261,338 @@
         {
           "HandleId": "80",
           "Data": {
+            "$type": "worldAISpotNode",
+            "crowdBlacklist": {
+              "$type": "redTagList",
+              "tags": []
+            },
+            "crowdWhitelist": {
+              "$type": "redTagList",
+              "tags": []
+            },
+            "debugName": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "{cc_g07_back_walk_nurse}"
+            },
+            "disableBumps": 0,
+            "isHostOnly": 0,
+            "isVisibleInGame": 1,
+            "isWorkspotInfinite": 1,
+            "isWorkspotStatic": 0,
+            "lookAtTarget": {
+              "$type": "NodeRef",
+              "$storage": "uint64",
+              "$value": "0"
+            },
+            "markings": [],
+            "proxyScale": null,
+            "sourcePrefabHash": "0",
+            "spot": {
+              "HandleId": "81",
+              "Data": {
+                "$type": "AIActionSpot",
+                "ActorBodytypeE3": "Undefined",
+                "clippingSpaceOrientation": 180,
+                "clippingSpaceRange": 120,
+                "enabledWhenMasterOccupied": 0,
+                "masterNodeRef": {
+                  "$type": "NodeRef",
+                  "$storage": "uint64",
+                  "$value": "0"
+                },
+                "resource": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground__stand_around__01.workspot"
+                  },
+                  "Flags": "Soft"
+                },
+                "snapToGround": 0,
+                "useClippingSpace": 0
+              }
+            },
+            "spotDef": null,
+            "tag": "None",
+            "tagExt": "None",
+            "useCrowdBlacklist": 1,
+            "useCrowdWhitelist": 1
+          }
+        },
+        {
+          "HandleId": "82",
+          "Data": {
+            "$type": "worldAISpotNode",
+            "crowdBlacklist": {
+              "$type": "redTagList",
+              "tags": []
+            },
+            "crowdWhitelist": {
+              "$type": "redTagList",
+              "tags": []
+            },
+            "debugName": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "{cc_g07_back_walk_medic}"
+            },
+            "disableBumps": 0,
+            "isHostOnly": 0,
+            "isVisibleInGame": 1,
+            "isWorkspotInfinite": 1,
+            "isWorkspotStatic": 0,
+            "lookAtTarget": {
+              "$type": "NodeRef",
+              "$storage": "uint64",
+              "$value": "0"
+            },
+            "markings": [],
+            "proxyScale": null,
+            "sourcePrefabHash": "0",
+            "spot": {
+              "HandleId": "83",
+              "Data": {
+                "$type": "AIActionSpot",
+                "ActorBodytypeE3": "Undefined",
+                "clippingSpaceOrientation": 180,
+                "clippingSpaceRange": 120,
+                "enabledWhenMasterOccupied": 0,
+                "masterNodeRef": {
+                  "$type": "NodeRef",
+                  "$storage": "uint64",
+                  "$value": "0"
+                },
+                "resource": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground__stand_around__01.workspot"
+                  },
+                  "Flags": "Soft"
+                },
+                "snapToGround": 0,
+                "useClippingSpace": 0
+              }
+            },
+            "spotDef": null,
+            "tag": "None",
+            "tagExt": "None",
+            "useCrowdBlacklist": 1,
+            "useCrowdWhitelist": 1
+          }
+        },
+        {
+          "HandleId": "84",
+          "Data": {
+            "$type": "worldAISpotNode",
+            "crowdBlacklist": {
+              "$type": "redTagList",
+              "tags": []
+            },
+            "crowdWhitelist": {
+              "$type": "redTagList",
+              "tags": []
+            },
+            "debugName": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "{cc_g07_back_walk_lab}"
+            },
+            "disableBumps": 0,
+            "isHostOnly": 0,
+            "isVisibleInGame": 1,
+            "isWorkspotInfinite": 1,
+            "isWorkspotStatic": 0,
+            "lookAtTarget": {
+              "$type": "NodeRef",
+              "$storage": "uint64",
+              "$value": "0"
+            },
+            "markings": [],
+            "proxyScale": null,
+            "sourcePrefabHash": "0",
+            "spot": {
+              "HandleId": "85",
+              "Data": {
+                "$type": "AIActionSpot",
+                "ActorBodytypeE3": "Undefined",
+                "clippingSpaceOrientation": 180,
+                "clippingSpaceRange": 120,
+                "enabledWhenMasterOccupied": 0,
+                "masterNodeRef": {
+                  "$type": "NodeRef",
+                  "$storage": "uint64",
+                  "$value": "0"
+                },
+                "resource": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\workspots\\common\\ground\\generic__stand_ground__stand_around__01.workspot"
+                  },
+                  "Flags": "Soft"
+                },
+                "snapToGround": 0,
+                "useClippingSpace": 0
+              }
+            },
+            "spotDef": null,
+            "tag": "None",
+            "tagExt": "None",
+            "useCrowdBlacklist": 1,
+            "useCrowdWhitelist": 1
+          }
+        },
+        {
+          "HandleId": "86",
+          "Data": {
             "$type": "worldCompiledCommunityAreaNode_Streamable",
             "area": {
-              "HandleId": "81",
+              "HandleId": "87",
               "Data": {
                 "$type": "communityArea",
                 "entriesData": [
+                  {
+                    "$type": "communityCommunityEntrySpotsData",
+                    "entryName": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "resus"
+                    },
+                    "phasesData": [
+                      {
+                        "$type": "communityCommunityEntryPhaseSpotsData",
+                        "entryPhaseName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "default"
+                        },
+                        "timePeriodsData": [
+                          {
+                            "$type": "communityCommunityEntryPhaseTimePeriodData",
+                            "isSequence": 0,
+                            "periodName": {
+                              "$type": "CName",
+                              "$storage": "string",
+                              "$value": "Day"
+                            },
+                            "spotNodeIds": [
+                              {
+                                "$type": "worldGlobalNodeID",
+                                "hash": "12642195969884660529"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "$type": "communityCommunityEntrySpotsData",
+                    "entryName": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "resus_doc"
+                    },
+                    "phasesData": [
+                      {
+                        "$type": "communityCommunityEntryPhaseSpotsData",
+                        "entryPhaseName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "default"
+                        },
+                        "timePeriodsData": [
+                          {
+                            "$type": "communityCommunityEntryPhaseTimePeriodData",
+                            "isSequence": 0,
+                            "periodName": {
+                              "$type": "CName",
+                              "$storage": "string",
+                              "$value": "Day"
+                            },
+                            "spotNodeIds": [
+                              {
+                                "$type": "worldGlobalNodeID",
+                                "hash": "6592842202467386228"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "$type": "communityCommunityEntrySpotsData",
+                    "entryName": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "resus_nurse"
+                    },
+                    "phasesData": [
+                      {
+                        "$type": "communityCommunityEntryPhaseSpotsData",
+                        "entryPhaseName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "default"
+                        },
+                        "timePeriodsData": [
+                          {
+                            "$type": "communityCommunityEntryPhaseTimePeriodData",
+                            "isSequence": 0,
+                            "periodName": {
+                              "$type": "CName",
+                              "$storage": "string",
+                              "$value": "Day"
+                            },
+                            "spotNodeIds": [
+                              {
+                                "$type": "worldGlobalNodeID",
+                                "hash": "1885956175019372983"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "$type": "communityCommunityEntrySpotsData",
+                    "entryName": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "resus_crew"
+                    },
+                    "phasesData": [
+                      {
+                        "$type": "communityCommunityEntryPhaseSpotsData",
+                        "entryPhaseName": {
+                          "$type": "CName",
+                          "$storage": "string",
+                          "$value": "default"
+                        },
+                        "timePeriodsData": [
+                          {
+                            "$type": "communityCommunityEntryPhaseTimePeriodData",
+                            "isSequence": 0,
+                            "periodName": {
+                              "$type": "CName",
+                              "$storage": "string",
+                              "$value": "Day"
+                            },
+                            "spotNodeIds": [
+                              {
+                                "$type": "worldGlobalNodeID",
+                                "hash": "4787757185000496247"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
                   {
                     "$type": "communityCommunityEntrySpotsData",
                     "entryName": {
@@ -7333,41 +7893,6 @@
                     "entryName": {
                       "$type": "CName",
                       "$storage": "string",
-                      "$value": "walk_guard"
-                    },
-                    "phasesData": [
-                      {
-                        "$type": "communityCommunityEntryPhaseSpotsData",
-                        "entryPhaseName": {
-                          "$type": "CName",
-                          "$storage": "string",
-                          "$value": "default"
-                        },
-                        "timePeriodsData": [
-                          {
-                            "$type": "communityCommunityEntryPhaseTimePeriodData",
-                            "isSequence": 0,
-                            "periodName": {
-                              "$type": "CName",
-                              "$storage": "string",
-                              "$value": "Day"
-                            },
-                            "spotNodeIds": [
-                              {
-                                "$type": "worldGlobalNodeID",
-                                "hash": "14600446502632829402"
-                              }
-                            ]
-                          }
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "$type": "communityCommunityEntrySpotsData",
-                    "entryName": {
-                      "$type": "CName",
-                      "$storage": "string",
                       "$value": "walk_medic"
                     },
                     "phasesData": [
@@ -7455,7 +7980,7 @@
           }
         },
         {
-          "HandleId": "82",
+          "HandleId": "88",
           "Data": {
             "$type": "worldPatrolSplineNode",
             "debugName": {
@@ -7490,7 +8015,7 @@
             "proxyScale": null,
             "sourcePrefabHash": "0",
             "splineData": {
-              "HandleId": "83",
+              "HandleId": "89",
               "Data": {
                 "$type": "Spline",
                 "hasDirection": 1,
@@ -7751,7 +8276,7 @@
           }
         },
         {
-          "HandleId": "84",
+          "HandleId": "90",
           "Data": {
             "$type": "worldPatrolSplineNode",
             "debugName": {
@@ -7786,7 +8311,7 @@
             "proxyScale": null,
             "sourcePrefabHash": "0",
             "splineData": {
-              "HandleId": "85",
+              "HandleId": "91",
               "Data": {
                 "$type": "Spline",
                 "hasDirection": 1,
@@ -8012,7 +8537,7 @@
           }
         },
         {
-          "HandleId": "86",
+          "HandleId": "92",
           "Data": {
             "$type": "worldPatrolSplineNode",
             "debugName": {
@@ -8047,7 +8572,7 @@
             "proxyScale": null,
             "sourcePrefabHash": "0",
             "splineData": {
-              "HandleId": "87",
+              "HandleId": "93",
               "Data": {
                 "$type": "Spline",
                 "hasDirection": 1,
@@ -8378,7 +8903,7 @@
           }
         },
         {
-          "HandleId": "88",
+          "HandleId": "94",
           "Data": {
             "$type": "worldPatrolSplineNode",
             "debugName": {
@@ -8413,7 +8938,7 @@
             "proxyScale": null,
             "sourcePrefabHash": "0",
             "splineData": {
-              "HandleId": "89",
+              "HandleId": "95",
               "Data": {
                 "$type": "Spline",
                 "hasDirection": 1,
@@ -8619,6 +9144,298 @@
           },
           "globalNodeId": {
             "$type": "worldGlobalNodeID",
+            "hash": "12642195969884660529"
+          },
+          "instanceIndex": 0,
+          "nodeFlags": "FLAG_AllowForceStreamIn, FLAG_IsInterior, FLAG_NoCollision, FLAG_Quest, FLAG_Building, FLAG_IsExludedOnConsole",
+          "nodeIdx": "0",
+          "patchedNode": {
+            "$type": "NodeRef",
+            "$storage": "uint64",
+            "$value": "0"
+          },
+          "preboostStreamingRefPoint": {
+            "$type": "Vector3",
+            "X": -1376.07715,
+            "Y": 1755.53064,
+            "Z": 19.2199993
+          },
+          "proxyMeshId": {
+            "$type": "worldGlobalNodeID",
+            "hash": "0"
+          },
+          "scale": {
+            "$type": "Vector3",
+            "X": 1,
+            "Y": 1,
+            "Z": 1
+          },
+          "secondaryRefPointDistance": 1.50463277E-36,
+          "secondaryRefPointPosition": {
+            "$type": "Vector3",
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "streamingDistance": 7.17464814E-43,
+          "streamingPriority": "0",
+          "streamingRefPoint": {
+            "$type": "Vector3",
+            "X": -1376.07715,
+            "Y": 1755.53064,
+            "Z": 19.2199993
+          },
+          "todvisMask": "17096",
+          "transform": {
+            "$type": "Transform",
+            "orientation": {
+              "$type": "Quaternion",
+              "i": 0,
+              "j": 0,
+              "k": -0.782608151,
+              "r": 0.622514665
+            },
+            "position": {
+              "$type": "Vector4",
+              "W": 0,
+              "X": -1376.07715,
+              "Y": 1755.53064,
+              "Z": 19.2199993
+            }
+          }
+        },
+        {
+          "$type": "worldCompiledNodeInstanceSetupInfo",
+          "dataGroup": "Base",
+          "externalInplaceResourceHash": {
+            "DepotPath": {
+              "$type": "ResourcePath",
+              "$storage": "uint64",
+              "$value": "0"
+            },
+            "Flags": "Default"
+          },
+          "globalNodeId": {
+            "$type": "worldGlobalNodeID",
+            "hash": "6592842202467386228"
+          },
+          "instanceIndex": 0,
+          "nodeFlags": "FLAG_AllowForceStreamIn, FLAG_IsInterior, FLAG_NoCollision, FLAG_Quest, FLAG_Building, FLAG_IsExludedOnConsole",
+          "nodeIdx": "0",
+          "patchedNode": {
+            "$type": "NodeRef",
+            "$storage": "uint64",
+            "$value": "0"
+          },
+          "preboostStreamingRefPoint": {
+            "$type": "Vector3",
+            "X": -1376.17175,
+            "Y": 1756.74353,
+            "Z": 18.4300003
+          },
+          "proxyMeshId": {
+            "$type": "worldGlobalNodeID",
+            "hash": "0"
+          },
+          "scale": {
+            "$type": "Vector3",
+            "X": 1,
+            "Y": 1,
+            "Z": 1
+          },
+          "secondaryRefPointDistance": 1.50463295E-36,
+          "secondaryRefPointPosition": {
+            "$type": "Vector3",
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "streamingDistance": 7.17464814E-43,
+          "streamingPriority": "0",
+          "streamingRefPoint": {
+            "$type": "Vector3",
+            "X": -1376.17175,
+            "Y": 1756.74353,
+            "Z": 18.4300003
+          },
+          "todvisMask": "17096",
+          "transform": {
+            "$type": "Transform",
+            "orientation": {
+              "$type": "Quaternion",
+              "i": 0,
+              "j": 0,
+              "k": 0.999048233,
+              "r": 0.0436193869
+            },
+            "position": {
+              "$type": "Vector4",
+              "W": 0,
+              "X": -1376.17175,
+              "Y": 1756.74353,
+              "Z": 18.4300003
+            }
+          }
+        },
+        {
+          "$type": "worldCompiledNodeInstanceSetupInfo",
+          "dataGroup": "Base",
+          "externalInplaceResourceHash": {
+            "DepotPath": {
+              "$type": "ResourcePath",
+              "$storage": "uint64",
+              "$value": "0"
+            },
+            "Flags": "Default"
+          },
+          "globalNodeId": {
+            "$type": "worldGlobalNodeID",
+            "hash": "1885956175019372983"
+          },
+          "instanceIndex": 0,
+          "nodeFlags": "FLAG_AllowForceStreamIn, FLAG_IsInterior, FLAG_NoCollision, FLAG_Quest, FLAG_Building, FLAG_IsExludedOnConsole",
+          "nodeIdx": "0",
+          "patchedNode": {
+            "$type": "NodeRef",
+            "$storage": "uint64",
+            "$value": "0"
+          },
+          "preboostStreamingRefPoint": {
+            "$type": "Vector3",
+            "X": -1375.36731,
+            "Y": 1754.46472,
+            "Z": 18.4300003
+          },
+          "proxyMeshId": {
+            "$type": "worldGlobalNodeID",
+            "hash": "0"
+          },
+          "scale": {
+            "$type": "Vector3",
+            "X": 1,
+            "Y": 1,
+            "Z": 1
+          },
+          "secondaryRefPointDistance": 1.50463313E-36,
+          "secondaryRefPointPosition": {
+            "$type": "Vector3",
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "streamingDistance": 7.17464814E-43,
+          "streamingPriority": "0",
+          "streamingRefPoint": {
+            "$type": "Vector3",
+            "X": -1375.36731,
+            "Y": 1754.46472,
+            "Z": 18.4300003
+          },
+          "todvisMask": "17096",
+          "transform": {
+            "$type": "Transform",
+            "orientation": {
+              "$type": "Quaternion",
+              "i": 0,
+              "j": 0,
+              "k": -0.0436193869,
+              "r": 0.999048233
+            },
+            "position": {
+              "$type": "Vector4",
+              "W": 0,
+              "X": -1375.36731,
+              "Y": 1754.46472,
+              "Z": 18.4300003
+            }
+          }
+        },
+        {
+          "$type": "worldCompiledNodeInstanceSetupInfo",
+          "dataGroup": "Base",
+          "externalInplaceResourceHash": {
+            "DepotPath": {
+              "$type": "ResourcePath",
+              "$storage": "uint64",
+              "$value": "0"
+            },
+            "Flags": "Default"
+          },
+          "globalNodeId": {
+            "$type": "worldGlobalNodeID",
+            "hash": "4787757185000496247"
+          },
+          "instanceIndex": 0,
+          "nodeFlags": "FLAG_AllowForceStreamIn, FLAG_IsInterior, FLAG_NoCollision, FLAG_Quest, FLAG_Building, FLAG_IsExludedOnConsole",
+          "nodeIdx": "0",
+          "patchedNode": {
+            "$type": "NodeRef",
+            "$storage": "uint64",
+            "$value": "0"
+          },
+          "preboostStreamingRefPoint": {
+            "$type": "Vector3",
+            "X": -1376.85791,
+            "Y": 1753.49097,
+            "Z": 18.4300003
+          },
+          "proxyMeshId": {
+            "$type": "worldGlobalNodeID",
+            "hash": "0"
+          },
+          "scale": {
+            "$type": "Vector3",
+            "X": 1,
+            "Y": 1,
+            "Z": 1
+          },
+          "secondaryRefPointDistance": 1.50463331E-36,
+          "secondaryRefPointPosition": {
+            "$type": "Vector3",
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "streamingDistance": 7.17464814E-43,
+          "streamingPriority": "0",
+          "streamingRefPoint": {
+            "$type": "Vector3",
+            "X": -1376.85791,
+            "Y": 1753.49097,
+            "Z": 18.4300003
+          },
+          "todvisMask": "17096",
+          "transform": {
+            "$type": "Transform",
+            "orientation": {
+              "$type": "Quaternion",
+              "i": 0,
+              "j": 0,
+              "k": -0.0436193869,
+              "r": 0.999048233
+            },
+            "position": {
+              "$type": "Vector4",
+              "W": 0,
+              "X": -1376.85791,
+              "Y": 1753.49097,
+              "Z": 18.4300003
+            }
+          }
+        },
+        {
+          "$type": "worldCompiledNodeInstanceSetupInfo",
+          "dataGroup": "Base",
+          "externalInplaceResourceHash": {
+            "DepotPath": {
+              "$type": "ResourcePath",
+              "$storage": "uint64",
+              "$value": "0"
+            },
+            "Flags": "Default"
+          },
+          "globalNodeId": {
+            "$type": "worldGlobalNodeID",
             "hash": "9028249353546898812"
           },
           "instanceIndex": 0,
@@ -8645,7 +9462,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463277E-36,
+          "secondaryRefPointDistance": 1.50463349E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -8718,7 +9535,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463295E-36,
+          "secondaryRefPointDistance": 1.50463367E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -8791,7 +9608,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463313E-36,
+          "secondaryRefPointDistance": 1.50463385E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -8864,7 +9681,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463331E-36,
+          "secondaryRefPointDistance": 1.50463402E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -8937,7 +9754,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463349E-36,
+          "secondaryRefPointDistance": 1.5046342E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -9010,7 +9827,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463367E-36,
+          "secondaryRefPointDistance": 1.50463438E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -9083,7 +9900,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463385E-36,
+          "secondaryRefPointDistance": 1.50463456E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -9156,7 +9973,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463402E-36,
+          "secondaryRefPointDistance": 1.50463474E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -9229,7 +10046,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.5046342E-36,
+          "secondaryRefPointDistance": 1.50463492E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -9302,7 +10119,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463438E-36,
+          "secondaryRefPointDistance": 1.5046351E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -9375,7 +10192,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463456E-36,
+          "secondaryRefPointDistance": 1.50463528E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -9448,7 +10265,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463474E-36,
+          "secondaryRefPointDistance": 1.50463546E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -9521,7 +10338,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463492E-36,
+          "secondaryRefPointDistance": 1.50463564E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -9594,7 +10411,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.5046351E-36,
+          "secondaryRefPointDistance": 1.50463582E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -9667,7 +10484,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463528E-36,
+          "secondaryRefPointDistance": 1.504636E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -9740,7 +10557,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463546E-36,
+          "secondaryRefPointDistance": 1.50463618E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -9813,7 +10630,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463564E-36,
+          "secondaryRefPointDistance": 1.50463636E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -9886,7 +10703,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463582E-36,
+          "secondaryRefPointDistance": 1.50463654E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -9959,7 +10776,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.504636E-36,
+          "secondaryRefPointDistance": 1.50463672E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -10032,7 +10849,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463618E-36,
+          "secondaryRefPointDistance": 1.50463689E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -10105,7 +10922,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463636E-36,
+          "secondaryRefPointDistance": 1.50463707E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -10178,7 +10995,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463654E-36,
+          "secondaryRefPointDistance": 1.50463725E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -10251,7 +11068,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463672E-36,
+          "secondaryRefPointDistance": 1.50463743E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -10324,7 +11141,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463689E-36,
+          "secondaryRefPointDistance": 1.50463761E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -10397,7 +11214,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463707E-36,
+          "secondaryRefPointDistance": 1.50463779E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -10470,7 +11287,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463725E-36,
+          "secondaryRefPointDistance": 1.50463797E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -10543,7 +11360,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463743E-36,
+          "secondaryRefPointDistance": 1.50463815E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -10616,7 +11433,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463761E-36,
+          "secondaryRefPointDistance": 1.50463833E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -10689,7 +11506,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463779E-36,
+          "secondaryRefPointDistance": 1.50463851E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -10762,7 +11579,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463797E-36,
+          "secondaryRefPointDistance": 1.50463869E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -10835,7 +11652,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463815E-36,
+          "secondaryRefPointDistance": 1.50463887E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -10908,7 +11725,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463833E-36,
+          "secondaryRefPointDistance": 1.50463905E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -10981,7 +11798,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463851E-36,
+          "secondaryRefPointDistance": 1.50463923E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -11054,7 +11871,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463869E-36,
+          "secondaryRefPointDistance": 1.50463941E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -11127,7 +11944,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463887E-36,
+          "secondaryRefPointDistance": 1.50463958E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -11200,7 +12017,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463905E-36,
+          "secondaryRefPointDistance": 1.50463976E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -11273,7 +12090,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463923E-36,
+          "secondaryRefPointDistance": 1.50463994E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -11320,79 +12137,6 @@
           },
           "globalNodeId": {
             "$type": "worldGlobalNodeID",
-            "hash": "14600446502632829402"
-          },
-          "instanceIndex": 0,
-          "nodeFlags": "FLAG_AllowForceStreamIn, FLAG_IsInterior, FLAG_NoCollision, FLAG_Quest, FLAG_Building, FLAG_IsExludedOnConsole",
-          "nodeIdx": "0",
-          "patchedNode": {
-            "$type": "NodeRef",
-            "$storage": "uint64",
-            "$value": "0"
-          },
-          "preboostStreamingRefPoint": {
-            "$type": "Vector3",
-            "X": -1345.57739,
-            "Y": 1750.75427,
-            "Z": 18.4300003
-          },
-          "proxyMeshId": {
-            "$type": "worldGlobalNodeID",
-            "hash": "0"
-          },
-          "scale": {
-            "$type": "Vector3",
-            "X": 1,
-            "Y": 1,
-            "Z": 1
-          },
-          "secondaryRefPointDistance": 1.50463941E-36,
-          "secondaryRefPointPosition": {
-            "$type": "Vector3",
-            "X": 0,
-            "Y": 0,
-            "Z": 0
-          },
-          "streamingDistance": 7.17464814E-43,
-          "streamingPriority": "0",
-          "streamingRefPoint": {
-            "$type": "Vector3",
-            "X": -1345.57739,
-            "Y": 1750.75427,
-            "Z": 18.4300003
-          },
-          "todvisMask": "17096",
-          "transform": {
-            "$type": "Transform",
-            "orientation": {
-              "$type": "Quaternion",
-              "i": 0,
-              "j": 0,
-              "k": -0.737277329,
-              "r": 0.675590217
-            },
-            "position": {
-              "$type": "Vector4",
-              "W": 0,
-              "X": -1345.57739,
-              "Y": 1750.75427,
-              "Z": 18.4300003
-            }
-          }
-        },
-        {
-          "$type": "worldCompiledNodeInstanceSetupInfo",
-          "dataGroup": "Base",
-          "externalInplaceResourceHash": {
-            "DepotPath": {
-              "$type": "ResourcePath",
-              "$storage": "uint64",
-              "$value": "0"
-            },
-            "Flags": "Default"
-          },
-          "globalNodeId": {
-            "$type": "worldGlobalNodeID",
             "hash": "4666063644499972949"
           },
           "instanceIndex": 0,
@@ -11419,7 +12163,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463958E-36,
+          "secondaryRefPointDistance": 1.50464012E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -11492,7 +12236,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 1.50463976E-36,
+          "secondaryRefPointDistance": 1.5046403E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -11552,8 +12296,8 @@
           "preboostStreamingRefPoint": {
             "$type": "Vector3",
             "X": -1351.23596,
-            "Y": 1766.25244,
-            "Z": 18.7900009
+            "Y": 1767.62073,
+            "Z": 18.8250008
           },
           "proxyMeshId": {
             "$type": "worldGlobalNodeID",
@@ -11562,10 +12306,10 @@
           "scale": {
             "$type": "Vector3",
             "X": 91.7023239,
-            "Y": 70.9963303,
+            "Y": 68.2596436,
             "Z": 50
           },
-          "secondaryRefPointDistance": 1.50463994E-36,
+          "secondaryRefPointDistance": 1.50464048E-36,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -11577,8 +12321,8 @@
           "streamingRefPoint": {
             "$type": "Vector3",
             "X": -1351.23596,
-            "Y": 1766.25244,
-            "Z": 18.7900009
+            "Y": 1767.62073,
+            "Z": 18.8250008
           },
           "todvisMask": "17096",
           "transform": {
@@ -11594,8 +12338,8 @@
               "$type": "Vector4",
               "W": 0,
               "X": -1351.23596,
-              "Y": 1766.25244,
-              "Z": 18.7900009
+              "Y": 1767.62073,
+              "Z": 18.8250008
             }
           }
         },
@@ -11638,7 +12382,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 4.81484369E-34,
+          "secondaryRefPointDistance": 4.81484506E-34,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -11711,7 +12455,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 4.81484415E-34,
+          "secondaryRefPointDistance": 4.81484552E-34,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -11784,7 +12528,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 4.81484461E-34,
+          "secondaryRefPointDistance": 4.81484598E-34,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
@@ -11857,7 +12601,7 @@
             "Y": 1,
             "Z": 1
           },
-          "secondaryRefPointDistance": 4.81484506E-34,
+          "secondaryRefPointDistance": 4.81484644E-34,
           "secondaryRefPointPosition": {
             "$type": "Vector3",
             "X": 0,
